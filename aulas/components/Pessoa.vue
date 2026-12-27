@@ -1,8 +1,10 @@
 <!--
   <Pessoa> — quem é essa gente que a aula cita.
 
-  <Pessoa nome="Louis Pasteur" papel="1822–1895 · químico" foto="/exemplo-avatar.svg">
-  Mostrou que a fermentação é obra de organismos vivos.
+  <Pessoa nome="Paul Broca" papel="1824–1880, médico e anatomista" foto="/broca.jpg">
+
+  Associou a perda da fala a lesões do lobo frontal esquerdo.
+
   </Pessoa>
 
   Sem `foto`, entra um monograma com a inicial — assim uma grade de pessoas não
@@ -39,39 +41,35 @@ const src = asset(props.foto)
 <style scoped>
 .ds-pessoa {
   display: flex;
-  align-items: flex-start;
   gap: var(--ds-space-4);
+  align-items: flex-start;
   margin: var(--ds-space-4) 0;
 }
 
 .retrato {
   flex: none;
-  width: 4.2rem;
-  height: 4.2rem;
+  width: 4.5rem;
+  height: 4.5rem;
   border-radius: 50%;
-  border: 2px solid var(--ds-rule);
   object-fit: cover;
 }
 
 .monograma {
   display: grid;
   place-items: center;
-  border-color: var(--ds-accent);
-  background: var(--ds-accent-wash);
+  background: var(--ds-surface);
   color: var(--ds-accent);
   font-size: var(--ds-text-xl);
-  font-weight: 700;
 }
 
 .nome {
   margin: 0;
-  font-size: var(--ds-text-lg);
-  font-weight: 650;
-  line-height: var(--ds-leading-tight);
+  color: var(--ds-titulo);
+  font-weight: 500;
 }
 
 .papel {
-  margin: var(--ds-space-1) 0 0;
+  margin: 0;
   color: var(--ds-muted);
   font-size: var(--ds-text-sm);
 }
@@ -79,14 +77,8 @@ const src = asset(props.foto)
 .corpo {
   margin-top: var(--ds-space-2);
   font-size: var(--ds-text-sm);
-  line-height: var(--ds-leading-normal);
 }
 
-.corpo :deep(> :first-child) {
-  margin-top: 0;
-}
-
-.corpo :deep(> :last-child) {
-  margin-bottom: 0;
-}
+.corpo :deep(> :first-child) { margin-top: 0; }
+.corpo :deep(> :last-child) { margin-bottom: 0; }
 </style>

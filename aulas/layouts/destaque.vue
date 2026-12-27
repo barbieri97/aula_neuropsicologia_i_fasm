@@ -1,21 +1,18 @@
 <!--
-  destaque — uma frase sozinha na tela. Pergunta que abre discussão, tese da
-  aula, número que impressiona.
+  destaque — uma frase sozinha na tela: a tese da aula, a pergunta que abre a discussão.
 
   ---
   layout: destaque
-  kicker: A pergunta
-  title: Por que o pão <span class="ds-em">cresce</span>?
-  fonte: Chartier, <em>O gosto do pão</em>, 2012
+  title: Se uma lesão apaga uma função, a função morava ali?
+  fonte: Autor, <em>Obra</em>, ano
   ---
 
-  `title` e `fonte` aceitam HTML. Um slide, uma frase — se precisar de mais
-  de duas linhas, o layout errado é este.
+  `title` e `fonte` aceitam HTML. Para pergunta que a turma responde de memória, use `pergunta`.
 -->
 <script setup lang="ts">
-// `title` chega pelo objeto `frontmatter`, não como prop — ver o comentário em capa.vue.
+// `title` é campo reservado do Slidev e não chega como prop: lê-se pelo objeto `frontmatter`.
+// Ver docs/design-system.md → "Os campos que o Slidev não entrega ao layout".
 const props = defineProps<{
-  kicker?: string
   fonte?: string
   frontmatter?: Record<string, any>
 }>()
@@ -25,10 +22,9 @@ const title = props.frontmatter?.title
 
 <template>
   <div class="slidev-layout ds-destaque">
-    <p v-if="kicker" class="ds-kicker" v-html="kicker" />
     <h1 v-if="title" v-html="title" />
-    <div class="corpo"><slot /></div>
-    <p v-if="fonte" class="ds-small fonte" v-html="fonte" />
+    <slot />
+    <p v-if="fonte" class="ds-small" v-html="fonte" />
   </div>
 </template>
 
@@ -36,26 +32,16 @@ const title = props.frontmatter?.title
 .ds-destaque {
   display: flex;
   flex-direction: column;
-  align-items: center;
   justify-content: center;
-  height: 100%;
-  text-align: center;
 }
 
 .ds-destaque :deep(h1) {
-  max-width: 22ch;
+  max-width: 24ch;
   margin: 0;
   font-size: var(--ds-text-3xl);
-  font-weight: 700;
-  line-height: 1.08;
 }
 
-.corpo:not(:empty) {
+.ds-destaque .ds-small {
   margin-top: var(--ds-space-5);
-  max-width: 48ch;
-}
-
-.fonte {
-  margin: var(--ds-space-6) 0 0;
 }
 </style>

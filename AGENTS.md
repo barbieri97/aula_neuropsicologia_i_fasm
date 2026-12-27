@@ -1,11 +1,11 @@
-# Template de aulas em Slidev
+# Neuropsicologia I (FASM)
 
-Um repositório de decks [Slidev](https://sli.dev/) **agnóstico de tema**. **Uma aula por
-arquivo `.md`** em `aulas/`, publicadas no GitHub Pages, cada uma na sua própria URL.
+As aulas da disciplina, em [Slidev](https://sli.dev/). **Uma aula por arquivo `.md`** em `aulas/`,
+publicadas no GitHub Pages, cada uma na sua própria URL.
 
-De fábrica não há tema npm (`theme: none`): o visual vem de um design system local, escrito em
-`aulas/styles`, `aulas/layouts` e `aulas/components`. Trocar por um tema pronto, ou gerar
-outro DS, é decisão de quem usa o template — os scripts não sabem qual é o visual.
+O visual é um design system local (`theme: none`), escrito em `aulas/styles`, `aulas/layouts` e
+`aulas/components`. Ele faz parte da pedagogia: a cor, o mapa do cérebro e a forma de cada slide têm
+significado fixo. Não troque o visual nem crie variações sem o professor pedir.
 
 Ao lado das aulas, **`referencias/`** guarda o material de referência de cada aula — o texto
 autoral que embasa os slides e que pode virar produto à parte. Ver [Referências](#referências).
@@ -14,15 +14,21 @@ Este arquivo vale para qualquer agente (é o único arquivo de instruções do r
 
 ## Antes de escrever ou editar qualquer deck
 
-Leia **[`docs/design-system.md`](docs/design-system.md)** — os layouts, os componentes, os
-tokens e, principalmente, [as armadilhas do
-Slidev](docs/design-system.md#as-armadilhas-do-slidev) que fazem um slide sumir sem erro.
+Leia **[`docs/design-system.md`](docs/design-system.md)**: as regras do visual, os layouts, os
+componentes e [as armadilhas do Slidev](docs/design-system.md#as-armadilhas-do-slidev) que fazem um
+slide sumir sem erro.
 
-Para ver renderizado em vez de lido: `npm run ref` abre `aulas/_design-system.md`, um slide
-por layout e por componente. O `_` no nome mantém esse deck fora do site.
+Para ver renderizado, `npm run ref` abre `aulas/_design-system.md`, um slide por peça. O `_` no nome
+mantém esse deck fora do site.
 
-Se a aula for usar outro visual, o roteiro dos dois caminhos (tema npm ou DS gerado) está em
-**[`docs/temas.md`](docs/temas.md)**.
+### As regras que mais importam no conteúdo
+
+- **Terracota só para lesão ou prejuízo**; azul para função ou desempenho preservado.
+- **Escolha a peça pelo raciocínio**: `<Cerebro>` para onde, `<Relacao>` para causa, `<Comparacao>`
+  para dissociação, `caso` para hipótese clínica, `pergunta` para recuperação.
+- **Toda parte da aula abre com `layout: secao`** e um `objetivo`. A trilha do rodapé sai daí.
+- **Não invente conteúdo.** O que falta fica como `[preencher: …]`.
+- **Nada que identifique paciente.** Caso clínico inventado leva `kicker: Caso fictício`.
 
 ### As quatro coisas que mais quebram deck
 
@@ -54,14 +60,14 @@ um componente — a exceção honesta é o desenho que só existe naquele slide.
 | Decks | `aulas/aula-NN-slug-descritivo.md` |
 | URL | o nome do arquivo (sem `.md`) vira o caminho: `/<repo>/aula-NN-slug-descritivo/` |
 | Deck de bancada | prefixo `_` (`aulas/_design-system.md`) — o site não publica |
-| Tema | `theme: none` + design system local; ou um pacote npm, ver `docs/temas.md` |
+| Tema | `theme: none` e `colorSchema: light`, em toda aula |
 | Idioma | conteúdo em português |
 | Imagens | `aulas/public/` — **não** na raiz do repo (veja "Por que `aulas/public/`" abaixo) |
 | Headmatter | além de `theme`/`title`, cada aula traz `info:` (ementa de uma linha), que alimenta a landing page. **Sem `date:`**: as aulas se repetem ao longo do tempo, nada aqui é amarrado a data (o lint avisa se aparecer) |
 | Download | `download: true` no headmatter, em toda aula — deixa o deck disponível para baixar em PDF direto da apresentação publicada |
 | Identidade do curso | `site.config.json` na raiz (`title`, `institution`, `description`, `intro`) — o único lugar com o nome da disciplina |
 | Referências | `referencias/aula-NN/` (só o número) — ver [Referências](#referências) |
-| Flags de publicação | `publicarReferencias` (VitePress) e `publicarExternos` (zips de `externos/`) em `site.config.json`, ambas `false` de fábrica |
+| Flags de publicação | `publicarReferencias` (VitePress) e `publicarExternos` (zips de `externos/`) em `site.config.json`, ambas `false` |
 
 O bloco de abertura de um deck é headmatter **e** frontmatter do primeiro slide ao mesmo
 tempo. O `title:` dele é o título do deck e o que a `capa` mostra — não repita o campo.
@@ -129,7 +135,7 @@ Um site só para todas as aulas, com raiz em `referencias/`. Entram só `index.m
 
 **Publicação é opcional.** `"publicarReferencias": true` em `site.config.json` faz o
 `npm run build` gerar também `dist/referencias/` (estático, publicado no Pages em
-`/<repo>/referencias/`) e põe um link na landing. Com `false` (padrão) o site não muda. A env
+`/<repo>/referencias/`) e põe um link na landing. Com `false`, como está hoje, o site não muda. A env
 `PUBLICAR_REFERENCIAS=1|0` sobrescreve o arquivo, para testar local. Lembre que, ligado, todo o
 `docs/` fica público.
 
@@ -153,10 +159,6 @@ O Slidev define `userRoot = dirname(<arquivo do deck>)` e roda o Vite com `root:
 `styles/` **seus** são procurados dentro da pasta do deck, não na raiz do repo. Os mesmos
 nomes na raiz são ignorados em silêncio.
 
-O tema npm é a exceção — ele é resolvido por resolução de pacote Node a partir do arquivo
-`.md`, que sobe os diretórios pai até achar o `node_modules/` da raiz. Por isso deck em
-subpasta funciona com tema npm, mas não funcionaria com layouts locais colocados na raiz.
-
 ## Build e deploy
 
 `scripts/build-site.mjs` roda um `slidev build` **por aula** (cada uma precisa do seu próprio
@@ -177,9 +179,8 @@ já baixa o binário do Chromium (é o `playwright-chromium` fazendo isso no seu
 rodar esse Chromium headless — sem ele o `slidev build` quebra na hora de gerar o PDF do
 `download: true`.
 
-`scripts/lint.mjs` é o lint do repositório, e é agnóstico de tema: a lista de layouts e
-componentes válidos é montada na hora, a partir do Slidev, do tema declarado (se houver) e das
-pastas locais de `aulas/`.
+`scripts/lint.mjs` é o lint do repositório. A lista de layouts e componentes válidos é montada na
+hora, a partir do Slidev e das pastas locais de `aulas/`: peça nova não precisa ser registrada.
 
 `scripts/lib.mjs` concentra o que os scripts compartilham: onde ficam as aulas (`deckFiles()`
 ignora os `_`; `allDeckFiles()` inclui), como achar binários de `node_modules` sem npx

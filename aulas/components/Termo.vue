@@ -1,8 +1,10 @@
 <!--
-  <Termo> — a definição formal de uma palavra. O bloco que a turma copia.
+  <Termo> — a definição formal de um conceito. O bloco que a turma copia.
 
-  <Termo palavra="Glúten" origem="do latim gluten, cola">
-  Rede de proteínas que segura o gás produzido pela fermentação.
+  <Termo palavra="Afasia" origem="do grego, sem fala">
+
+  Alteração adquirida da linguagem, causada por lesão cerebral.
+
   </Termo>
 -->
 <script setup lang="ts">
@@ -14,10 +16,7 @@ defineProps<{
 
 <template>
   <dl class="ds-termo">
-    <dt>
-      {{ palavra }}
-      <span v-if="origem" class="origem">{{ origem }}</span>
-    </dt>
+    <dt>{{ palavra }} <span v-if="origem" class="origem">{{ origem }}</span></dt>
     <dd><slot /></dd>
   </dl>
 </template>
@@ -25,41 +24,28 @@ defineProps<{
 <style scoped>
 .ds-termo {
   margin: var(--ds-space-5) 0;
-  padding: var(--ds-space-4) var(--ds-space-5);
-  border: var(--ds-border) solid var(--ds-rule);
-  border-top: var(--ds-border-thick) solid var(--ds-accent);
-  border-radius: 0 0 var(--ds-radius) var(--ds-radius);
-  background: var(--ds-surface);
+  padding: var(--ds-space-4) 0;
+  border-top: var(--ds-border) solid var(--ds-rule);
+  border-bottom: var(--ds-border) solid var(--ds-rule);
 }
 
 dt {
-  display: flex;
-  align-items: baseline;
-  gap: var(--ds-space-3);
-  flex-wrap: wrap;
+  color: var(--ds-titulo);
   font-size: var(--ds-text-xl);
-  font-weight: 650;
-  line-height: var(--ds-leading-tight);
+  font-weight: 500;
 }
 
 .origem {
+  margin-left: var(--ds-space-2);
   color: var(--ds-muted);
-  font-family: var(--ds-font-serif);
-  font-size: var(--ds-text-base);
-  font-style: italic;
+  font-size: var(--ds-text-sm);
   font-weight: 400;
 }
 
 dd {
-  margin: var(--ds-space-3) 0 0;
-  line-height: var(--ds-leading-loose);
+  margin: var(--ds-space-2) 0 0;
 }
 
-dd :deep(> :first-child) {
-  margin-top: 0;
-}
-
-dd :deep(> :last-child) {
-  margin-bottom: 0;
-}
+dd :deep(> :first-child) { margin-top: 0; }
+dd :deep(> :last-child) { margin-bottom: 0; }
 </style>

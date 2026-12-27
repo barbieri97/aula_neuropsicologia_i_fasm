@@ -1,12 +1,13 @@
 <!--
-  <Cartao> — um bloco de conteúdo com título. Um conceito por cartão.
+  <Cartao> — um conceito com título. Vive dentro de <Grade>.
 
-  <Cartao rotulo="passo 1" titulo="Misturar" destaque>
-  Farinha e água, só. Descansa 30 minutos.
+  <Cartao titulo="Atenção sustentada">
+
+  Manter o foco ao longo do tempo.
+
   </Cartao>
 
-  `destaque` (booleano) pinta o cartão com o accent — use em no máximo um por
-  grade, senão nenhum se destaca.
+  `rotulo` é uma linha discreta acima do título. `destaque` marca um cartão por grade.
 -->
 <script setup lang="ts">
 defineProps<{
@@ -26,48 +27,32 @@ defineProps<{
 
 <style scoped>
 .ds-cartao {
-  display: flex;
-  flex-direction: column;
-  gap: var(--ds-space-2);
   padding: var(--ds-space-4) var(--ds-space-5);
   border: var(--ds-border) solid var(--ds-rule);
   border-radius: var(--ds-radius);
-  background: var(--ds-surface);
-  box-shadow: var(--ds-shadow);
 }
 
 .ds-cartao.destaque {
-  border-color: var(--ds-accent);
-  background: var(--ds-accent-wash);
+  border-color: var(--ds-surface);
+  background: var(--ds-surface);
 }
 
 .rotulo {
   margin: 0;
-  color: var(--ds-accent);
-  font-size: var(--ds-text-xs);
-  font-weight: 700;
-  letter-spacing: var(--ds-tracking-kicker);
-  text-transform: uppercase;
+  color: var(--ds-muted);
+  font-size: var(--ds-text-sm);
 }
 
 .titulo {
-  margin: 0;
-  font-size: var(--ds-text-lg);
-  font-weight: 650;
-  line-height: var(--ds-leading-tight);
+  margin: 0 0 var(--ds-space-2);
+  color: var(--ds-titulo);
+  font-weight: 500;
 }
 
 .corpo {
-  color: var(--ds-muted);
   font-size: var(--ds-text-sm);
-  line-height: var(--ds-leading-normal);
 }
 
-.corpo :deep(> :first-child) {
-  margin-top: 0;
-}
-
-.corpo :deep(> :last-child) {
-  margin-bottom: 0;
-}
+.corpo :deep(> :first-child) { margin-top: 0; }
+.corpo :deep(> :last-child) { margin-bottom: 0; }
 </style>

@@ -1,8 +1,8 @@
 ---
-title: "Aula 01 · Uma breve história da tipografia"
+title: "Apresentação da disciplina"
 ---
 
-# Aula 01 · Uma breve história da tipografia
+# Apresentação da disciplina
 
 Ponto de entrada da aula 01. Escreva aqui a visão geral e vá criando outros artigos `.md`
 nesta pasta (`docs/`) — de preferência com prefixo numérico (`01-contexto.md`,

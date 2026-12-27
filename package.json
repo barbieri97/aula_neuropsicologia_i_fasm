@@ -1,5 +1,5 @@
 {
-  "name": "template-aulas",
+  "name": "aula-neuropsicologia-i-fasm",
   "type": "module",
   "private": true,
   "scripts": {
@@ -12,6 +12,7 @@
     "nova-referencia": "node scripts/nova-referencia.mjs"
   },
   "dependencies": {
+    "@fontsource/ibm-plex-sans": "^6.0.1",
     "@slidev/cli": "^52.19.0",
     "vue": "^3.5.33"
   },

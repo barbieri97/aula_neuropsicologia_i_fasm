@@ -63,12 +63,12 @@ export function binOf (pkg, bin) {
 }
 
 /**
- * A identidade do curso, lida de site.config.json (na raiz). É o único arquivo que muda
- * quando este repositório é usado como template para outra disciplina.
+ * A identidade do curso, lida de site.config.json (na raiz). É o único lugar
+ * com o nome da disciplina.
  *
  * Todos os campos são opcionais; sem o arquivo, o site sai com títulos genéricos.
  *   title       — o <h1> e o <title> da landing
- *   institution — o kicker acima do título
+ *   institution — a linha acima do título
  *   description — a meta description
  *   intro       — o parágrafo abaixo do título; HTML permitido (é você que escreve)
  *   publicarReferencias — true publica o VitePress de referencias/ em /<repo>/referencias/.
@@ -126,8 +126,7 @@ export function readHeadmatter (file) {
 
 /**
  * Os nomes de arquivo (sem extensão) de uma pasta de .vue. Pasta inexistente = lista vazia,
- * porque `aulas/layouts/` e `aulas/components/` são opcionais: quem usa um tema npm pode
- * não ter nenhuma das duas.
+ * para o lint não quebrar se uma delas sair do lugar.
  */
 export function vueNames (dir) {
   if (!existsSync(dir)) return []

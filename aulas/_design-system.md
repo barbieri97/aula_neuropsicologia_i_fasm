@@ -1,307 +1,284 @@
 ---
 theme: none
-title: Design system — catálogo
+title: Neuropsicologia I
 info: Um slide por layout e por componente, com a situação de uso nas notas
 colorSchema: light
 layout: capa
-kicker: Deck de bancada
-subtitle: Um slide para cada <span class="ds-em">layout</span> e cada <span class="ds-em">componente</span>. Abra com <code>npm run ref</code>.
-meta: O nome começa com <code>_</code>, então o site não publica este deck. Ele existe para você ver antes de escrever.
+kicker: FASM
+subtitle: Da lesão à função, da função à pessoa
+meta: Catálogo do design system
 ---
 
 <!--
-Este é o catálogo do design system: a versão renderizada do que docs/design-system.md
-descreve por escrito. Toda vez que você criar um layout ou componente novo em aulas/,
-acrescente um slide aqui — é o que mantém o catálogo confiável.
+Este é o catálogo: a versão renderizada do que docs/design-system.md descreve. Abra com
+`npm run ref`. O `_` no nome mantém este deck fora do site. Todo layout ou componente novo
+ganha um slide aqui.
+
+Os textos e o caso clínico são amostras para mostrar as peças, não material de aula.
 -->
 
 ---
 layout: roteiro
-kicker: O que tem aqui
-title: O catálogo
+title: Roteiro
 itens:
-  - { tema: Tokens, desc: cor, tipo e espaço — o vocabulário }
-  - { tema: Layouts, desc: "6 locais + os que o Slidev já traz" }
-  - { tema: Componentes, desc: "8 peças para usar dentro do slide" }
-  - { tema: Markdown puro, desc: como texto sem enfeite se parece }
----
-
----
-layout: secao
-numero: "01"
-title: Tokens
-note: Nenhum layout e nenhum componente escreve uma cor na mão. Todos leem daqui.
----
-
----
-layout: default
----
-
-# As cores
-
-<div class="amostras">
-  <div><span class="chip" style="background: var(--ds-accent)"></span><code>--ds-accent</code><em>a cor da disciplina</em></div>
-  <div><span class="chip" style="background: var(--ds-accent-2)"></span><code>--ds-accent-2</code><em>o acento secundário</em></div>
-  <div><span class="chip" style="background: var(--ds-ink)"></span><code>--ds-ink</code><em>texto principal</em></div>
-  <div><span class="chip" style="background: var(--ds-muted)"></span><code>--ds-muted</code><em>texto secundário</em></div>
-  <div><span class="chip" style="background: var(--ds-surface); border-color: var(--ds-rule)"></span><code>--ds-surface</code><em>cartões e blocos</em></div>
-  <div><span class="chip" style="background: var(--ds-ok)"></span><code>--ds-ok</code><em>estado bom</em></div>
-  <div><span class="chip" style="background: var(--ds-warn)"></span><code>--ds-warn</code><em>atenção</em></div>
-  <div><span class="chip" style="background: var(--ds-danger)"></span><code>--ds-danger</code><em>erro</em></div>
-</div>
-
-<Fonte>Trocar a identidade visual das aulas = editar <code>aulas/styles/tokens.css</code>, e só ele.</Fonte>
-
-<style>
-.amostras {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: var(--ds-space-3) var(--ds-space-6);
-  margin-top: var(--ds-space-5);
-}
-.amostras > div { display: flex; align-items: center; gap: var(--ds-space-3); }
-.amostras .chip {
-  width: 2.2rem; height: 2.2rem; flex: none;
-  border: 1px solid transparent; border-radius: var(--ds-radius-sm);
-}
-.amostras em { color: var(--ds-muted); font-size: var(--ds-text-sm); font-style: normal; }
-</style>
-
-<!--
-Este slide usa um <style> local — a exceção que confirma a regra. Ele desenha uma amostra
-de cor, que só existe neste catálogo. Numa aula, CSS solto é sinal de que falta um layout
-ou um componente.
--->
-
----
-layout: default
----
-
-# A escala de tipo
-
-<div class="escala">
-  <p style="font-size: var(--ds-text-3xl)">3xl — só a capa e o destaque</p>
-  <p style="font-size: var(--ds-text-2xl)">2xl — o h1 de um slide comum</p>
-  <p style="font-size: var(--ds-text-xl)">xl — h2, termo, citação</p>
-  <p style="font-size: var(--ds-text-lg)">lg — abertura de parágrafo, item de lista importante</p>
-  <p style="font-size: var(--ds-text-base)">base — o corpo do texto</p>
-  <p style="font-size: var(--ds-text-sm)">sm — legenda, tabela, crédito</p>
-  <p style="font-size: var(--ds-text-xs)">xs — rótulo em caixa alta</p>
-</div>
-
-<style>
-.escala p { margin: var(--ds-space-2) 0; max-width: none; line-height: 1.25; }
-</style>
-
-<!--
-Sete tamanhos, e só. Quando um slide "precisa" de um tamanho que não está na escala,
-o problema quase sempre é conteúdo demais no slide — não a escala.
--->
-
----
-layout: secao
-numero: "02"
-title: Layouts
-note: Escolha pela forma do conteúdo, não pela decoração.
----
-
----
-layout: roteiro
-kicker: "layout: roteiro"
-title: Este slide é o layout <code>roteiro</code>
-itens:
-  - { tema: Um tópico, desc: e a explicação dele }
-  - { tema: Outro tópico, desc: "com <code>atual</code> marcando onde estamos" }
-  - { tema: Um terceiro, desc: "a lista aceita item simples também" }
+  - Origens da neuropsicologia
+  - { tema: Localização das funções, desc: "o item marcado com <code>atual</code>" }
+  - Sistemas funcionais
+  - Avaliação e prática clínica
 atual: 2
 ---
 
-<!-- Situação: índice da aula, ou qualquer lista curta de tópico + explicação. Repetir o mesmo roteiro entre seções, mudando `atual`, ajuda a turma a se localizar. -->
-
----
-layout: destaque
-kicker: "layout: destaque"
-title: Uma frase <span class="ds-em">sozinha</span> na tela.
-fonte: o campo <code>fonte</code> vai aqui embaixo
----
-
-<!-- Situação: a pergunta que abre a discussão, a tese da aula, o número que impressiona. Uma frase por slide — se precisa de duas linhas de explicação, o layout é outro. -->
-
----
-layout: figura
-imagem: /exemplo-figura.svg
-legenda: O campo <code>legenda</code> aceita HTML.
-lado: direita
----
-
-# O layout `figura`
-
-Imagem de um lado, texto do outro. `lado: esquerda` troca os dois de lugar, e
-`ajuste: cover` faz a imagem preencher em vez de caber inteira.
-
-O caminho é absoluto e sem a pasta: `/exemplo-figura.svg` procura em
-`aulas/public/exemplo-figura.svg`.
-
-<!-- Situação: quando a imagem É o argumento e o texto comenta. Para imagem decorativa, o layout `image-right` do Slidev serve e dá menos trabalho. -->
+<!-- roteiro: o índice da aula. A trilha do rodapé ainda não aparece porque nenhuma seção começou. -->
 
 ---
 layout: secao
-numero: "03"
-title: Componentes
-note: O que se usa dentro de um slide, misturado ao markdown.
+title: Origens da neuropsicologia
+curto: Origens
+objetivo: Ao final desta parte, você consegue situar os casos que deram início à área.
 ---
 
----
-layout: default
----
-
-# `<Nota>` — os quatro tipos
-
-<Nota titulo="Info">
-
-O tipo padrão, com **markdown funcionando** — repare nas linhas em branco.
-
-</Nota>
-
-<Nota tipo="ok" titulo="Funciona">
-
-Para confirmar o caminho certo: "é assim que se faz".
-
-</Nota>
-
-<Nota tipo="alerta" titulo="Cuidado">
-
-Para a pegadinha que a turma sempre cai.
-
-</Nota>
-
-<Nota tipo="erro" titulo="Não faça">
-
-Para o erro que precisa ser nomeado como erro.
-
-</Nota>
-
-<!-- Situação: o aparte. Se o conteúdo é o ponto principal do slide, ele não vai numa <Nota> — vai no corpo. -->
+<!-- secao: abre uma parte e diz o objetivo. "Parte 1 de 4" e a trilha são calculadas sozinhas. -->
 
 ---
-layout: default
----
 
-# `<Grade>` + `<Cartao>`
+# Três marcos
 
-<Grade :cols="3">
-<Cartao rotulo="passo 1" titulo="Comparar">
+<LinhaDoTempo :itens="[
+  { quando: '1848', o_que: 'Phineas Gage', desc: 'Lesão frontal e mudança de comportamento' },
+  { quando: '1861', o_que: 'Paul Broca', desc: 'Lesão frontal esquerda e perda da fala' },
+  { quando: '1874', o_que: 'Carl Wernicke', desc: 'Lesão temporal e prejuízo da compreensão' },
+]" />
 
-Três coisas do **mesmo tipo**, lado a lado.
-
-</Cartao>
-<Cartao rotulo="passo 2" titulo="Escolher" destaque>
-
-O `destaque` pinta um cartão com o accent — um por grade.
-
-</Cartao>
-<Cartao rotulo="passo 3" titulo="Explicar">
-
-Cartão sem `rotulo` também funciona.
-
-</Cartao>
-</Grade>
-
-<Fonte><code>:cols</code> precisa dos dois-pontos — sem eles o Vue passa a string <code>"3"</code>.</Fonte>
-
-<!-- Situação: comparar coisas do mesmo tipo. Duas ou três colunas; com quatro, o texto de cada cartão já não cabe. -->
+<!-- LinhaDoTempo: história, ou etapas de um processo. -->
 
 ---
-layout: default
----
 
-# `<Termo>` e `<Citacao>`
-
-<Termo palavra="Design system" origem="o conjunto de decisões já tomadas">
-
-As peças e as regras que fazem trinta slides parecerem um curso, e não trinta arquivos.
-
-</Termo>
-
-<Citacao autor="Alguém que você cita" fonte="Livro, 1999">
-
-A citação de dentro do slide. Para uma frase ocupando a tela inteira, use o layout `destaque`.
-
-</Citacao>
-
-<!-- Situação: <Termo> é o bloco que a turma copia — a definição formal. <Citacao> é a palavra de outra pessoa, com crédito. -->
-
----
-layout: default
----
-
-# `<Pessoa>` e `<LinhaDoTempo>`
+# Quem é citado
 
 <div class="ds-grid">
 <div>
 
-<Pessoa nome="Com retrato" papel="o campo `foto`" foto="/exemplo-avatar.svg">
+<Pessoa nome="Paul Broca" papel="1824–1880">
 
-O slot é a descrição curta.
+Associou a perda da fala a lesões do lobo frontal esquerdo.
 
 </Pessoa>
 
-<Pessoa nome="Sem retrato" papel="entra um monograma">
+<Pessoa nome="Carl Wernicke" papel="1848–1905">
 
-Assim uma grade de pessoas não fica torta.
+Descreveu um prejuízo da compreensão, com fala fluente.
 
 </Pessoa>
 
 </div>
 <div>
 
-<LinhaDoTempo :itens="[
-{ quando: '1450', o_que: 'Um marco', desc: 'a explicação dele' },
-  { quando: '1501', o_que: 'Outro marco' },
-  { quando: 'hoje', o_que: 'O campo é texto', desc: 'não precisa ser ano' },
-]" />
+<Citacao autor="Autor citado" fonte="Obra, ano">
+
+O texto da citação entra aqui, com o crédito logo abaixo.
+
+</Citacao>
 
 </div>
 </div>
 
-<!-- Situação: <LinhaDoTempo> serve para história e também para processo — "o que acontece em cada etapa". O campo `quando` é texto livre: "etapa 1" funciona igual. -->
+<!-- Pessoa: sem `foto`, entra a inicial. Citacao: a palavra de outra pessoa, com crédito. -->
 
 ---
 layout: secao
-numero: "04"
-title: Markdown puro
-note: Sem componente nenhum. É assim que o texto de todo dia se parece.
+title: Localização das funções
+curto: Localização
+objetivo: Ao final desta parte, você consegue explicar por que uma lesão não prova onde a função mora.
 ---
 
 ---
-layout: default
+
+# Lesão frontal esquerda e fala
+
+<div class="ds-grid">
+
+<Cerebro conjunto="frontal" :lesao="[44, 45]" />
+
+<Relacao
+  lesao="Giro frontal inferior esquerdo"
+  funcao="Produção da fala"
+  sintoma="Fala lenta, com esforço e poucas palavras"
+/>
+
+</div>
+
+<Fonte>Mapa: Atlas ZscorePro</Fonte>
+
+<!-- Cerebro + Relacao: a peça central. Terracota é lesão ou prejuízo; azul é função. -->
+
 ---
 
-# Um slide comum
+# Memória e lobo temporal medial
 
-Parágrafo com **negrito no accent**, *itálico*, `código inline` e um
-[link](https://sli.dev/). O corpo do texto tem largura máxima de 62 caracteres — é
-o que se lê sem cansar.
+<div class="ds-grid">
 
-- Item de lista, com o traço no accent
+<Cerebro vista="medial" :areas="[28, 34, 35, 36]" />
+
+<div>
+
+As áreas em azul-escuro formam o córtex **entorrinal**, **perirrinal** e **para-hipocampal**.
+
+A vista medial mostra o que a lateral esconde.
+
+</div>
+</div>
+
+<Fonte>Mapa: Atlas ZscorePro</Fonte>
+
+<!-- Cerebro vista="medial": `areas` pinta em azul o que é função ou estrutura, sem lesão. -->
+
+---
+
+# Duas lesões, dois padrões
+
+<Comparacao
+  :quadros="['Afasia de Broca', 'Afasia de Wernicke']"
+  :linhas="[
+    { funcao: 'Fluência', valores: ['- Prejudicada', '+ Preservada'] },
+    { funcao: 'Compreensão', valores: ['+ Mais preservada', '- Prejudicada'] },
+    { funcao: 'Repetição', valores: ['- Prejudicada', '- Prejudicada'] },
+  ]"
+/>
+
+Leia na diagonal: o que falha em um quadro se mantém no outro.
+
+<!-- Comparacao: `-` é prejuízo, `+` é preservado. A palavra é obrigatória, a cor só reforça. -->
+
+---
+layout: caso
+kicker: Caso fictício
+title: Mulher, 62 anos, após um AVC
+etapas:
+  - { titulo: O que se observa, texto: "Fala em palavras isoladas. Cumpre ordens simples. Não repete frases." }
+  - { titulo: O que isso sugere, texto: "Produção prejudicada, com compreensão mais preservada." }
+  - { titulo: O que falta testar, texto: "Discuta em dupla antes de avançar.", discutir: true }
+---
+
+<!-- caso: uma etapa por clique. A turma levanta a hipótese antes de vê-la. -->
+
+---
+layout: pergunta
+title: Que padrão de resultados separa a afasia de Broca da de Wernicke?
+resposta: Fluência e compreensão falham em sentidos opostos. A repetição falha nas duas.
+---
+
+<!-- pergunta: prática de recuperação. A resposta aparece no clique. -->
+
+---
+layout: secao
+title: Sistemas funcionais
+curto: Sistemas
+objetivo: Ao final desta parte, você consegue descrever uma função como trabalho de várias regiões.
+---
+
+---
+layout: destaque
+title: Se uma lesão apaga uma função, a função morava ali?
+---
+
+<!-- destaque: uma frase sozinha. -->
+
+---
+
+# Um conceito e um aparte
+
+<Termo palavra="Afasia">
+
+Alteração adquirida da linguagem, causada por lesão cerebral.
+
+</Termo>
+
+<div class="ds-grid" style="gap: var(--ds-space-5)">
+
+<Nota titulo="Na avaliação">
+
+Observe fluência, compreensão, repetição e nomeação.
+
+</Nota>
+
+<Nota tipo="alerta" titulo="Erro comum">
+
+Confundir afasia com dificuldade de articular a fala.
+
+</Nota>
+
+</div>
+
+<!-- Termo: a definição que a turma copia. Nota: o aparte; `alerta` é para o erro de interpretação. -->
+
+---
+
+# Conceitos do mesmo tipo
+
+<Grade :cols="3">
+<Cartao titulo="Codificação">
+
+Transformar a experiência em um registro.
+
+</Cartao>
+<Cartao titulo="Armazenamento" destaque>
+
+Manter o registro ao longo do tempo.
+
+</Cartao>
+<Cartao titulo="Evocação">
+
+Recuperar o registro quando ele é preciso.
+
+</Cartao>
+</Grade>
+
+<!-- Grade + Cartao: duas ou três colunas. `destaque` em no máximo um cartão. -->
+
+---
+layout: secao
+title: Avaliação e prática clínica
+curto: Avaliação
+objetivo: Ao final desta parte, você consegue ligar a queixa a uma hipótese testável.
+---
+
+---
+layout: figura
+imagem: /catalogo-curva-normal.svg
+alt: Curva normal com a faixa abaixo de menos dois desvios-padrão destacada
+legenda: Curva normal, com a faixa abaixo de z = −2 em terracota.
+---
+
+# Figura e texto lado a lado
+
+A imagem é o argumento; o texto comenta.
+
+`lado: esquerda` inverte os dois.
+
+<!-- figura: `imagem`, nunca `src`. Os arquivos ficam em aulas/public/. -->
+
+---
+
+# Markdown puro
+
+Parágrafo com **negrito**, *itálico* e um [link](https://sli.dev/).
+
+- Item de lista
 - Outro item
-  - Sublista fica menor e discreta
+  - Sublista, menor e mais discreta
 
-> A citação em markdown vira o bloco em serifa, com a barra à esquerda.
-
-| campo | o que faz |
+| Etapa | Pergunta |
 |---|---|
-| `title` | vira o nome da aula no índice do site |
-| `info` | a ementa de uma linha |
+| Entrevista | O que mudou, e desde quando? |
+| Testagem | Que funções explicam a queixa? |
+
+<!-- Sem componente nenhum. É assim que o texto de todo dia se parece. -->
 
 ---
 layout: fecho
-title: Onde continuar
+title: O que fica
 pontos:
-  - "O contrato escrito: <code>docs/design-system.md</code>"
-  - "Trocar tudo por um tema npm, ou gerar outro DS: <code>docs/temas.md</code>"
-proximo: Copie uma aula de exemplo e comece a escrever
+  - Uma lesão mostra o que é necessário para a função, não onde ela mora
+  - O que está preservado informa tanto quanto o que falhou
+proximo: a próxima aula
 ---
-
-Layouts e componentes novos entram em `aulas/layouts/` e `aulas/components/` — e ganham
-um slide aqui.

@@ -25,7 +25,7 @@ if (existsSync(dir)) {
 
 const deck = deckDoNumero(num)
 const titulo = deck ? readHeadmatter(deck).title ?? `Aula ${num}` : `Aula ${num}`
-const deckRel = deck ? relative(root, deck) : `aulas/aula-${num}-<slug>.md (ainda não existe)`
+const deckRel = deck ? relative(root, deck).split('\\').join('/') : `aulas/aula-${num}-<slug>.md (ainda não existe)`
 
 const agents = `# Aula ${num} — orquestração
 

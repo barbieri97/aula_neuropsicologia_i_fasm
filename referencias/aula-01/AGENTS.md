@@ -10,7 +10,7 @@ Regras gerais do repositório (slides, design system, armadilhas do Slidev, estr
 
 | | |
 |---|---|
-| Deck | `aulas/aula-01-uma-breve-historia-da-tipografia.md` |
+| Deck | `aulas/aula-01-apresentacao-da-disciplina.md` |
 | Conteúdo | `referencias/aula-01/docs/` — ponto de entrada: [`docs/index.md`](docs/index.md) |
 | Apoio citável | `referencias/aula-01/externos/` |
 | Apoio só para consulta | `referencias/aula-01/privados/` (não versionado) |
@@ -21,10 +21,6 @@ Leia `docs/` nesta ordem antes de mexer no deck. Mantenha a lista em dia quando 
 criado, renomeado ou dividido em pasta.
 
 1. [`docs/index.md`](docs/index.md)
-2. [`docs/01-contexto.md`](docs/01-contexto.md)
-3. [`docs/02-tipos-moveis/index.md`](docs/02-tipos-moveis/index.md)
-4. [`docs/02-tipos-moveis/01-gutenberg.md`](docs/02-tipos-moveis/01-gutenberg.md)
-5. [`docs/02-tipos-moveis/02-difusao.md`](docs/02-tipos-moveis/02-difusao.md)
 
 ## Roteiro da aula
 
@@ -33,16 +29,20 @@ Cada linha é um bloco da aula: de onde vem o conteúdo e como ele vira slide. A
 
 | # | Bloco | Fonte em `docs/` | Layout / componentes | Observação |
 |---|---|---|---|---|
-| 1 | Abertura | `index.md` | `capa` | |
-| 2 | Antes da prensa | `01-contexto.md` | `figura` | manuscrito × impresso |
-| 3 | O sistema de Gutenberg | `02-tipos-moveis/01-gutenberg.md` | `Grade` + `Cartao` | um cartão por componente |
-| 4 | Difusão | `02-tipos-moveis/02-difusao.md` | `LinhaDoTempo` | datas de `externos/linha-do-tempo.csv` |
+| 1 | Abertura | plano de ensino | `capa`, `roteiro` | |
+| 2 | A disciplina | plano de ensino, itens 1, 2, 4 e 7 | tabela, `Grade`, `Nota` | ementa e objetivo geral na íntegra nas notas |
+| 3 | O percurso | plano de ensino, item 3 | `LinhaDoTempo` | por semana, sem datas |
+| 4 | A avaliação | plano de ensino, item 5 | tabela, `Grade` | conferir a soma dos pontos a cada semestre |
+| 5 | A mini-revisão | roteiro do trabalho e lista de temas, do professor | `roteiro` com `inicio`, `Grade` | perguntas dos temas são texto do professor: não reescrever |
+
+Esta aula é a exceção à regra de `docs/`: a fonte é o plano de ensino do semestre e o roteiro da
+mini-revisão, que ficam com o professor, fora do repositório.
 
 ## Como montar
 
 1. Ler `docs/` na ordem acima. Não inventar conteúdo que não esteja lá — se faltar, apontar o
    que falta em vez de preencher.
-2. Seguir o roteiro, bloco a bloco, no deck `aulas/aula-01-uma-breve-historia-da-tipografia.md`.
+2. Seguir o roteiro, bloco a bloco, no deck `aulas/aula-01-apresentacao-da-disciplina.md`.
 3. Imagens vão em `aulas/public/`; créditos e fontes vêm de `docs/` ou `externos/`.
 4. Rodar `npm run lint` e conferir com `npm run dev -- 01`.
 

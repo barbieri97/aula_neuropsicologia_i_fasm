@@ -1,14 +1,17 @@
 /* ============================================================================
    O ponto de entrada do design system.
 
-   O Slidev importa exatamente UM arquivo de estilo do seu projeto — o primeiro
-   que existir entre `styles/index.{ts,js,css}`, `styles.*` e `style.*`, sempre
-   a partir da pasta do .md (aqui: `aulas/`). Ele é carregado DEPOIS do estilo
-   do cliente e do tema, então o que estiver aqui vence no empate.
-
-   Por isso este arquivo só tem @import: quem manda na ordem é esta lista.
-   Arquivo novo em styles/ só passa a valer depois de entrar aqui.
+   O Slidev importa exatamente UM arquivo de estilo do projeto — este, por estar na
+   pasta do .md. Ele é carregado depois do estilo do cliente, então vence no empate.
+   Arquivo novo em styles/ só passa a valer depois de entrar nesta lista.
    ========================================================================== */
+
+/* A fonte vem do npm, não do Google Fonts: a aula funciona sem internet. */
+@import "@fontsource/ibm-plex-sans/latin-400.css";
+@import "@fontsource/ibm-plex-sans/latin-400-italic.css";
+@import "@fontsource/ibm-plex-sans/latin-500.css";
+@import "@fontsource/ibm-plex-sans/latin-ext-400.css";
+@import "@fontsource/ibm-plex-sans/latin-ext-500.css";
 
 @import "./tokens.css"; /* o vocabulário: cor, tipo, espaço */
 @import "./base.css"; /* como o markdown puro se parece */

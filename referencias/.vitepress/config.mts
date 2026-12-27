@@ -80,6 +80,7 @@ export default defineConfig({
   title: 'Referências',
   description: `Material de referência das aulas — ${site.title}`,
   cleanUrls: true,
+  appearance: false, // um tema só, claro, como o das aulas
   lastUpdated: false,
 
   srcExclude: ['**/AGENTS.md', '**/externos/**', '**/privados/**', '**/README.md'],
@@ -91,7 +92,6 @@ export default defineConfig({
     sidebar,
     outline: { level: [2, 3], label: 'Nesta página' },
     docFooter: { prev: 'Anterior', next: 'Próximo' },
-    darkModeSwitchLabel: 'Tema',
     sidebarMenuLabel: 'Menu',
     returnToTopLabel: 'Voltar ao topo',
     notFound: { title: 'Página não encontrada', quote: '', linkText: 'Ir para a visão geral' },

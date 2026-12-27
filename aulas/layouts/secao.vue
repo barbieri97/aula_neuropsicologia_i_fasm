@@ -1,65 +1,54 @@
 <!--
-  secao — divisor: avisa que a aula virou de assunto.
+  secao — abre uma parte da aula e diz o que o aluno vai conseguir fazer ao final dela.
 
   ---
   layout: secao
-  numero: "02"
-  title: Como o fermento trabalha
-  note: O que acontece dentro da massa enquanto ela descansa.
+  title: Localização das funções
+  curto: Localização      # opcional: o nome na trilha, se o título for longo
+  objetivo: Ao final desta parte, você consegue explicar por que uma lesão não prova onde a função mora.
   ---
 
-  `title` e `note` aceitam HTML. Sem `numero`, o bloco grande some.
+  "Parte 2 de 4" e a trilha do rodapé são calculadas a partir dos slides `secao` do deck.
+  `title` e `objetivo` aceitam HTML.
 -->
 <script setup lang="ts">
-// `title` chega pelo objeto `frontmatter`, não como prop — ver o comentário em capa.vue.
+import { usePartes } from '../lib/partes'
+
+// `title` é campo reservado do Slidev e não chega como prop: lê-se pelo objeto `frontmatter`.
+// Ver docs/design-system.md → "Os campos que o Slidev não entrega ao layout".
 const props = defineProps<{
-  numero?: string | number
-  kicker?: string
-  note?: string
+  objetivo?: string
   frontmatter?: Record<string, any>
 }>()
 
 const title = props.frontmatter?.title
+const { secoes, atual } = usePartes()
 </script>
 
 <template>
-  <div class="slidev-layout ds-secao">
-    <span v-if="numero !== undefined" class="numero">{{ numero }}</span>
-    <div class="texto">
-      <p v-if="kicker" class="ds-kicker" v-html="kicker" />
-      <h1 v-if="title" v-html="title" />
-      <p v-if="note" class="ds-lead" v-html="note" />
-      <slot />
-    </div>
+  <div class="slidev-layout ds-escuro ds-secao">
+    <p class="ds-rotulo">Parte {{ atual }} de {{ secoes.length }}</p>
+    <h1 v-if="title" v-html="title" />
+    <p v-if="objetivo" class="objetivo" v-html="objetivo" />
+    <slot />
   </div>
 </template>
 
 <style scoped>
 .ds-secao {
   display: flex;
-  align-items: center;
-  gap: var(--ds-space-7);
-  height: 100%;
-  background: var(--ds-accent-wash);
+  flex-direction: column;
+  justify-content: center;
 }
 
-/* Número em marca-d'água: grande, mas atrás do texto na hierarquia de leitura. */
-.numero {
-  color: var(--ds-accent);
-  font-size: 9rem;
-  font-weight: 800;
-  line-height: 0.8;
-  letter-spacing: -0.05em;
-  opacity: 0.4;
-  font-variant-numeric: tabular-nums;
+.ds-secao :deep(h1) {
+  margin: 0;
+  font-size: var(--ds-text-3xl);
 }
 
-.texto {
-  flex: 1;
-  min-width: 0;
-}
-
-.texto :deep(h1) {
-  margin-bottom: var(--ds-space-3);
+.objetivo {
+  max-width: 40ch;
+  margin-top: var(--ds-space-5);
+  font-size: var(--ds-text-lg);
 }
 </style>

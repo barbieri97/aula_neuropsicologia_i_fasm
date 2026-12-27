@@ -1,7 +1,7 @@
 <!--
-  <Fonte> — o crédito no pé do slide, ancorado embaixo à esquerda.
+  <Fonte> — o crédito no pé do slide, logo acima da trilha.
 
-  <Fonte>IBGE, <em>Censo 2022</em> · gráfico refeito pela autora</Fonte>
+  <Fonte>Autor, <em>Obra</em>, ano</Fonte>
 
   Fica em `position: absolute`, então não empurra o conteúdo: pode aparecer em
   qualquer posição do markdown do slide.
@@ -13,11 +13,11 @@
 </template>
 
 <style scoped>
-.ds-fonte {
+.slidev-layout .ds-fonte {
   position: absolute;
-  left: 3.2rem;
-  right: 3.2rem;
-  bottom: 1.4rem;
+  left: var(--ds-pad-x);
+  right: var(--ds-pad-x);
+  bottom: 3.6rem;
   margin: 0;
   max-width: none;
   color: var(--ds-muted);

@@ -1,115 +1,141 @@
-# O design system das aulas
+# O design system de Neuropsicologia I
 
-O que este repositório traz de fábrica: um design system **local**, escrito em `aulas/`, sem
-tema npm nenhum (`theme: none` no headmatter). Trocar por um tema pronto, ou gerar outro DS do
-zero, é assunto de [`temas.md`](temas.md).
+O visual das aulas é um design system local, escrito em `aulas/`. Ele é sóbrio de propósito: cada
+elemento na tela tem uma função de ensino, e o que não ensina não entra.
 
-Este arquivo é o contrato: o que existe, quando usar cada coisa e as armadilhas do Slidev que
-já custaram um slide.
+Para ver tudo renderizado, `npm run ref` abre `aulas/_design-system.md`, com um slide por peça e a
+situação de uso nas notas.
 
----
+## As regras do visual
 
-## Onde mora cada coisa
+1. **Cor tem significado.** Terracota é lesão ou prejuízo. Azul é função, estrutura ou desempenho
+   preservado. Terracota nunca serve para enfeitar nem para dizer "atenção".
+2. **A cor nunca informa sozinha.** Prejudicado e preservado levam sempre a palavra escrita.
+3. **O cérebro é um mapa.** Ele entra para mostrar onde fica aquilo de que o slide fala.
+4. **O aluno sabe onde está.** A trilha no rodapé mostra as partes da aula e a atual.
+5. **A turma pensa antes de ver.** Casos e perguntas revelam uma etapa por clique.
+6. **Azul-escuro marca mudança**: capa e abertura de parte. Fundo azul-claro marca pergunta.
 
-O Slidev define a raiz do projeto como **a pasta do arquivo `.md`**. As aulas estão em
-`aulas/`, então é lá dentro que ele procura tudo:
+## Que peça usar
 
-```
-aulas/
-├── styles/index.css     ← o único CSS que o Slidev importa (os outros entram por @import)
-│   ├── tokens.css       ← cor, tipo, espaço, forma — a identidade visual inteira
-│   ├── base.css         ← como o markdown puro se parece
-│   └── utilities.css    ← as classes `ds-*` que um slide pode usar
-├── layouts/*.vue        ← a forma do slide (campo `layout:` do frontmatter)
-├── components/*.vue     ← peças usadas dentro do slide (auto-importadas, sem `import`)
-├── lib/asset.ts         ← resolve caminho de imagem contra a base do site
-└── public/              ← imagens; `/foto.png` no markdown = `aulas/public/foto.png`
-```
-
-Uma `public/` ou uma `components/` na **raiz do repositório** não seria vista por ninguém.
-
----
-
-## Tokens
-
-Toda decisão visual está em `aulas/styles/tokens.css`. Layouts e componentes só consomem
-`var(--ds-*)`; nenhum escreve um hex na mão. **Mudar a identidade visual das aulas é editar
-esse arquivo, e só ele** — inclusive a página inicial do site, que lê os mesmos tokens.
-
-| grupo | tokens |
+| O raciocínio | A peça |
 |---|---|
-| cor | `--ds-bg` `--ds-surface` `--ds-ink` `--ds-muted` `--ds-rule` `--ds-accent` `--ds-accent-2` `--ds-ok` `--ds-warn` `--ds-danger` |
-| cor translúcida | `--ds-accent-wash` `--ds-accent-2-wash` `--ds-ink-wash` |
-| tipo | `--ds-font-sans` `--ds-font-serif` `--ds-font-mono`, escala `--ds-text-xs` … `--ds-text-3xl`, `--ds-leading-*`, `--ds-tracking-kicker` |
-| espaço | `--ds-space-1` … `--ds-space-8`, `--ds-pad-slide` |
-| forma | `--ds-radius-sm` `--ds-radius` `--ds-radius-lg` `--ds-border` `--ds-border-thick` `--ds-shadow` |
-
-O tema claro vive em `:root`, o escuro em `.dark` — a classe que o Slidev põe no `<html>`
-conforme o `colorSchema` do headmatter. Nenhuma cor pode existir **só** no bloco `.dark`.
-
-A escala de tipo é fechada: sete tamanhos. Quando um slide parece precisar de um tamanho fora
-dela, quase sempre o problema é conteúdo demais no slide.
-
-### Fontes
-
-Os tokens de fonte pedem Inter / Iowan / JetBrains Mono e caem para as do sistema. Para
-carregá-las de verdade, use o campo do Slidev no headmatter:
-
-```yaml
-fonts:
-  sans: Inter
-  serif: Iowan Old Style
-  mono: JetBrains Mono
-```
-
-Isso faz o site buscar as fontes no Google Fonts em tempo de exibição. As aulas de exemplo
-não usam, de propósito: sem esse campo o deck publicado não depende de rede.
-
----
+| Onde fica? | `<Cerebro>` |
+| O que a lesão causa? | `<Relacao>`, ao lado de um `<Cerebro>` |
+| Em que dois quadros diferem? | `<Comparacao>` |
+| O que esse paciente tem? | layout `caso` |
+| A turma lembra? | layout `pergunta` |
+| O que significa esse termo? | `<Termo>` |
 
 ## Layouts
 
-Vão no campo `layout:` do frontmatter do slide. Os campos de cada um viram props.
+Vão no campo `layout:` do frontmatter. Os campos de cada um viram props.
 
 | layout | quando usar | campos |
 |---|---|---|
-| `capa` | o primeiro slide da aula | `kicker` `title` `subtitle` `meta` |
-| `secao` | avisar que a aula virou de assunto | `numero` `kicker` `title` `note` |
-| `destaque` | uma frase sozinha na tela: a pergunta que abre a discussão, a tese, o número | `kicker` `title` `fonte` |
-| `roteiro` | o índice da aula, ou lista de tópico + explicação | `kicker` `title` `itens[]` `atual` |
-| `figura` | quando a imagem **é** o argumento e o texto comenta | `imagem` `legenda` `lado` `ajuste` |
-| `fecho` | o último slide: o que fica, o que vem | `kicker` `title` `pontos[]` `proximo` |
+| `capa` | o primeiro slide | `kicker` `title` `subtitle` `meta` `areas[]` `vista` |
+| `secao` | abre uma parte da aula e diz o objetivo | `title` `curto` `objetivo` |
+| `roteiro` | o índice da aula | `title` `itens[]` `atual` `inicio` |
+| `caso` | caso clínico em 2 a 4 etapas, uma por clique | `kicker` `title` `etapas[]` |
+| `pergunta` | recuperação de memória; a resposta vem no clique | `title` `instrucao` `resposta` |
+| `destaque` | uma frase sozinha | `title` `fonte` |
+| `figura` | quando a imagem é o argumento | `imagem` `alt` `legenda` `lado` `ajuste` |
+| `fecho` | o último slide | `title` `pontos[]` `proximo` |
 
-Os layouts do próprio Slidev continuam valendo: `default`, `center`, `two-cols`,
-`two-cols-header`, `image-left`, `image-right`, `iframe`, `full`, `none`. Para imagem
-decorativa, `image-right` dá menos trabalho que o `figura`.
+Os layouts do próprio Slidev (`default`, `center`, `two-cols`, `image-right`…) continuam valendo.
+Os campos que aceitam HTML estão indicados no comentário de cada `.vue`.
 
-Campos marcados como "aceita HTML" nos comentários de cada `.vue` são renderizados com
-`v-html` — dá para escrever `<span class="ds-em">assim</span>` dentro de um título.
+**A trilha** (`aulas/slide-top.vue`) e o "Parte 2 de 4" são calculados a partir dos slides `secao`.
+Não há nada para numerar. Se o título da parte for longo, `curto:` define o nome na trilha. Sem
+slides `secao`, a trilha não aparece. Funciona bem com até seis partes.
+
+**No PDF para download**, as respostas de `pergunta` e todas as etapas de `caso` saem visíveis.
 
 ## Componentes
 
-Ficam em `aulas/components/` e são **auto-importados**: basta escrever a tag no markdown.
+Ficam em `aulas/components/` e são auto-importados: basta escrever a tag.
 
 | componente | quando usar |
 |---|---|
-| `<Nota>` | o aparte: `tipo` = `info` (padrão), `ok`, `alerta`, `erro` |
-| `<Grade>` + `<Cartao>` | comparar coisas do mesmo tipo, 2 ou 3 colunas |
-| `<Termo>` | a definição formal — o bloco que a turma copia |
-| `<Citacao>` | a palavra de outra pessoa, dentro de um slide com mais coisas |
-| `<Pessoa>` | quem é essa gente que a aula cita |
-| `<LinhaDoTempo>` | sequência com marcos — história ou processo |
+| `<Cerebro>` | o mapa das áreas de Brodmann |
+| `<Relacao>` | lesão → função → sintoma |
+| `<Comparacao>` | dissociações entre quadros |
+| `<Termo>` | a definição que a turma copia |
+| `<Nota>` | o aparte; `tipo="alerta"` para o erro comum de interpretação |
+| `<Grade>` + `<Cartao>` | conceitos do mesmo tipo, em 2 ou 3 colunas |
+| `<LinhaDoTempo>` | história da área ou etapas de um processo |
+| `<Pessoa>` | quem a aula cita |
+| `<Citacao>` | a palavra de outra pessoa, com crédito |
 | `<Fonte>` | o crédito no pé do slide |
 
-## Utilitários
+### `<Cerebro>`
 
-`ds-kicker` `ds-lead` `ds-muted` `ds-em` `ds-em-2` `ds-small` `ds-grid` `ds-stack` `ds-rule`.
-O UnoCSS do Slidev também está ligado (`text-sm`, `mt-4`, `grid`…) — use-o para ajuste
-pontual, e as classes `ds-*` para o que tem significado editorial.
+```md
+<Cerebro conjunto="frontal" :lesao="[44, 45]" />
+<Cerebro vista="medial" :areas="[28, 34, 35, 36]" />
+```
 
-Para ver tudo renderizado em vez de lido: **`npm run ref`** abre `aulas/_design-system.md`,
-que tem um slide por layout e por componente, com a situação de uso nas notas. O nome começa
-com `_`, então o site não o publica.
+| campo | o que faz |
+|---|---|
+| `vista` | `lateral` (padrão) ou `medial` |
+| `areas` | áreas em azul, pelo número de Brodmann |
+| `lesao` | áreas em terracota |
+| `conjunto` | um lobo inteiro em azul-claro: `frontal` `parietal` `temporal` `occipital` `limbico` |
+| `descricao` | texto para leitor de tela; sem ele, é montado a partir das áreas |
+
+Algumas áreas só existem em uma das vistas: 44 e 45 só na lateral, 28 e 34 só na medial. Pedir uma
+área ausente mostra um aviso no console do navegador.
+
+Os desenhos (`aulas/lib/brodmann-lateral.svg` e `brodmann-medial.svg`) vêm do
+[atlas do ZscorePro](https://www.zscorepro.com.br/simulacoes/broadman-areas). São cópias: mudança no
+atlas não chega aqui sozinha.
+
+### `<Comparacao>`
+
+```md
+<Comparacao
+  :quadros="['Afasia de Broca', 'Afasia de Wernicke']"
+  :linhas="[
+    { funcao: 'Fluência', valores: ['- Prejudicada', '+ Preservada'] },
+  ]"
+/>
+```
+
+`-` no começo do valor é prejuízo e `+` é preservado. Sem sinal, o texto fica neutro.
+
+## Onde mora cada coisa
+
+O Slidev usa como raiz a pasta do arquivo `.md`, então tudo fica dentro de `aulas/`. Uma `public/`
+ou `components/` na raiz do repositório seria ignorada.
+
+```
+aulas/
+├── styles/        tokens.css (cor, tipo, espaço) · base.css (markdown) · utilities.css (ds-*)
+├── layouts/       a forma do slide
+├── components/    as peças de dentro do slide
+├── slide-top.vue  a trilha
+├── lib/           asset.ts · partes.ts · os SVGs do cérebro
+└── public/        imagens; `/foto.png` no markdown = aulas/public/foto.png
+```
+
+## Tokens e utilitários
+
+Toda decisão visual está em `aulas/styles/tokens.css`. Layouts e componentes só usam `var(--ds-*)`.
+A página inicial do site e o VitePress leem o mesmo arquivo.
+
+| grupo | tokens |
+|---|---|
+| base | `--ds-bg` `--ds-surface` `--ds-ink` `--ds-titulo` `--ds-muted` `--ds-rule` `--ds-accent` |
+| significado | `--ds-funcao` `--ds-funcao-suave` `--ds-lesao` |
+| azul-escuro | `--ds-deep` e `--ds-deep-*` |
+| tipo | `--ds-font-*`, `--ds-text-xs` … `--ds-text-3xl`, `--ds-leading-*` |
+| espaço e forma | `--ds-space-1` … `--ds-space-8`, `--ds-pad-*`, `--ds-radius`, `--ds-border` |
+
+Classes para o markdown: `ds-grid` (duas colunas), `ds-lead`, `ds-muted`, `ds-small`, `ds-rotulo`,
+`ds-funcao`, `ds-lesao` e `ds-escuro`, que troca as cores de tudo o que está dentro dela.
+
+O tema é um só, claro: toda aula leva `colorSchema: light`. A fonte é IBM Plex Sans, instalada pelo
+npm, e os slides não dependem de internet.
 
 ---
 
@@ -178,13 +204,9 @@ Vale em qualquer nível de aninhamento — `<Cartao>` dentro de `<Grade>` també
 
 ## As regras de sempre
 
-- **Todo frontmatter é cercado por `---` em cima e embaixo.** Entre dois slides sem corpo
-  aparecem duas linhas `---` seguidas — está certo. Compartilhar um `---` entre dois blocos
-  quebra o parse do arquivo inteiro.
-- **O bloco de abertura é headmatter e frontmatter do primeiro slide ao mesmo tempo.** O
-  `title:` dele é o título do deck **e** o título que a `capa` mostra: não repita o campo.
-- **CSS solto num slide é sinal de que falta um layout ou um componente.** A exceção honesta
-  é o desenho que só existe naquele slide (o catálogo de cores em `_design-system.md` é um
-  exemplo). Se você escreveria o mesmo `<style>` duas vezes, vire componente.
-- Um layout ou componente novo **ganha um slide em `aulas/_design-system.md`**. É o que
-  mantém o catálogo confiável.
+- **Todo frontmatter é cercado por `---` em cima e embaixo.** Entre dois slides sem corpo aparecem
+  duas linhas `---` seguidas, e está certo.
+- **O bloco de abertura é headmatter e frontmatter do primeiro slide ao mesmo tempo.** O `title:`
+  dele é o título do deck e o que a `capa` mostra: não repita o campo.
+- **CSS solto num slide é sinal de que falta um layout ou um componente.**
+- **Layout ou componente novo ganha um slide em `aulas/_design-system.md`.**

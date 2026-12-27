@@ -1,7 +1,18 @@
-/* A cor da disciplina, vinda dos tokens das aulas. O fallback é o padrão do VitePress. */
+/* As cores e a fonte das aulas (aulas/styles/tokens.css) no tema padrão do VitePress. */
 :root {
-  --vp-c-brand-1: var(--ds-accent, #3451b2);
-  --vp-c-brand-2: var(--ds-accent, #3a5ccc);
-  --vp-c-brand-3: var(--ds-accent, #5672cd);
-  --vp-c-brand-soft: var(--ds-accent-wash, rgba(100, 108, 255, 0.14));
+  --vp-c-brand-1: var(--ds-accent);
+  --vp-c-brand-2: var(--ds-deep-surface);
+  --vp-c-brand-3: var(--ds-deep);
+  --vp-c-brand-soft: var(--ds-surface);
+  --vp-c-bg: var(--ds-bg);
+  --vp-c-bg-alt: var(--ds-surface);
+  --vp-c-text-1: var(--ds-ink);
+  --vp-c-text-2: var(--ds-muted);
+  --vp-c-divider: var(--ds-rule);
+  --vp-font-family-base: var(--ds-font-sans);
+}
+
+.vp-doc :is(h1, h2, h3) {
+  color: var(--ds-titulo);
+  font-weight: 500;
 }

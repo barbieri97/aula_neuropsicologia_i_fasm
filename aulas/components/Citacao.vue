@@ -1,12 +1,13 @@
 <!--
-  <Citacao> — a palavra de outra pessoa, com crédito.
+  <Citacao> — a palavra de outra pessoa, com crédito, dentro de um slide com mais coisas.
 
-  <Citacao autor="Elizabeth Eisenstein" fonte="A revolução da imprensa, 1979">
-  A prensa não criou a leitura. Ela criou o leitor que compara.
+  <Citacao autor="Nome do autor" fonte="Obra, ano">
+
+  O texto citado.
+
   </Citacao>
 
-  Para uma frase de efeito ocupando o slide inteiro, o layout `destaque` serve
-  melhor — este componente é para citação dentro de um slide com outras coisas.
+  Para uma frase ocupando o slide inteiro, use o layout `destaque`.
 -->
 <script setup lang="ts">
 defineProps<{
@@ -19,8 +20,7 @@ defineProps<{
   <figure class="ds-citacao">
     <blockquote><slot /></blockquote>
     <figcaption v-if="autor || fonte">
-      <span v-if="autor" class="autor">{{ autor }}</span>
-      <span v-if="fonte" class="fonte">{{ fonte }}</span>
+      {{ autor }}<span v-if="fonte" class="ds-muted"><template v-if="autor">, </template>{{ fonte }}</span>
     </figcaption>
   </figure>
 </template>
@@ -30,36 +30,16 @@ defineProps<{
   margin: var(--ds-space-5) 0;
 }
 
-blockquote {
+.slidev-layout .ds-citacao blockquote {
   margin: 0;
-  padding: 0 0 0 var(--ds-space-5);
-  border-left: var(--ds-border-thick) solid var(--ds-accent);
-  font-family: var(--ds-font-serif);
-  font-size: var(--ds-text-lg);
-  font-style: italic;
-  line-height: var(--ds-leading-normal);
 }
 
-blockquote :deep(p) {
+.ds-citacao :deep(p) {
   margin: 0;
-  max-width: none;
 }
 
 figcaption {
-  display: flex;
-  align-items: baseline;
-  gap: var(--ds-space-3);
-  flex-wrap: wrap;
-  margin-top: var(--ds-space-3);
-  padding-left: calc(var(--ds-space-5) + var(--ds-border-thick));
+  margin-top: var(--ds-space-2);
   font-size: var(--ds-text-sm);
-}
-
-.autor {
-  font-weight: 650;
-}
-
-.fonte {
-  color: var(--ds-muted);
 }
 </style>

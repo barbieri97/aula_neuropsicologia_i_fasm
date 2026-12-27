@@ -1,8 +1,8 @@
-// Tema padrão do VitePress, com a cor de destaque das aulas (aulas/styles/tokens.css).
-// O glob não quebra se o design system local for removido: aí fica o azul do VitePress.
+// Tema padrão do VitePress com as cores e a fonte das aulas.
 import DefaultTheme from 'vitepress/theme'
+import '@fontsource/ibm-plex-sans/latin-400.css'
+import '@fontsource/ibm-plex-sans/latin-500.css'
+import '../../../aulas/styles/tokens.css'
 import './custom.css'
-
-import.meta.glob('../../../aulas/styles/tokens.css', { eager: true })
 
 export default DefaultTheme

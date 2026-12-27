@@ -1,33 +1,34 @@
 <!--
-  figura — imagem de um lado, texto do outro.
+  figura — imagem de um lado, texto do outro. Para quando a imagem é o argumento.
 
   ---
   layout: figura
-  imagem: /exemplo-figura.svg
-  legenda: Duas séries medidas na mesma escala.
+  imagem: /ressonancia.png
+  legenda: Corte axial. Fonte da imagem.
   lado: direita        # onde fica a IMAGEM (padrão: direita)
-  ajuste: contain      # contain (padrão, mostra a figura inteira) | cover
+  ajuste: contain      # contain (padrão, mostra inteira) | cover
+  alt: Descrição da imagem para leitor de tela
   ---
 
-  # O título vai no markdown, como em qualquer slide
+  # O título vai no markdown
 
-  O caminho da imagem é absoluto e sem a pasta: `/arquivo.svg` procura em
-  `aulas/public/arquivo.svg`. `legenda` aceita HTML.
+  `/arquivo.png` procura em `aulas/public/arquivo.png`. `legenda` aceita HTML.
 
   O campo se chama `imagem` e não `src` de propósito: `src` é reservado pelo Slidev
-  (importa outro .md) e um slide que o usasse para imagem sumiria do deck, sem erro.
+  (importa outro .md) e faria o slide sumir, sem erro. Para o mapa do cérebro, use <Cerebro>.
 -->
 <script setup lang="ts">
-// `asset()` é obrigatório em caminho que chega por prop — sem ele a imagem some quando o
-// site é publicado em subdiretório. O porquê está em aulas/lib/asset.ts.
+// `asset()` é obrigatório em caminho que chega por prop — o porquê está em aulas/lib/asset.ts.
 import { asset } from '../lib/asset'
 
 const props = withDefaults(defineProps<{
   imagem?: string
   legenda?: string
+  alt?: string
   lado?: 'direita' | 'esquerda'
   ajuste?: 'contain' | 'cover'
 }>(), {
+  alt: '',
   lado: 'direita',
   ajuste: 'contain',
 })
@@ -38,8 +39,8 @@ const arquivo = asset(props.imagem)
 <template>
   <div class="slidev-layout ds-figura" :class="`img-${lado}`">
     <div class="texto"><slot /></div>
-    <figure class="figura">
-      <img v-if="arquivo" :src="arquivo" :style="{ objectFit: ajuste }" alt="">
+    <figure>
+      <img v-if="arquivo" :src="arquivo" :style="{ objectFit: ajuste }" :alt="alt">
       <figcaption v-if="legenda" class="ds-small" v-html="legenda" />
     </figure>
   </div>
@@ -48,35 +49,26 @@ const arquivo = asset(props.imagem)
 <style scoped>
 .ds-figura {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--ds-space-7);
   align-items: center;
-  height: 100%;
 }
 
-/* A ordem visual muda; a ordem no DOM não — o texto continua vindo primeiro
-   para quem lê com leitor de tela. */
+/* A ordem visual muda; no DOM o texto continua vindo primeiro, para leitor de tela. */
 .ds-figura.img-esquerda .texto {
   order: 2;
 }
 
-.figura {
-  display: flex;
-  flex-direction: column;
-  gap: var(--ds-space-3);
+figure {
   margin: 0;
-  min-width: 0;
-  max-height: 100%;
 }
 
-.figura img {
+figure img {
   width: 100%;
-  max-height: 62vh;
-  border-radius: var(--ds-radius);
+  max-height: 350px;
 }
 
 figcaption {
-  padding-left: var(--ds-space-3);
-  border-left: 2px solid var(--ds-rule);
+  margin-top: var(--ds-space-3);
 }
 </style>
