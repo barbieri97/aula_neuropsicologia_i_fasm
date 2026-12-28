@@ -14,3 +14,8 @@ referencias/.vitepress/dist
 # mas nada do que vai dentro dela é versionado.
 referencias/*/privados/*
 !referencias/*/privados/.gitkeep
+
+# Senhas e chaves: só o modelo (.env.example), sem valores, é versionado.
+.env
+.env.*
+!.env.example

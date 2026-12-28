@@ -96,6 +96,22 @@ inicial só existe depois do `npm run build` — é o build que dá a cada deck 
 Para adicionar uma aula nova: crie o `.md` em `aulas/`, commit, push. O workflow builda e
 publica — nenhuma config precisa ser tocada.
 
+## Senhas e chaves
+
+Quando uma tarefa precisar de senha, chave ou token, procure no **`.env`** da raiz do repositório.
+Ele fica só na máquina local; o **`.env.example`**, versionado, lista os nomes das variáveis sem os
+valores.
+
+- **Leia só a variável de que precisa** e use-a apenas no serviço a que ela pertence. Não imprima o
+  valor no terminal, na resposta nem em log.
+- **Nunca copie um valor do `.env`** para deck, `docs/`, script, commit ou qualquer arquivo
+  versionado: o site é público.
+- **Não use o prefixo `VITE_`** no nome: o Vite pode embutir essas variáveis no site publicado.
+- Se a variável não existir ou estiver vazia, **peça ao professor que a preencha no `.env`**, não
+  que mande a senha na conversa. Variável nova entra também no `.env.example`, só com o nome.
+- Nenhum script carrega o `.env` sozinho. Para um script Node que precise dele:
+  `node --env-file=.env scripts/<script>.mjs`.
+
 ## Referências
 
 ```
@@ -125,6 +141,21 @@ referencias/
 
 Nova aula: `npm run nova-referencia -- NN` cria a pasta com `AGENTS.md`, `docs/index.md`,
 `externos/` e `privados/`, já apontando para o deck `aulas/aula-NN-*.md` se ele existir.
+
+### Livros da ementa
+
+`referencias/referencias-ementa/` guarda os cinco livros da disciplina em PDF. **Não leia os PDFs
+inteiros**: o que há em cada página já está mapeado em
+**[`docs/referencias-ementa/index.md`](docs/referencias-ementa/index.md)**.
+
+1. Ache o assunto no índice por tema, ou o teste em
+   [`indice-instrumentos.md`](docs/referencias-ementa/indice-instrumentos.md).
+2. Confirme no mapa do livro e abra só as páginas indicadas, pelo número da página **do PDF**.
+3. **O mapa não é fonte: leia a página no livro** antes de escrever ou citar qualquer coisa. Ele diz
+   onde está o assunto, não o que o autor afirma. Sem acesso ao PDF, deixe `[preencher: …]`.
+4. Os livros têm direitos autorais: valem para eles as mesmas regras de `privados/`.
+
+Achou erro no mapa? Corrija a linha, em vez de refazer o mapeamento.
 
 ### VitePress
 
