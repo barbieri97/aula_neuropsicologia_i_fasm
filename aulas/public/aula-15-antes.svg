@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 285" font-family="IBM Plex Sans, Segoe UI, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10Z" fill="#52637a"/></marker></defs>
+<text x="430" y="22" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">Índice da pessoa na mesma tarefa (média da população: 100)</text>
+<text x="210" y="54" font-size="20" fill="#16304f" text-anchor="middle" font-weight="500">Marina, engenheira</text>
+<path d="M40,250L380,250" stroke="#cbd7e5" stroke-width="2" fill="none" />
+<path d="M110,77.19999999999999L310,178.0" stroke="#a8482a" stroke-width="4" fill="none" />
+<circle cx="110" cy="77.19999999999999" r="8" fill="#1f4e85"/>
+<circle cx="310" cy="178.0" r="8" fill="#a8482a"/>
+<text x="92" y="83.19999999999999" font-size="20" fill="#16304f" text-anchor="end" font-weight="500">118</text>
+<text x="328" y="184.0" font-size="20" fill="#16304f" text-anchor="start" font-weight="500">90</text>
+<text x="110" y="274" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">antes (estimado)</text>
+<text x="310" y="274" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">agora (medido)</text>
+<text x="650" y="54" font-size="20" fill="#16304f" text-anchor="middle" font-weight="500">José, pedreiro</text>
+<path d="M480,250L820,250" stroke="#cbd7e5" stroke-width="2" fill="none" />
+<path d="M550,178.0L750,178.0" stroke="#1f4e85" stroke-width="4" fill="none" />
+<circle cx="550" cy="178.0" r="8" fill="#1f4e85"/>
+<circle cx="750" cy="178.0" r="8" fill="#1f4e85"/>
+<text x="532" y="184.0" font-size="20" fill="#16304f" text-anchor="end" font-weight="500">90</text>
+<text x="768" y="184.0" font-size="20" fill="#16304f" text-anchor="start" font-weight="500">90</text>
+<text x="550" y="274" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">antes (estimado)</text>
+<text x="750" y="274" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">agora (medido)</text>
+</svg>

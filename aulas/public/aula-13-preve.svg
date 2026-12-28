@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 866 270" width="866" height="270" role="img" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif"><title>Correlação da inteligência medida com escolaridade, ocupação e renda</title><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f4e85"/></marker></defs>
+<text x="1" y="22" font-size="19" fill="#16304f" text-anchor="start" font-weight="500">Escolaridade alcançada</text>
+<rect x="1" y="32" width="780" height="38" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5" />
+<rect x="1" y="32" width="436.8" height="38" rx="4" fill="#1f4e85" stroke="none" stroke-width="1.5" />
+<text x="450.8" y="59" font-size="22" fill="#16304f" text-anchor="start" font-weight="500">0,56</text>
+<text x="1" y="106" font-size="19" fill="#16304f" text-anchor="start" font-weight="500">Ocupação</text>
+<rect x="1" y="116" width="780" height="38" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5" />
+<rect x="1" y="116" width="335.4" height="38" rx="4" fill="#1f4e85" stroke="none" stroke-width="1.5" />
+<text x="349.4" y="143" font-size="22" fill="#16304f" text-anchor="start" font-weight="500">0,43</text>
+<text x="1" y="190" font-size="19" fill="#16304f" text-anchor="start" font-weight="500">Renda</text>
+<rect x="1" y="200" width="780" height="38" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5" />
+<rect x="1" y="200" width="156.0" height="38" rx="4" fill="#1f4e85" stroke="none" stroke-width="1.5" />
+<text x="170.0" y="227" font-size="22" fill="#16304f" text-anchor="start" font-weight="500">0,20</text>
+<text x="781" y="264" font-size="16" fill="#52637a" text-anchor="end" font-weight="400">1,00 seria previsão perfeita</text>
+</svg>

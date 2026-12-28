@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 318" width="860" height="318" role="img"><title>Extensão da cirurgia de H.M.</title><desc>O cirurgião estimou 8 centímetros a partir da ponta do lobo temporal. A ressonância mostrou pouco mais de 5. O exame do cérebro confirmou cerca de 2,4 centímetros de hipocampo restantes de cada lado</desc><defs>
+<marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f4e85"/></marker>
+<marker id="m" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#52637a"/></marker>
+<marker id="l" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a8482a"/></marker>
+</defs><g font-family="'IBM Plex Sans','Segoe UI',system-ui,sans-serif">
+<path d="M250 40V250" fill="none" stroke="#cbd7e5" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="250" y="30" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">0</text>
+<path d="M320 40V250" fill="none" stroke="#cbd7e5" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="320" y="30" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">1</text>
+<path d="M390 40V250" fill="none" stroke="#cbd7e5" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="390" y="30" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">2</text>
+<path d="M460 40V250" fill="none" stroke="#cbd7e5" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="460" y="30" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">3</text>
+<path d="M530 40V250" fill="none" stroke="#cbd7e5" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="530" y="30" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">4</text>
+<path d="M600 40V250" fill="none" stroke="#cbd7e5" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="600" y="30" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">5</text>
+<path d="M670 40V250" fill="none" stroke="#cbd7e5" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="670" y="30" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">6</text>
+<path d="M740 40V250" fill="none" stroke="#cbd7e5" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="740" y="30" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">7</text>
+<path d="M810 40V250" fill="none" stroke="#cbd7e5" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="810" y="30" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">8</text>
+<text x="826" y="30" font-size="16" fill="#52637a" text-anchor="start" font-weight="400">cm</text>
+<text x="235" y="80" font-size="18" fill="#14243b" text-anchor="end" font-weight="600">O cirurgião estimou</text>
+<text x="235" y="103" font-size="16" fill="#52637a" text-anchor="end" font-weight="400">1957</text>
+<rect x="250" y="62" width="560" height="48" rx="4" fill="none" stroke="#a8482a" stroke-width="2.5" stroke-dasharray="7 6"/>
+<text x="530" y="93" font-size="18" fill="#a8482a" text-anchor="middle" font-weight="600">retirada de até 8 cm</text>
+<text x="235" y="148" font-size="18" fill="#14243b" text-anchor="end" font-weight="600">A ressonância mostrou</text>
+<text x="235" y="171" font-size="16" fill="#52637a" text-anchor="end" font-weight="400">1992 e 1993</text>
+<rect x="250" y="130" width="367.5" height="48" rx="4" fill="#a8482a" stroke="none" stroke-width="1.5"/>
+<text x="432.0" y="161" font-size="18" fill="#f8fafc" text-anchor="middle" font-weight="600">retirada de pouco mais de 5 cm</text>
+<text x="235" y="216" font-size="18" fill="#14243b" text-anchor="end" font-weight="600">O exame do cérebro achou</text>
+<text x="235" y="239" font-size="16" fill="#52637a" text-anchor="end" font-weight="400">2014</text>
+<rect x="617.5" y="198" width="168.0" height="48" rx="4" fill="#1f4e85" stroke="none" stroke-width="1.5"/>
+<text x="701.5" y="220" font-size="16" fill="#f8fafc" text-anchor="middle" font-weight="600">2,4 cm de</text>
+<text x="701.5" y="239" font-size="16" fill="#f8fafc" text-anchor="middle" font-weight="600">hipocampo</text>
+<text x="607.5" y="228" font-size="17" fill="#1f4e85" text-anchor="end" font-weight="600">parte de trás, preservada</text>
+<text x="250" y="284" font-size="17" fill="#52637a" text-anchor="start" font-weight="400">distância a partir da ponta do lobo temporal</text>
+<text x="250" y="308" font-size="16" fill="#52637a" text-anchor="start" font-weight="400">posição da faixa azul: aproximada</text>
+</g></svg>

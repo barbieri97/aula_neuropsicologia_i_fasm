@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 372" width="870" height="372" role="img"><title>Taxonomia da memória de longo prazo</title><desc>Declarativa, com episódica e semântica, ligada ao lobo temporal medial; não declarativa, com habilidades e hábitos, pré-ativação, condicionamento e aprendizagem não associativa</desc><defs>
+<marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f4e85"/></marker>
+<marker id="m" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#52637a"/></marker>
+<marker id="l" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a8482a"/></marker>
+</defs><g font-family="'IBM Plex Sans','Segoe UI',system-ui,sans-serif">
+<rect x="300" y="4" width="270" height="42" rx="4" fill="#1f4e85" stroke="none" stroke-width="1.5"/>
+<text x="435" y="32" font-size="20" fill="#f8fafc" text-anchor="middle" font-weight="600">Memória de longo prazo</text>
+<path d="M435 46V66M165 66H610M165 66V84M610 66V84" fill="none" stroke="#a9c3e0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="25" y="84" width="280" height="62" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5"/>
+<text x="165" y="110" font-size="20" fill="#1f4e85" text-anchor="middle" font-weight="600">Declarativa</text>
+<text x="165" y="134" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">dá para contar</text>
+<rect x="440" y="84" width="340" height="62" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5"/>
+<text x="610" y="110" font-size="20" fill="#1f4e85" text-anchor="middle" font-weight="600">Não declarativa</text>
+<text x="610" y="134" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">aparece no desempenho</text>
+<path d="M165 146V164M80 164H250M80 164V180M250 164V180M610 146V164M424 164H796M424 164V180M548 164V180M672 164V180M796 164V180" fill="none" stroke="#a9c3e0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="3.0" y="180" width="154" height="62" rx="4" fill="#f8fafc" stroke="#a9c3e0" stroke-width="2"/>
+<text x="80" y="217" font-size="18" fill="#14243b" text-anchor="middle" font-weight="600">Episódica</text>
+<text x="80" y="268" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">o que vivi</text>
+<text x="80" y="289" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">ontem</text>
+<rect x="173.0" y="180" width="154" height="62" rx="4" fill="#f8fafc" stroke="#a9c3e0" stroke-width="2"/>
+<text x="250" y="217" font-size="18" fill="#14243b" text-anchor="middle" font-weight="600">Semântica</text>
+<text x="250" y="268" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">o que sei</text>
+<text x="250" y="289" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">do mundo</text>
+<rect x="365.0" y="180" width="118" height="62" rx="4" fill="#f8fafc" stroke="#a9c3e0" stroke-width="2"/>
+<text x="424" y="206" font-size="17" fill="#14243b" text-anchor="middle" font-weight="600">Habilidades</text>
+<text x="424" y="229" font-size="17" fill="#14243b" text-anchor="middle" font-weight="600">e hábitos</text>
+<text x="424" y="268" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">pedalar,</text>
+<text x="424" y="289" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">digitar</text>
+<text x="424" y="330" font-size="16" fill="#1f4e85" text-anchor="middle" font-weight="600">núcleos</text>
+<text x="424" y="352" font-size="16" fill="#1f4e85" text-anchor="middle" font-weight="600">da base</text>
+<rect x="489.0" y="180" width="118" height="62" rx="4" fill="#f8fafc" stroke="#a9c3e0" stroke-width="2"/>
+<text x="548" y="206" font-size="17" fill="#14243b" text-anchor="middle" font-weight="600">Pré-</text>
+<text x="548" y="229" font-size="17" fill="#14243b" text-anchor="middle" font-weight="600">ativação</text>
+<text x="548" y="268" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">reconhecer</text>
+<text x="548" y="289" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">mais rápido</text>
+<text x="548" y="330" font-size="16" fill="#1f4e85" text-anchor="middle" font-weight="600">neocórtex</text>
+<rect x="613.0" y="180" width="118" height="62" rx="4" fill="#f8fafc" stroke="#a9c3e0" stroke-width="2"/>
+<text x="672" y="206" font-size="17" fill="#14243b" text-anchor="middle" font-weight="600">Condicio-</text>
+<text x="672" y="229" font-size="17" fill="#14243b" text-anchor="middle" font-weight="600">namento</text>
+<text x="672" y="268" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">reagir ao</text>
+<text x="672" y="289" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">sinal</text>
+<text x="672" y="330" font-size="16" fill="#1f4e85" text-anchor="middle" font-weight="600">amígdala,</text>
+<text x="672" y="352" font-size="16" fill="#1f4e85" text-anchor="middle" font-weight="600">cerebelo</text>
+<rect x="737.0" y="180" width="118" height="62" rx="4" fill="#f8fafc" stroke="#a9c3e0" stroke-width="2"/>
+<text x="796" y="206" font-size="17" fill="#14243b" text-anchor="middle" font-weight="600">Não</text>
+<text x="796" y="229" font-size="17" fill="#14243b" text-anchor="middle" font-weight="600">associativa</text>
+<text x="796" y="268" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">acostumar-se</text>
+<text x="796" y="289" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">ao ruído</text>
+<text x="796" y="330" font-size="16" fill="#1f4e85" text-anchor="middle" font-weight="600">vias</text>
+<text x="796" y="352" font-size="16" fill="#1f4e85" text-anchor="middle" font-weight="600">reflexas</text>
+<path d="M10 308H860" fill="none" stroke="#cbd7e5" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="165" y="330" font-size="16" fill="#1f4e85" text-anchor="middle" font-weight="600">lobo temporal medial</text>
+<text x="165" y="352" font-size="16" fill="#1f4e85" text-anchor="middle" font-weight="600">e diencéfalo</text>
+</g></svg>

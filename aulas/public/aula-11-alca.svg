@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 866 320" width="866" height="320" role="img" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif"><title>Alça frontossubcortical</title><defs><marker id="s52637a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#52637a"/></marker><marker id="s1f4e85" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f4e85"/></marker><marker id="s16304f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#16304f"/></marker></defs>
+<rect x="88" y="2" width="280" height="82" rx="4" fill="#16304f" stroke="none" stroke-width="1.5" />
+<text x="228" y="37" font-size="20" fill="#f1f5fa" text-anchor="middle" font-weight="500" >Córtex pré-frontal</text>
+<text x="228" y="64" font-size="17" fill="#b4c9e4" text-anchor="middle" font-weight="400" >define a meta</text>
+<rect x="498" y="2" width="280" height="82" rx="4" fill="#e3ecf6" stroke="#1f4e85" stroke-width="1.5" />
+<text x="638" y="37" font-size="20" fill="#16304f" text-anchor="middle" font-weight="500" >Estriado</text>
+<text x="638" y="64" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400" >caudado, acumbente</text>
+<rect x="498" y="232" width="280" height="82" rx="4" fill="#e3ecf6" stroke="#1f4e85" stroke-width="1.5" />
+<text x="638" y="267" font-size="20" fill="#16304f" text-anchor="middle" font-weight="500" >Pálido e substância negra</text>
+<text x="638" y="294" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400" >vias direta e indireta</text>
+<rect x="88" y="232" width="280" height="82" rx="4" fill="#e3ecf6" stroke="#1f4e85" stroke-width="1.5" />
+<text x="228" y="267" font-size="20" fill="#16304f" text-anchor="middle" font-weight="500" >Tálamo</text>
+<text x="228" y="294" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400" >projeta de volta ao córtex</text>
+<line x1="372" y1="43" x2="492" y2="43" stroke="#1f4e85" stroke-width="4" marker-end="url(#s1f4e85)" />
+<line x1="638" y1="88" x2="638" y2="226" stroke="#1f4e85" stroke-width="4" marker-end="url(#s1f4e85)" />
+<line x1="494" y1="273" x2="374" y2="273" stroke="#1f4e85" stroke-width="4" marker-end="url(#s1f4e85)" />
+<line x1="228" y1="228" x2="228" y2="90" stroke="#1f4e85" stroke-width="4" marker-end="url(#s1f4e85)" />
+<text x="433" y="152" font-size="18" fill="#14243b" text-anchor="middle" font-weight="500" >Uma lesão em qualquer ponto</text>
+<text x="433" y="178" font-size="18" fill="#14243b" text-anchor="middle" font-weight="500" >da alça pode dar um quadro parecido</text>
+</svg>

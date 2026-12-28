@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 346" width="800" height="346" role="img" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif"><title>Três componentes que se sobrepõem em parte</title><defs><marker id="s52637a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#52637a"/></marker><marker id="s1f4e85" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f4e85"/></marker><marker id="s16304f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#16304f"/></marker></defs>
+<circle cx="170" cy="125" r="118" fill="#a9c3e0" fill-opacity=".45" stroke="#1f4e85" stroke-width="2"/>
+<circle cx="310" cy="125" r="118" fill="#a9c3e0" fill-opacity=".45" stroke="#1f4e85" stroke-width="2"/>
+<circle cx="240" cy="225" r="118" fill="#a9c3e0" fill-opacity=".45" stroke="#1f4e85" stroke-width="2"/>
+<text x="122" y="88" font-size="20" fill="#16304f" text-anchor="middle" font-weight="500" >Alternância</text>
+<text x="122" y="112" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400" >trocar de regra</text>
+<text x="350" y="78" font-size="20" fill="#16304f" text-anchor="middle" font-weight="500" >Atualização</text>
+<text x="360" y="100" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400" >renovar o que</text>
+<text x="362" y="121" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400" >está em mente</text>
+<text x="240" y="285" font-size="20" fill="#16304f" text-anchor="middle" font-weight="500" >Inibição</text>
+<text x="240" y="309" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400" >segurar o hábito</text>
+<text x="240" y="152" font-size="18" fill="#16304f" text-anchor="middle" font-weight="500" >em</text>
+<text x="240" y="173" font-size="18" fill="#16304f" text-anchor="middle" font-weight="500" >comum</text>
+<text x="500" y="70" font-size="20" fill="#16304f" text-anchor="start" font-weight="500" >Unidade</text>
+<text x="500" y="96" font-size="18" fill="#14243b" text-anchor="start" font-weight="400" >Quem vai bem em uma tende</text>
+<text x="500" y="120" font-size="18" fill="#14243b" text-anchor="start" font-weight="400" >a ir bem nas outras.</text>
+<text x="500" y="180" font-size="20" fill="#16304f" text-anchor="start" font-weight="500" >Diversidade</text>
+<text x="500" y="206" font-size="18" fill="#14243b" text-anchor="start" font-weight="400" >As três se separam: cada uma pesa</text>
+<text x="500" y="230" font-size="18" fill="#14243b" text-anchor="start" font-weight="400" >mais em certas tarefas complexas.</text>
+</svg>

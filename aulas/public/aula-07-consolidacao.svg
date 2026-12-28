@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 310" width="860" height="310" role="img"><title>Consolidação sistêmica</title><desc>Logo depois do aprendizado o hipocampo liga áreas do córtex; com o tempo as ligações entre as áreas corticais se fortalecem e o hipocampo deixa de ser necessário</desc><defs>
+<marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f4e85"/></marker>
+<marker id="m" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#52637a"/></marker>
+<marker id="l" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a8482a"/></marker>
+</defs><g font-family="'IBM Plex Sans','Segoe UI',system-ui,sans-serif">
+<text x="200" y="28" font-size="20" fill="#16304f" text-anchor="middle" font-weight="600">Logo depois da festa</text>
+<path d="M70 110L155 80" fill="none" stroke="#a9c3e0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 6"/>
+<path d="M155 80L245 80" fill="none" stroke="#a9c3e0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 6"/>
+<path d="M245 80L330 110" fill="none" stroke="#a9c3e0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 6"/>
+<path d="M70 110L200 225" fill="none" stroke="#1f4e85" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M155 80L200 225" fill="none" stroke="#1f4e85" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M245 80L200 225" fill="none" stroke="#1f4e85" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330 110L200 225" fill="none" stroke="#1f4e85" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="70" cy="110" r="31" fill="#f8fafc" stroke="#1f4e85" stroke-width="2.5"/>
+<text x="70" y="116" font-size="16" fill="#14243b" text-anchor="middle" font-weight="400">som</text>
+<circle cx="155" cy="80" r="31" fill="#f8fafc" stroke="#1f4e85" stroke-width="2.5"/>
+<text x="155" y="86" font-size="16" fill="#14243b" text-anchor="middle" font-weight="400">rosto</text>
+<circle cx="245" cy="80" r="31" fill="#f8fafc" stroke="#1f4e85" stroke-width="2.5"/>
+<text x="245" y="86" font-size="16" fill="#14243b" text-anchor="middle" font-weight="400">lugar</text>
+<circle cx="330" cy="110" r="31" fill="#f8fafc" stroke="#1f4e85" stroke-width="2.5"/>
+<text x="330" y="116" font-size="16" fill="#14243b" text-anchor="middle" font-weight="400">cheiro</text>
+<rect x="132" y="205" width="136" height="44" rx="22" fill="#1f4e85" stroke="#1f4e85" stroke-width="2"/>
+<text x="200" y="233" font-size="18" fill="#f8fafc" text-anchor="middle" font-weight="600">hipocampo</text>
+<text x="660" y="28" font-size="20" fill="#16304f" text-anchor="middle" font-weight="600">Anos depois</text>
+<path d="M530 110L615 80" fill="none" stroke="#1f4e85" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M615 80L705 80" fill="none" stroke="#1f4e85" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M705 80L790 110" fill="none" stroke="#1f4e85" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M530 110Q660 175 790 110" fill="none" stroke="#1f4e85" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M530 110L660 225" fill="none" stroke="#a9c3e0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 6"/>
+<path d="M615 80L660 225" fill="none" stroke="#a9c3e0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 6"/>
+<path d="M705 80L660 225" fill="none" stroke="#a9c3e0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 6"/>
+<path d="M790 110L660 225" fill="none" stroke="#a9c3e0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 6"/>
+<circle cx="530" cy="110" r="31" fill="#f8fafc" stroke="#1f4e85" stroke-width="2.5"/>
+<text x="530" y="116" font-size="16" fill="#14243b" text-anchor="middle" font-weight="400">som</text>
+<circle cx="615" cy="80" r="31" fill="#f8fafc" stroke="#1f4e85" stroke-width="2.5"/>
+<text x="615" y="86" font-size="16" fill="#14243b" text-anchor="middle" font-weight="400">rosto</text>
+<circle cx="705" cy="80" r="31" fill="#f8fafc" stroke="#1f4e85" stroke-width="2.5"/>
+<text x="705" y="86" font-size="16" fill="#14243b" text-anchor="middle" font-weight="400">lugar</text>
+<circle cx="790" cy="110" r="31" fill="#f8fafc" stroke="#1f4e85" stroke-width="2.5"/>
+<text x="790" y="116" font-size="16" fill="#14243b" text-anchor="middle" font-weight="400">cheiro</text>
+<rect x="592" y="205" width="136" height="44" rx="22" fill="#f8fafc" stroke="#a9c3e0" stroke-width="2"/>
+<text x="660" y="233" font-size="18" fill="#52637a" text-anchor="middle" font-weight="600">hipocampo</text>
+<path d="M385 160H470" fill="none" stroke="#52637a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#m)"/>
+<text x="428" y="142" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">tempo</text>
+<text x="200" y="290" font-size="18" fill="#14243b" text-anchor="middle" font-weight="400">o hipocampo liga as partes</text>
+<text x="660" y="290" font-size="18" fill="#14243b" text-anchor="middle" font-weight="400">o córtex sustenta a lembrança</text>
+</g></svg>

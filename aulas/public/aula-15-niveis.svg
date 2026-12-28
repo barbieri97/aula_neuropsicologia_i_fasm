@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 340" font-family="IBM Plex Sans, Segoe UI, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10Z" fill="#52637a"/></marker></defs>
+<text x="6" y="24" font-size="17" fill="#52637a" text-anchor="start" font-weight="400">Mais preciso</text>
+<text x="424" y="24" font-size="17" fill="#52637a" text-anchor="end" font-weight="400">Mais geral</text>
+<rect x="105" y="40" width="220" height="72" rx="6" fill="#1f4e85" stroke="none" stroke-width="2" />
+<text x="215.0" y="72" font-size="20" fill="#fff" text-anchor="middle" font-weight="500">QI Total</text>
+<text x="215.0" y="100" font-size="17" fill="#fff" text-anchor="middle" font-weight="400">uma nota para tudo</text>
+<rect x="55" y="122" width="320" height="72" rx="6" fill="#e3ecf6" stroke="none" stroke-width="2" />
+<text x="215.0" y="154" font-size="20" fill="#16304f" text-anchor="middle" font-weight="500">Quatro índices</text>
+<text x="215.0" y="182" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">grupos de tarefas parecidas</text>
+<rect x="5" y="204" width="420" height="72" rx="6" fill="#e3ecf6" stroke="none" stroke-width="2" />
+<text x="215.0" y="236" font-size="20" fill="#16304f" text-anchor="middle" font-weight="500">Catorze subtestes</text>
+<text x="215.0" y="264" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">tarefas isoladas</text>
+<text x="6" y="304" font-size="17" fill="#52637a" text-anchor="start" font-weight="400">Menos preciso</text>
+<text x="424" y="304" font-size="17" fill="#52637a" text-anchor="end" font-weight="400">Mais detalhado</text>
+</svg>

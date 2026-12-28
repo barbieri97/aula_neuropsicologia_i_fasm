@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" width="860" height="330" role="img"><title>Memória operacional</title><desc>O executivo central comanda a alça fonológica, o buffer episódico e o esboço visuoespacial; todos conversam com a memória de longo prazo</desc><defs>
+<marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f4e85"/></marker>
+<marker id="m" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#52637a"/></marker>
+<marker id="l" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a8482a"/></marker>
+</defs><g font-family="'IBM Plex Sans','Segoe UI',system-ui,sans-serif">
+<rect x="270" y="8" width="320" height="72" rx="4" fill="#1f4e85" stroke="none" stroke-width="1.5"/>
+<text x="430" y="38" font-size="21" fill="#f8fafc" text-anchor="middle" font-weight="600">Executivo central</text>
+<text x="430" y="64" font-size="17" fill="#f8fafc" text-anchor="middle" font-weight="400">dirige a atenção</text>
+<rect x="10" y="140" width="260" height="106" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5"/>
+<text x="140" y="171" font-size="20" fill="#1f4e85" text-anchor="middle" font-weight="600">Esboço visuoespacial</text>
+<text x="140" y="200" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">imagens e posições</text>
+<text x="140" y="226" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400" font-style="italic">a planta da casa nova</text>
+<rect x="300" y="140" width="260" height="106" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5"/>
+<text x="430" y="171" font-size="20" fill="#1f4e85" text-anchor="middle" font-weight="600">Buffer episódico</text>
+<text x="430" y="200" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">junta as partes</text>
+<text x="430" y="226" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400" font-style="italic">a cena que você imagina</text>
+<rect x="590" y="140" width="260" height="106" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5"/>
+<text x="720" y="171" font-size="20" fill="#1f4e85" text-anchor="middle" font-weight="600">Alça fonológica</text>
+<text x="720" y="200" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">sons e palavras</text>
+<text x="720" y="226" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400" font-style="italic">o telefone que você repete</text>
+<path d="M314 84L140 134" fill="none" stroke="#1f4e85" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a)"/>
+<path d="M430 84L430 134" fill="none" stroke="#1f4e85" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a)"/>
+<path d="M546 84L720 134" fill="none" stroke="#1f4e85" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a)"/>
+<rect x="10" y="284" width="840" height="42" rx="4" fill="none" stroke="#a9c3e0" stroke-width="2"/>
+<text x="430" y="311" font-size="19" fill="#16304f" text-anchor="middle" font-weight="400">Memória de longo prazo</text>
+<path d="M430 250V278" fill="none" stroke="#1f4e85" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a)"/>
+</g></svg>

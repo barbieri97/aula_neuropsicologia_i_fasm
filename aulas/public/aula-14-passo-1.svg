@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 44" font-family="IBM Plex Sans, Segoe UI, sans-serif">
+<rect x="2" y="2" width="126" height="40" rx="4" fill="#1f4e85" stroke="none" stroke-width="1.5" />
+<text x="65" y="28" font-size="17" fill="#fff" text-anchor="middle" font-weight="500">Itens</text>
+<path d="M133,16L143,22L133,28Z" fill="#52637a"/>
+<rect x="146" y="2" width="126" height="40" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5" />
+<text x="209" y="28" font-size="17" fill="#16304f" text-anchor="middle" font-weight="400">Bruto</text>
+<path d="M277,16L287,22L277,28Z" fill="#52637a"/>
+<rect x="290" y="2" width="126" height="40" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5" />
+<text x="353" y="28" font-size="17" fill="#16304f" text-anchor="middle" font-weight="400">Ponderado</text>
+<path d="M421,16L431,22L421,28Z" fill="#52637a"/>
+<rect x="434" y="2" width="126" height="40" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5" />
+<text x="497" y="28" font-size="17" fill="#16304f" text-anchor="middle" font-weight="400">Somas</text>
+<path d="M565,16L575,22L565,28Z" fill="#52637a"/>
+<rect x="578" y="2" width="126" height="40" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5" />
+<text x="641" y="28" font-size="17" fill="#16304f" text-anchor="middle" font-weight="400">Compostos</text>
+<path d="M709,16L719,22L709,28Z" fill="#52637a"/>
+<rect x="722" y="2" width="126" height="40" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5" />
+<text x="785" y="28" font-size="17" fill="#16304f" text-anchor="middle" font-weight="400">Percentil e IC</text>
+</svg>

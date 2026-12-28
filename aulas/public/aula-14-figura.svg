@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 256" font-family="IBM Plex Sans, Segoe UI, sans-serif">
+<rect x="4" y="4" width="292" height="212" rx="4" fill="#fff" stroke="#cbd7e5" stroke-width="2" />
+<path d="M144,150V185M156,150V185" fill="none" stroke="#16304f" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M105,200C105,184 195,184 195,200Z" fill="#e3ecf6" stroke="#16304f" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="150" cy="90" r="74" fill="none" stroke="#16304f" stroke-width="2.5"/>
+<ellipse cx="150" cy="52" rx="17" ry="28" transform="rotate(0 150 90)" fill="#a9c3e0" stroke="#16304f" stroke-width="2"/>
+<ellipse cx="150" cy="52" rx="17" ry="28" transform="rotate(90 150 90)" fill="#a9c3e0" stroke="#16304f" stroke-width="2"/>
+<ellipse cx="150" cy="52" rx="17" ry="28" transform="rotate(180 150 90)" fill="#a9c3e0" stroke="#16304f" stroke-width="2"/>
+<circle cx="150" cy="90" r="11" fill="#1f4e85"/>
+<text x="150" y="246" font-size="18" fill="#14243b" text-anchor="middle" font-weight="400">O que falta neste ventilador?</text>
+</svg>

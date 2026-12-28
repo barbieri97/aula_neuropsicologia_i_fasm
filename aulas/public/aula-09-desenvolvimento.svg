@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 140" width="870" height="140" role="img"><title>Marcos aproximados da fala, do balbucio aos 6 meses às frases corretas aos 48 meses</title><defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f4e85"/></marker><marker id="m" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#52637a"/></marker><marker id="l" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a8482a"/></marker></defs><g font-family="'IBM Plex Sans','Segoe UI',system-ui,sans-serif">
+<path d="M30 60H840" fill="none" stroke="#a9c3e0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="88" cy="60" r="11" fill="#1f4e85"/>
+<text x="88" y="30" font-size="20" fill="#1f4e85" text-anchor="middle" font-weight="600">6 meses</text>
+<text x="88" y="102" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">balbucio</text>
+<text x="88" y="128" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">“bababa”</text>
+<circle cx="261" cy="60" r="11" fill="#1f4e85"/>
+<text x="261" y="30" font-size="20" fill="#1f4e85" text-anchor="middle" font-weight="600">12 meses</text>
+<text x="261" y="102" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">primeiras palavras</text>
+<text x="261" y="128" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">“mamá”, “papá”</text>
+<circle cx="434" cy="60" r="11" fill="#1f4e85"/>
+<text x="434" y="30" font-size="20" fill="#1f4e85" text-anchor="middle" font-weight="600">18 meses</text>
+<text x="434" y="102" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">30 a 40 palavras</text>
+<text x="434" y="128" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">“dá papá”</text>
+<circle cx="607" cy="60" r="11" fill="#1f4e85"/>
+<text x="607" y="30" font-size="20" fill="#1f4e85" text-anchor="middle" font-weight="600">24 meses</text>
+<text x="607" y="102" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">cerca de 150</text>
+<text x="607" y="128" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">junta duas ou três</text>
+<circle cx="780" cy="60" r="11" fill="#1f4e85"/>
+<text x="780" y="30" font-size="20" fill="#1f4e85" text-anchor="middle" font-weight="600">48 meses</text>
+<text x="780" y="102" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">frases corretas</text>
+<text x="780" y="128" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">pergunta, nega, conta</text>
+</g></svg>

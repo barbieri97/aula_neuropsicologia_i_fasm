@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 296" width="870" height="296" role="img"><title>Três perguntas em sequência, fluência, compreensão e repetição, levam a oito tipos de afasia</title><defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f4e85"/></marker><marker id="m" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#52637a"/></marker><marker id="l" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a8482a"/></marker></defs><g font-family="'IBM Plex Sans','Segoe UI',system-ui,sans-serif">
+<rect x="360.0" y="2" width="150" height="40" rx="4" fill="#1f4e85" stroke="none" stroke-width="1.5"/><text x="435" y="28" font-size="18" fill="#f8fafc" text-anchor="middle" font-weight="600">Fala fluente?</text>
+<path d="M360 22H216V66" fill="none" stroke="#52637a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m)" />
+<path d="M510 22H654V66" fill="none" stroke="#52637a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m)" />
+<text x="290" y="15" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">não</text>
+<text x="580" y="15" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">sim</text>
+<rect x="141.0" y="70" width="150" height="40" rx="4" fill="#1f4e85" stroke="none" stroke-width="1.5"/><text x="216" y="96" font-size="18" fill="#f8fafc" text-anchor="middle" font-weight="600">Compreende?</text>
+<rect x="579.0" y="70" width="150" height="40" rx="4" fill="#1f4e85" stroke="none" stroke-width="1.5"/><text x="654" y="96" font-size="18" fill="#f8fafc" text-anchor="middle" font-weight="600">Compreende?</text>
+<path d="M141 90H108V136" fill="none" stroke="#52637a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m)" />
+<text x="124.5" y="84" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">não</text>
+<rect x="48.0" y="140" width="120" height="40" rx="4" fill="#1f4e85" stroke="none" stroke-width="1.5"/><text x="108" y="166" font-size="18" fill="#f8fafc" text-anchor="middle" font-weight="600">Repete?</text>
+<path d="M78 180L55 222" fill="none" stroke="#52637a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m)" />
+<text x="49" y="204" font-size="16" fill="#52637a" text-anchor="end" font-weight="400">não</text>
+<rect x="5" y="226" width="100" height="66" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5"/>
+<text x="55" y="265" font-size="18" fill="#a8482a" text-anchor="middle" font-weight="600">Global</text>
+<path d="M138 180L161 222" fill="none" stroke="#52637a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m)" />
+<text x="167" y="204" font-size="16" fill="#52637a" text-anchor="start" font-weight="400">sim</text>
+<rect x="111" y="226" width="100" height="66" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5"/>
+<text x="161" y="254" font-size="16" fill="#a8482a" text-anchor="middle" font-weight="600">Transcort.</text>
+<text x="161" y="277" font-size="16" fill="#a8482a" text-anchor="middle" font-weight="600">mista</text>
+<path d="M291 90H326V136" fill="none" stroke="#52637a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m)" />
+<text x="308.5" y="84" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">sim</text>
+<rect x="266.0" y="140" width="120" height="40" rx="4" fill="#1f4e85" stroke="none" stroke-width="1.5"/><text x="326" y="166" font-size="18" fill="#f8fafc" text-anchor="middle" font-weight="600">Repete?</text>
+<path d="M296 180L273 222" fill="none" stroke="#52637a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m)" />
+<text x="267" y="204" font-size="16" fill="#52637a" text-anchor="end" font-weight="400">não</text>
+<rect x="223" y="226" width="100" height="66" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5"/>
+<text x="273" y="265" font-size="18" fill="#a8482a" text-anchor="middle" font-weight="600">Broca</text>
+<path d="M356 180L379 222" fill="none" stroke="#52637a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m)" />
+<text x="385" y="204" font-size="16" fill="#52637a" text-anchor="start" font-weight="400">sim</text>
+<rect x="329" y="226" width="100" height="66" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5"/>
+<text x="379" y="254" font-size="16" fill="#a8482a" text-anchor="middle" font-weight="600">Transcort.</text>
+<text x="379" y="277" font-size="16" fill="#a8482a" text-anchor="middle" font-weight="600">motora</text>
+<path d="M579 90H544V136" fill="none" stroke="#52637a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m)" />
+<text x="561.5" y="84" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">não</text>
+<rect x="484.0" y="140" width="120" height="40" rx="4" fill="#1f4e85" stroke="none" stroke-width="1.5"/><text x="544" y="166" font-size="18" fill="#f8fafc" text-anchor="middle" font-weight="600">Repete?</text>
+<path d="M514 180L491 222" fill="none" stroke="#52637a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m)" />
+<text x="485" y="204" font-size="16" fill="#52637a" text-anchor="end" font-weight="400">não</text>
+<rect x="441" y="226" width="100" height="66" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5"/>
+<text x="491" y="265" font-size="18" fill="#a8482a" text-anchor="middle" font-weight="600">Wernicke</text>
+<path d="M574 180L597 222" fill="none" stroke="#52637a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m)" />
+<text x="603" y="204" font-size="16" fill="#52637a" text-anchor="start" font-weight="400">sim</text>
+<rect x="547" y="226" width="100" height="66" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5"/>
+<text x="597" y="254" font-size="16" fill="#a8482a" text-anchor="middle" font-weight="600">Transcort.</text>
+<text x="597" y="277" font-size="16" fill="#a8482a" text-anchor="middle" font-weight="600">sensorial</text>
+<path d="M729 90H762V136" fill="none" stroke="#52637a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m)" />
+<text x="745.5" y="84" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">sim</text>
+<rect x="702.0" y="140" width="120" height="40" rx="4" fill="#1f4e85" stroke="none" stroke-width="1.5"/><text x="762" y="166" font-size="18" fill="#f8fafc" text-anchor="middle" font-weight="600">Repete?</text>
+<path d="M732 180L709 222" fill="none" stroke="#52637a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m)" />
+<text x="703" y="204" font-size="16" fill="#52637a" text-anchor="end" font-weight="400">não</text>
+<rect x="659" y="226" width="100" height="66" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5"/>
+<text x="709" y="265" font-size="18" fill="#a8482a" text-anchor="middle" font-weight="600">Condução</text>
+<path d="M792 180L815 222" fill="none" stroke="#52637a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m)" />
+<text x="821" y="204" font-size="16" fill="#52637a" text-anchor="start" font-weight="400">sim</text>
+<rect x="765" y="226" width="100" height="66" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5"/>
+<text x="815" y="265" font-size="18" fill="#a8482a" text-anchor="middle" font-weight="600">Anômica</text>
+</g></svg>

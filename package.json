@@ -17,6 +17,7 @@
     "vue": "^3.5.33"
   },
   "devDependencies": {
+    "markdown-it": "^14.4.1",
     "playwright-chromium": "^1.62.1",
     "vitepress": "^1.6.4",
     "yaml": "^2.9.0"

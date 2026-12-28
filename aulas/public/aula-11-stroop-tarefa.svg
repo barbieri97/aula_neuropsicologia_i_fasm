@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 866 270" width="866" height="270" role="img" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif"><title>Dois quadros de palavras coloridas: neutras e incongruentes</title><defs><marker id="s52637a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#52637a"/></marker><marker id="s1f4e85" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f4e85"/></marker><marker id="s16304f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#16304f"/></marker></defs>
+<rect x="2" y="34" width="412" height="230" rx="4" fill="#ffffff" stroke="#cbd7e5" stroke-width="1.5" />
+<text x="4" y="22" font-size="18" fill="#52637a" text-anchor="start" font-weight="500" >Quadro 1</text>
+<text x="108" y="96" font-size="36" fill="#2e7d4f" text-anchor="middle" font-weight="700" >CASA</text>
+<text x="308" y="96" font-size="36" fill="#6b4aa0" text-anchor="middle" font-weight="700" >PATO</text>
+<text x="108" y="164" font-size="36" fill="#1f6fb5" text-anchor="middle" font-weight="700" >MESA</text>
+<text x="308" y="164" font-size="36" fill="#2e7d4f" text-anchor="middle" font-weight="700" >LIVRO</text>
+<text x="108" y="232" font-size="36" fill="#6b4aa0" text-anchor="middle" font-weight="700" >BOLA</text>
+<text x="308" y="232" font-size="36" fill="#1f6fb5" text-anchor="middle" font-weight="700" >FACA</text>
+<rect x="452" y="34" width="412" height="230" rx="4" fill="#ffffff" stroke="#cbd7e5" stroke-width="1.5" />
+<text x="454" y="22" font-size="18" fill="#52637a" text-anchor="start" font-weight="500" >Quadro 2</text>
+<text x="558" y="96" font-size="36" fill="#2e7d4f" text-anchor="middle" font-weight="700" >ROXO</text>
+<text x="758" y="96" font-size="36" fill="#1f6fb5" text-anchor="middle" font-weight="700" >VERDE</text>
+<text x="558" y="164" font-size="36" fill="#6b4aa0" text-anchor="middle" font-weight="700" >AZUL</text>
+<text x="758" y="164" font-size="36" fill="#6b4aa0" text-anchor="middle" font-weight="700" >VERDE</text>
+<text x="558" y="232" font-size="36" fill="#1f6fb5" text-anchor="middle" font-weight="700" >ROXO</text>
+<text x="758" y="232" font-size="36" fill="#2e7d4f" text-anchor="middle" font-weight="700" >AZUL</text>
+</svg>

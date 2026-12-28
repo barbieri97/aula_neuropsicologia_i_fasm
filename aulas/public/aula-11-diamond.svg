@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 866 328" width="866" height="328" role="img" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif"><title>Modelo de Diamond: funções nucleares e de ordem superior</title><defs><marker id="s52637a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#52637a"/></marker><marker id="s1f4e85" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f4e85"/></marker><marker id="s16304f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#16304f"/></marker></defs>
+<rect x="1" y="2" width="280" height="78" rx="4" fill="#16304f" stroke="none" stroke-width="1.5" />
+<text x="141" y="34" font-size="20" fill="#f1f5fa" text-anchor="middle" font-weight="500" >Raciocínio</text>
+<text x="141" y="60" font-size="17" fill="#b4c9e4" text-anchor="middle" font-weight="400" >juntar pistas e concluir</text>
+<rect x="294" y="2" width="280" height="78" rx="4" fill="#16304f" stroke="none" stroke-width="1.5" />
+<text x="434" y="34" font-size="20" fill="#f1f5fa" text-anchor="middle" font-weight="500" >Resolução de problemas</text>
+<text x="434" y="60" font-size="17" fill="#b4c9e4" text-anchor="middle" font-weight="400" >achar um caminho</text>
+<rect x="587" y="2" width="280" height="78" rx="4" fill="#16304f" stroke="none" stroke-width="1.5" />
+<text x="727" y="34" font-size="20" fill="#f1f5fa" text-anchor="middle" font-weight="500" >Planejamento</text>
+<text x="727" y="60" font-size="17" fill="#b4c9e4" text-anchor="middle" font-weight="400" >ordenar os passos</text>
+<line x1="434" y1="150" x2="434" y2="88" stroke="#1f4e85" stroke-width="4" marker-end="url(#s1f4e85)" />
+<text x="450" y="124" font-size="18" fill="#52637a" text-anchor="start" font-weight="400" >sustentam</text>
+<rect x="1" y="158" width="864" height="166" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5" />
+<rect x="14" y="174" width="270" height="104" rx="4" fill="#f8fafc" stroke="#1f4e85" stroke-width="1.5" />
+<text x="149" y="204" font-size="20" fill="#16304f" text-anchor="middle" font-weight="500" >Controle inibitório</text>
+<text x="149" y="232" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400" >segurar o automático</text>
+<text x="149" y="254" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400" >e a distração</text>
+<rect x="298" y="174" width="270" height="104" rx="4" fill="#f8fafc" stroke="#1f4e85" stroke-width="1.5" />
+<text x="433" y="204" font-size="20" fill="#16304f" text-anchor="middle" font-weight="500" >Memória operacional</text>
+<text x="433" y="232" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400" >manter e trabalhar</text>
+<text x="433" y="254" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400" >com a informação</text>
+<rect x="582" y="174" width="270" height="104" rx="4" fill="#f8fafc" stroke="#1f4e85" stroke-width="1.5" />
+<text x="717" y="204" font-size="20" fill="#16304f" text-anchor="middle" font-weight="500" >Flexibilidade cognitiva</text>
+<text x="717" y="232" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400" >mudar de regra ou</text>
+<text x="717" y="254" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400" >de ponto de vista</text>
+<text x="433" y="308" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400" >Três funções nucleares</text>
+</svg>

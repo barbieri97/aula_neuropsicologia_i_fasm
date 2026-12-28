@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 332" font-family="IBM Plex Sans, Segoe UI, sans-serif">
+<rect x="10" y="6" width="84" height="84" rx="4" fill="#fff" stroke="#cbd7e5" stroke-width="2" />
+<g transform="rotate(0 52 48)"><rect x="48.0" y="24" width="8" height="48" fill="#1f4e85"/></g>
+<rect x="102" y="6" width="84" height="84" rx="4" fill="#fff" stroke="#cbd7e5" stroke-width="2" />
+<g transform="rotate(0 144 48)"><rect x="132.0" y="24" width="8" height="48" fill="#1f4e85"/><rect x="148.0" y="24" width="8" height="48" fill="#1f4e85"/></g>
+<rect x="194" y="6" width="84" height="84" rx="4" fill="#fff" stroke="#cbd7e5" stroke-width="2" />
+<g transform="rotate(0 236 48)"><rect x="216.0" y="24" width="8" height="48" fill="#1f4e85"/><rect x="232.0" y="24" width="8" height="48" fill="#1f4e85"/><rect x="248.0" y="24" width="8" height="48" fill="#1f4e85"/></g>
+<rect x="10" y="98" width="84" height="84" rx="4" fill="#fff" stroke="#cbd7e5" stroke-width="2" />
+<g transform="rotate(90 52 140)"><rect x="48.0" y="116" width="8" height="48" fill="#1f4e85"/></g>
+<rect x="102" y="98" width="84" height="84" rx="4" fill="#fff" stroke="#cbd7e5" stroke-width="2" />
+<g transform="rotate(90 144 140)"><rect x="132.0" y="116" width="8" height="48" fill="#1f4e85"/><rect x="148.0" y="116" width="8" height="48" fill="#1f4e85"/></g>
+<rect x="194" y="98" width="84" height="84" rx="4" fill="#fff" stroke="#cbd7e5" stroke-width="2" />
+<text x="236" y="154" font-size="40" fill="#52637a" text-anchor="middle" font-weight="500">?</text>
+<text x="148" y="222" font-size="18" fill="#14243b" text-anchor="middle" font-weight="400">Qual completa o quadro?</text>
+<rect x="6" y="236" width="66" height="66" rx="4" fill="#fff" stroke="#a9c3e0" stroke-width="2" />
+<g transform="rotate(0 39 269)"><rect x="19.0" y="245" width="8" height="48" fill="#1f4e85"/><rect x="35.0" y="245" width="8" height="48" fill="#1f4e85"/><rect x="51.0" y="245" width="8" height="48" fill="#1f4e85"/></g>
+<text x="39" y="324" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">A</text>
+<rect x="80" y="236" width="66" height="66" rx="4" fill="#fff" stroke="#a9c3e0" stroke-width="2" />
+<g transform="rotate(90 113 269)"><rect x="101.0" y="245" width="8" height="48" fill="#1f4e85"/><rect x="117.0" y="245" width="8" height="48" fill="#1f4e85"/></g>
+<text x="113" y="324" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">B</text>
+<rect x="154" y="236" width="66" height="66" rx="4" fill="#fff" stroke="#a9c3e0" stroke-width="2" />
+<g transform="rotate(90 187 269)"><rect x="167.0" y="245" width="8" height="48" fill="#1f4e85"/><rect x="183.0" y="245" width="8" height="48" fill="#1f4e85"/><rect x="199.0" y="245" width="8" height="48" fill="#1f4e85"/></g>
+<text x="187" y="324" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">C</text>
+<rect x="228" y="236" width="66" height="66" rx="4" fill="#fff" stroke="#a9c3e0" stroke-width="2" />
+<g transform="rotate(90 261 269)"><rect x="257.0" y="245" width="8" height="48" fill="#1f4e85"/></g>
+<text x="261" y="324" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">D</text>
+</svg>

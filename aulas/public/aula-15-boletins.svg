@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 285" font-family="IBM Plex Sans, Segoe UI, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10Z" fill="#52637a"/></marker></defs>
+<text x="215" y="24" font-size="20" fill="#16304f" text-anchor="middle" font-weight="500">Boletim de Ana</text>
+<path d="M40,250L390,250" stroke="#cbd7e5" stroke-width="2" fill="none" />
+<rect x="55" y="117" width="60" height="133" rx="3" fill="#a9c3e0" stroke="none" stroke-width="2" />
+<text x="85" y="110" font-size="19" fill="#16304f" text-anchor="middle" font-weight="500">7</text>
+<text x="85" y="274" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">Port.</text>
+<rect x="141" y="117" width="60" height="133" rx="3" fill="#a9c3e0" stroke="none" stroke-width="2" />
+<text x="171" y="110" font-size="19" fill="#16304f" text-anchor="middle" font-weight="500">7</text>
+<text x="171" y="274" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">Hist.</text>
+<rect x="227" y="117" width="60" height="133" rx="3" fill="#a9c3e0" stroke="none" stroke-width="2" />
+<text x="257" y="110" font-size="19" fill="#16304f" text-anchor="middle" font-weight="500">7</text>
+<text x="257" y="274" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">Mat.</text>
+<rect x="313" y="117" width="60" height="133" rx="3" fill="#a9c3e0" stroke="none" stroke-width="2" />
+<text x="343" y="110" font-size="19" fill="#16304f" text-anchor="middle" font-weight="500">7</text>
+<text x="343" y="274" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">Ciên.</text>
+<path d="M35,117L390,117" stroke="#1f4e85" stroke-width="3" fill="none" stroke-dasharray="8 5"/>
+<text x="645" y="24" font-size="20" fill="#16304f" text-anchor="middle" font-weight="500">Boletim de Beto</text>
+<path d="M470,250L820,250" stroke="#cbd7e5" stroke-width="2" fill="none" />
+<rect x="485" y="60" width="60" height="190" rx="3" fill="#a9c3e0" stroke="none" stroke-width="2" />
+<text x="515" y="53" font-size="19" fill="#16304f" text-anchor="middle" font-weight="500">10</text>
+<text x="515" y="274" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">Port.</text>
+<rect x="571" y="60" width="60" height="190" rx="3" fill="#a9c3e0" stroke="none" stroke-width="2" />
+<text x="601" y="53" font-size="19" fill="#16304f" text-anchor="middle" font-weight="500">10</text>
+<text x="601" y="274" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">Hist.</text>
+<rect x="657" y="174" width="60" height="76" rx="3" fill="#a9c3e0" stroke="none" stroke-width="2" />
+<text x="687" y="167" font-size="19" fill="#16304f" text-anchor="middle" font-weight="500">4</text>
+<text x="687" y="274" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">Mat.</text>
+<rect x="743" y="174" width="60" height="76" rx="3" fill="#a9c3e0" stroke="none" stroke-width="2" />
+<text x="773" y="167" font-size="19" fill="#16304f" text-anchor="middle" font-weight="500">4</text>
+<text x="773" y="274" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">Ciên.</text>
+<path d="M465,117L820,117" stroke="#1f4e85" stroke-width="3" fill="none" stroke-dasharray="8 5"/>
+<text x="430" y="122" font-size="18" fill="#1f4e85" text-anchor="middle" font-weight="500">média 7</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 866 248" width="866" height="248" role="img" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif"><title>Tempo de espera conforme a confiabilidade do adulto</title><defs><marker id="s52637a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#52637a"/></marker><marker id="s1f4e85" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f4e85"/></marker><marker id="s16304f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#16304f"/></marker></defs>
+<text x="0" y="64" font-size="18" fill="#14243b" text-anchor="start" font-weight="400" >Adulto que cumpriu</text>
+<text x="0" y="88" font-size="18" fill="#14243b" text-anchor="start" font-weight="400" >o que prometeu</text>
+<text x="0" y="164" font-size="18" fill="#14243b" text-anchor="start" font-weight="400" >Adulto que não</text>
+<text x="0" y="188" font-size="18" fill="#14243b" text-anchor="start" font-weight="400" >cumpriu</text>
+<rect x="200" y="44" width="457.14" height="50" rx="2" fill="#1f4e85" stroke="none" stroke-width="1.5" />
+<text x="669.14" y="77" font-size="22" fill="#16304f" text-anchor="start" font-weight="500" >12 min 2 s</text>
+<rect x="200" y="144" width="115.13999999999999" height="50" rx="2" fill="#a9c3e0" stroke="none" stroke-width="1.5" />
+<text x="327.14" y="177" font-size="22" fill="#16304f" text-anchor="start" font-weight="500" >3 min 2 s</text>
+<line x1="200" y1="26" x2="200" y2="212" stroke="#52637a" stroke-width="1.5"/>
+<text x="200" y="238" font-size="17" fill="#52637a" text-anchor="start" font-weight="400" >Tempo médio de espera antes de provar o doce (limite de 15 min)</text>
+</svg>

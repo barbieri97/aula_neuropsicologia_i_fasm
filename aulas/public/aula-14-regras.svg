@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 220" font-family="IBM Plex Sans, Segoe UI, sans-serif">
+<rect x="156" y="72" width="66" height="66" rx="4" fill="none" stroke="#1f4e85" stroke-width="3" />
+<rect x="30" y="80" width="50" height="50" rx="4" fill="#f8fafc" stroke="#a9c3e0" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="55" y="113" font-size="22" fill="#52637a" text-anchor="middle" font-weight="500">2</text>
+<text x="55" y="154" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">1</text>
+<rect x="97" y="80" width="50" height="50" rx="4" fill="#f8fafc" stroke="#a9c3e0" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="122" y="113" font-size="22" fill="#52637a" text-anchor="middle" font-weight="500">2</text>
+<text x="122" y="154" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">2</text>
+<rect x="164" y="80" width="50" height="50" rx="4" fill="#e3ecf6" stroke="#a9c3e0" stroke-width="2" />
+<text x="189" y="113" font-size="22" fill="#16304f" text-anchor="middle" font-weight="500">2</text>
+<text x="189" y="154" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">3</text>
+<rect x="231" y="80" width="50" height="50" rx="4" fill="#e3ecf6" stroke="#a9c3e0" stroke-width="2" />
+<text x="256" y="113" font-size="22" fill="#16304f" text-anchor="middle" font-weight="500">2</text>
+<text x="256" y="154" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">4</text>
+<rect x="298" y="80" width="50" height="50" rx="4" fill="#e3ecf6" stroke="#a9c3e0" stroke-width="2" />
+<text x="323" y="113" font-size="22" fill="#16304f" text-anchor="middle" font-weight="500">1</text>
+<text x="323" y="154" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">5</text>
+<rect x="365" y="80" width="50" height="50" rx="4" fill="#e3ecf6" stroke="#a9c3e0" stroke-width="2" />
+<text x="390" y="113" font-size="22" fill="#16304f" text-anchor="middle" font-weight="500">2</text>
+<text x="390" y="154" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">6</text>
+<rect x="432" y="80" width="50" height="50" rx="4" fill="#e3ecf6" stroke="#a9c3e0" stroke-width="2" />
+<text x="457" y="113" font-size="22" fill="#16304f" text-anchor="middle" font-weight="500">1</text>
+<text x="457" y="154" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">7</text>
+<rect x="499" y="80" width="50" height="50" rx="4" fill="#fff" stroke="#a9c3e0" stroke-width="2" />
+<text x="524" y="113" font-size="22" fill="#16304f" text-anchor="middle" font-weight="500">0</text>
+<text x="524" y="154" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">8</text>
+<rect x="566" y="80" width="50" height="50" rx="4" fill="#fff" stroke="#a9c3e0" stroke-width="2" />
+<text x="591" y="113" font-size="22" fill="#16304f" text-anchor="middle" font-weight="500">0</text>
+<text x="591" y="154" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">9</text>
+<rect x="633" y="80" width="50" height="50" rx="4" fill="#fff" stroke="#a9c3e0" stroke-width="2" />
+<text x="658" y="113" font-size="22" fill="#16304f" text-anchor="middle" font-weight="500">0</text>
+<text x="658" y="154" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">10</text>
+<rect x="700" y="80" width="50" height="50" rx="4" fill="#f8fafc" stroke="#cbd7e5" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="725" y="113" font-size="22" fill="#16304f" text-anchor="middle" font-weight="500"></text>
+<text x="725" y="154" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">11</text>
+<rect x="767" y="80" width="50" height="50" rx="4" fill="#f8fafc" stroke="#cbd7e5" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="792" y="113" font-size="22" fill="#16304f" text-anchor="middle" font-weight="500"></text>
+<text x="792" y="154" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">12</text>
+<text x="88" y="186" font-size="18" fill="#16304f" text-anchor="middle" font-weight="500">Crédito</text>
+<text x="88" y="208" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">não aplicados</text>
+<text x="189" y="30" font-size="18" fill="#1f4e85" text-anchor="middle" font-weight="500">Início</text>
+<path d="M189,38L189,64" stroke="#1f4e85" stroke-width="2" fill="none" />
+<path d="M183,60L189,70L195,60Z" fill="#1f4e85"/>
+<text x="591" y="30" font-size="18" fill="#16304f" text-anchor="middle" font-weight="500">Três zeros seguidos</text>
+<path d="M499,64V50H683V64" fill="none" stroke="#16304f" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="758" y="186" font-size="18" fill="#16304f" text-anchor="middle" font-weight="500">Interrupção</text>
+<text x="758" y="208" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">não aplicados</text>
+<text x="365" y="186" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">Se o item 3 ou o 4 falhar: volta para 2 e 1</text>
+<path d="M318,205H173" fill="none" stroke="#1f4e85" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M181,199L169,205L181,211Z" fill="#1f4e85"/>
+<text x="332" y="211" font-size="18" fill="#1f4e85" text-anchor="start" font-weight="500">inversão</text>
+</svg>

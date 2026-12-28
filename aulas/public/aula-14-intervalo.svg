@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 205" font-family="IBM Plex Sans, Segoe UI, sans-serif">
+<path d="M30,130L790,130" stroke="#52637a" stroke-width="2" fill="none" />
+<path d="M110,124L110,136" stroke="#52637a" stroke-width="2" fill="none" />
+<text x="110" y="160" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">60</text>
+<path d="M190,124L190,136" stroke="#52637a" stroke-width="2" fill="none" />
+<text x="190" y="160" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">62</text>
+<path d="M270,124L270,136" stroke="#52637a" stroke-width="2" fill="none" />
+<text x="270" y="160" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">64</text>
+<path d="M350,124L350,136" stroke="#52637a" stroke-width="2" fill="none" />
+<text x="350" y="160" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">66</text>
+<path d="M430,124L430,136" stroke="#52637a" stroke-width="2" fill="none" />
+<text x="430" y="160" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">68</text>
+<path d="M510,124L510,136" stroke="#52637a" stroke-width="2" fill="none" />
+<text x="510" y="160" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">70</text>
+<path d="M590,124L590,136" stroke="#52637a" stroke-width="2" fill="none" />
+<text x="590" y="160" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">72</text>
+<path d="M670,124L670,136" stroke="#52637a" stroke-width="2" fill="none" />
+<text x="670" y="160" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">74</text>
+<path d="M750,124L750,136" stroke="#52637a" stroke-width="2" fill="none" />
+<text x="750" y="160" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">76</text>
+<path d="M830,124L830,136" stroke="#52637a" stroke-width="2" fill="none" />
+<text x="830" y="160" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">78</text>
+<path d="M510,40L510,130" stroke="#16304f" stroke-width="2.5" fill="none" stroke-dasharray="6 5"/>
+<text x="500" y="30" font-size="18" fill="#16304f" text-anchor="end" font-weight="500">corte da lei: 70</text>
+<rect x="350" y="88" width="400" height="24" rx="4" fill="#a9c3e0" stroke="none" stroke-width="1.5" />
+<circle cx="550" cy="100" r="10" fill="#1f4e85"/>
+<text x="554" y="74" font-size="18" fill="#1f4e85" text-anchor="start" font-weight="500">escore obtido: 71</text>
+<text x="340" y="106" font-size="18" fill="#14243b" text-anchor="end" font-weight="500">66</text>
+<text x="760" y="106" font-size="18" fill="#14243b" text-anchor="start" font-weight="500">76</text>
+<text x="550" y="192" font-size="18" fill="#14243b" text-anchor="middle" font-weight="400">a faixa de 95% de confiança atravessa o corte</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 866 340" width="866" height="340" role="img" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif"><title>Correlações entre matérias escolares, discriminação de tons e música em Spearman, 1904</title><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f4e85"/></marker></defs>
+<text x="150" y="58" font-size="18" fill="#14243b" text-anchor="end" font-weight="400">Francês</text>
+<rect x="165" y="25" width="106" height="50" rx="4" fill="#265489" stroke="none" stroke-width="1.5" />
+<text x="218" y="57" font-size="20" fill="#f1f5fa" text-anchor="middle" font-weight="500">0,83</text>
+<text x="150" y="114" font-size="18" fill="#14243b" text-anchor="end" font-weight="400">Inglês</text>
+<rect x="165" y="81" width="106" height="50" rx="4" fill="#3a6494" stroke="none" stroke-width="1.5" />
+<text x="218" y="113" font-size="20" fill="#f1f5fa" text-anchor="middle" font-weight="500">0,78</text>
+<rect x="277" y="81" width="106" height="50" rx="4" fill="#6586ad" stroke="none" stroke-width="1.5" />
+<text x="330" y="113" font-size="20" fill="#f1f5fa" text-anchor="middle" font-weight="500">0,67</text>
+<text x="150" y="170" font-size="18" fill="#14243b" text-anchor="end" font-weight="400">Matemática</text>
+<rect x="165" y="137" width="106" height="50" rx="4" fill="#597da6" stroke="none" stroke-width="1.5" />
+<text x="218" y="169" font-size="20" fill="#f1f5fa" text-anchor="middle" font-weight="500">0,70</text>
+<rect x="277" y="137" width="106" height="50" rx="4" fill="#6586ad" stroke="none" stroke-width="1.5" />
+<text x="330" y="169" font-size="20" fill="#f1f5fa" text-anchor="middle" font-weight="500">0,67</text>
+<rect x="389" y="137" width="106" height="50" rx="4" fill="#7190b4" stroke="none" stroke-width="1.5" />
+<text x="442" y="169" font-size="20" fill="#f1f5fa" text-anchor="middle" font-weight="500">0,64</text>
+<text x="150" y="226" font-size="18" fill="#14243b" text-anchor="end" font-weight="400">Tons</text>
+<rect x="165" y="193" width="106" height="50" rx="4" fill="#698aaf" stroke="none" stroke-width="1.5" />
+<text x="218" y="225" font-size="20" fill="#f1f5fa" text-anchor="middle" font-weight="500">0,66</text>
+<rect x="277" y="193" width="106" height="50" rx="4" fill="#6d8db2" stroke="none" stroke-width="1.5" />
+<text x="330" y="225" font-size="20" fill="#f1f5fa" text-anchor="middle" font-weight="500">0,65</text>
+<rect x="389" y="193" width="106" height="50" rx="4" fill="#98afcb" stroke="none" stroke-width="1.5" />
+<text x="442" y="225" font-size="20" fill="#16304f" text-anchor="middle" font-weight="500">0,54</text>
+<rect x="501" y="193" width="106" height="50" rx="4" fill="#bbccdf" stroke="none" stroke-width="1.5" />
+<text x="554" y="225" font-size="20" fill="#16304f" text-anchor="middle" font-weight="500">0,45</text>
+<text x="150" y="282" font-size="18" fill="#14243b" text-anchor="end" font-weight="400">Música</text>
+<rect x="165" y="249" width="106" height="50" rx="4" fill="#7593b6" stroke="none" stroke-width="1.5" />
+<text x="218" y="281" font-size="20" fill="#f1f5fa" text-anchor="middle" font-weight="500">0,63</text>
+<rect x="277" y="249" width="106" height="50" rx="4" fill="#8ca6c4" stroke="none" stroke-width="1.5" />
+<text x="330" y="281" font-size="20" fill="#16304f" text-anchor="middle" font-weight="500">0,57</text>
+<rect x="389" y="249" width="106" height="50" rx="4" fill="#a4b9d1" stroke="none" stroke-width="1.5" />
+<text x="442" y="281" font-size="20" fill="#16304f" text-anchor="middle" font-weight="500">0,51</text>
+<rect x="501" y="249" width="106" height="50" rx="4" fill="#a4b9d1" stroke="none" stroke-width="1.5" />
+<text x="554" y="281" font-size="20" fill="#16304f" text-anchor="middle" font-weight="500">0,51</text>
+<rect x="613" y="249" width="106" height="50" rx="4" fill="#cfdcea" stroke="none" stroke-width="1.5" />
+<text x="666" y="281" font-size="20" fill="#16304f" text-anchor="middle" font-weight="500">0,40</text>
+<text x="218" y="328" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">Clássicos</text>
+<text x="330" y="328" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">Francês</text>
+<text x="442" y="328" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">Inglês</text>
+<text x="554" y="328" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">Matemática</text>
+<text x="666" y="328" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">Tons</text>
+<text x="866" y="52" font-size="20" fill="#16304f" text-anchor="end" font-weight="500">Todas positivas.</text>
+<text x="866" y="80" font-size="18" fill="#52637a" text-anchor="end" font-weight="400">Nenhuma é zero.</text>
+</svg>

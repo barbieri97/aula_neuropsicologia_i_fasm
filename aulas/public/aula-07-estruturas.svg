@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 370" width="870" height="370" role="img"><title>Estruturas da memória</title><desc>Vista medial esquemática com córtex pré-frontal, núcleos da base, amígdala, hipocampo, diencéfalo, cerebelo e neocórtex numerados</desc><defs>
+<marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f4e85"/></marker>
+<marker id="m" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#52637a"/></marker>
+<marker id="l" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a8482a"/></marker>
+</defs><g font-family="'IBM Plex Sans','Segoe UI',system-ui,sans-serif">
+<g transform="translate(-40 -45) scale(0.98)">
+<path d="M60 200C60 120 140 70 260 66C390 62 510 110 540 190C555 230 540 270 500 292L340 300C270 305 190 300 140 285C90 268 60 245 60 200Z" fill="#ffffff" stroke="#52637a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M96 200C92 150 122 112 168 92" fill="none" stroke="#1f4e85" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" opacity="0.45"/>
+<path d="M215 80C330 62 480 105 522 190" fill="none" stroke="#a9c3e0" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="490" cy="316" rx="62" ry="38" fill="#a9c3e0" stroke="#1f4e85" stroke-width="2.5"/>
+<path d="M440 304H540M430 317H550M440 331H540" fill="none" stroke="#1f4e85" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/>
+<ellipse cx="250" cy="172" rx="62" ry="25" transform="rotate(-12 250 172)" fill="#a9c3e0" stroke="#1f4e85" stroke-width="2.5"/>
+<ellipse cx="342" cy="208" rx="40" ry="24" fill="#a9c3e0" stroke="#1f4e85" stroke-width="2.5"/>
+<path d="M232 268C290 292 350 286 392 252" fill="none" stroke="#1f4e85" stroke-width="17" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<circle cx="152.07999999999998" cy="211.76" r="17" fill="#1f4e85" stroke="none" stroke-width="2"/>
+<circle cx="255.95999999999998" cy="229.39999999999998" r="14" fill="#16304f" stroke="#f8fafc" stroke-width="2"/>
+<text x="255.95999999999998" y="235.39999999999998" font-size="17" fill="#f8fafc" text-anchor="middle" font-weight="600">1</text>
+<circle cx="152.07999999999998" cy="211.76" r="14" fill="#16304f" stroke="#f8fafc" stroke-width="2"/>
+<text x="152.07999999999998" y="217.76" font-size="17" fill="#f8fafc" text-anchor="middle" font-weight="600">2</text>
+<circle cx="295.15999999999997" cy="158.84" r="14" fill="#16304f" stroke="#f8fafc" stroke-width="2"/>
+<text x="295.15999999999997" y="164.84" font-size="17" fill="#f8fafc" text-anchor="middle" font-weight="600">3</text>
+<circle cx="205.0" cy="123.56" r="14" fill="#16304f" stroke="#f8fafc" stroke-width="2"/>
+<text x="205.0" y="129.56" font-size="17" fill="#f8fafc" text-anchor="middle" font-weight="600">4</text>
+<circle cx="440.2" cy="264.68" r="14" fill="#16304f" stroke="#f8fafc" stroke-width="2"/>
+<text x="440.2" y="270.68" font-size="17" fill="#f8fafc" text-anchor="middle" font-weight="600">5</text>
+<circle cx="65.84" cy="92.19999999999999" r="14" fill="#16304f" stroke="#f8fafc" stroke-width="2"/>
+<text x="65.84" y="98.19999999999999" font-size="17" fill="#f8fafc" text-anchor="middle" font-weight="600">6</text>
+<circle cx="371.59999999999997" cy="45.16" r="14" fill="#16304f" stroke="#f8fafc" stroke-width="2"/>
+<text x="371.59999999999997" y="51.16" font-size="17" fill="#f8fafc" text-anchor="middle" font-weight="600">7</text>
+<circle cx="560" cy="26" r="14" fill="#16304f" stroke="#f8fafc" stroke-width="2"/>
+<text x="560" y="32" font-size="17" fill="#f8fafc" text-anchor="middle" font-weight="600">1</text>
+<text x="586" y="27" font-size="18" fill="#1f4e85" text-anchor="start" font-weight="600">Hipocampo e córtex vizinho</text>
+<text x="586" y="48" font-size="17" fill="#52637a" text-anchor="start" font-weight="400">formam fatos e eventos</text>
+<circle cx="560" cy="77" r="14" fill="#16304f" stroke="#f8fafc" stroke-width="2"/>
+<text x="560" y="83" font-size="17" fill="#f8fafc" text-anchor="middle" font-weight="600">2</text>
+<text x="586" y="78" font-size="18" fill="#1f4e85" text-anchor="start" font-weight="600">Amígdala</text>
+<text x="586" y="99" font-size="17" fill="#52637a" text-anchor="start" font-weight="400">dá peso à emoção</text>
+<circle cx="560" cy="128" r="14" fill="#16304f" stroke="#f8fafc" stroke-width="2"/>
+<text x="560" y="134" font-size="17" fill="#f8fafc" text-anchor="middle" font-weight="600">3</text>
+<text x="586" y="129" font-size="18" fill="#1f4e85" text-anchor="start" font-weight="600">Tálamo e corpos mamilares</text>
+<text x="586" y="150" font-size="17" fill="#52637a" text-anchor="start" font-weight="400">participam do circuito</text>
+<circle cx="560" cy="179" r="14" fill="#16304f" stroke="#f8fafc" stroke-width="2"/>
+<text x="560" y="185" font-size="17" fill="#f8fafc" text-anchor="middle" font-weight="600">4</text>
+<text x="586" y="180" font-size="18" fill="#1f4e85" text-anchor="start" font-weight="600">Núcleos da base</text>
+<text x="586" y="201" font-size="17" fill="#52637a" text-anchor="start" font-weight="400">hábitos e habilidades</text>
+<circle cx="560" cy="230" r="14" fill="#16304f" stroke="#f8fafc" stroke-width="2"/>
+<text x="560" y="236" font-size="17" fill="#f8fafc" text-anchor="middle" font-weight="600">5</text>
+<text x="586" y="231" font-size="18" fill="#1f4e85" text-anchor="start" font-weight="600">Cerebelo</text>
+<text x="586" y="252" font-size="17" fill="#52637a" text-anchor="start" font-weight="400">condicionamento motor</text>
+<circle cx="560" cy="281" r="14" fill="#16304f" stroke="#f8fafc" stroke-width="2"/>
+<text x="560" y="287" font-size="17" fill="#f8fafc" text-anchor="middle" font-weight="600">6</text>
+<text x="586" y="282" font-size="18" fill="#1f4e85" text-anchor="start" font-weight="600">Córtex pré-frontal</text>
+<text x="586" y="303" font-size="17" fill="#52637a" text-anchor="start" font-weight="400">organiza registro e busca</text>
+<circle cx="560" cy="332" r="14" fill="#16304f" stroke="#f8fafc" stroke-width="2"/>
+<text x="560" y="338" font-size="17" fill="#f8fafc" text-anchor="middle" font-weight="600">7</text>
+<text x="586" y="333" font-size="18" fill="#1f4e85" text-anchor="start" font-weight="600">Neocórtex</text>
+<text x="586" y="354" font-size="17" fill="#52637a" text-anchor="start" font-weight="400">guarda a longo prazo</text>
+<text x="255" y="358" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">posições aproximadas</text>
+</g></svg>

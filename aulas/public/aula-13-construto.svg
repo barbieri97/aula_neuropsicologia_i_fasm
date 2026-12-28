@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 866 300" width="866" height="300" role="img" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif"><title>Do construto ao escore</title><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f4e85"/></marker></defs>
+<rect x="1" y="4" width="264" height="104" rx="4" fill="#16304f" stroke="none" stroke-width="1.5" />
+<text x="133" y="38" font-size="22" fill="#f1f5fa" text-anchor="middle" font-weight="500">Inteligência</text>
+<text x="133" y="66" font-size="17" fill="#b4c9e4" text-anchor="middle" font-weight="400">construto</text>
+<text x="133" y="91" font-size="17" fill="#f1f5fa" text-anchor="middle" font-weight="400">ninguém vê</text>
+<line x1="269" y1="56" x2="295" y2="56" stroke="#1f4e85" stroke-width="3" marker-end="url(#a)"/>
+<rect x="301" y="4" width="264" height="104" rx="4" fill="#e3ecf6" stroke="#1f4e85" stroke-width="1.5" />
+<text x="433" y="38" font-size="22" fill="#16304f" text-anchor="middle" font-weight="500">Desempenho</text>
+<text x="433" y="66" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">comportamento</text>
+<text x="433" y="91" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">o que a pessoa faz no teste</text>
+<line x1="569" y1="56" x2="595" y2="56" stroke="#1f4e85" stroke-width="3" marker-end="url(#a)"/>
+<rect x="601" y="4" width="264" height="104" rx="4" fill="#e3ecf6" stroke="#1f4e85" stroke-width="1.5" />
+<text x="733" y="38" font-size="22" fill="#16304f" text-anchor="middle" font-weight="500">Escore</text>
+<text x="733" y="66" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">número</text>
+<text x="733" y="91" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">o que se registra</text>
+<rect x="1" y="196" width="864" height="98" rx="4" fill="#f8fafc" stroke="#cbd7e5" stroke-width="1.5" />
+<text x="433" y="226" font-size="18" fill="#16304f" text-anchor="middle" font-weight="500">Também entram no desempenho</text>
+<text x="92" y="266" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">escolaridade</text>
+<text x="262" y="266" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">cultura e língua</text>
+<text x="432" y="266" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">sono e saúde</text>
+<text x="602" y="266" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">ansiedade</text>
+<text x="772" y="266" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">visão e audição</text>
+<line x1="433" y1="192" x2="433" y2="114" stroke="#1f4e85" stroke-width="3" marker-end="url(#a)"/>
+</svg>

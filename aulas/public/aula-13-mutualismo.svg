@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 866 310" width="866" height="310" role="img" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif"><title>Duas explicações para as correlações positivas</title><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f4e85"/></marker></defs>
+<rect x="1" y="2" width="418" height="304" rx="4" fill="#f8fafc" stroke="#cbd7e5" stroke-width="1.5" />
+<text x="210" y="34" font-size="22" fill="#16304f" text-anchor="middle" font-weight="500">Causa comum</text>
+<rect x="447" y="2" width="418" height="304" rx="4" fill="#f8fafc" stroke="#cbd7e5" stroke-width="1.5" />
+<text x="656" y="34" font-size="22" fill="#16304f" text-anchor="middle" font-weight="500">Ajuda mútua</text>
+<ellipse cx="210" cy="88" rx="60" ry="30" fill="#16304f" stroke="none" stroke-width="1.5"/>
+<text x="210" y="96" font-size="26" fill="#f1f5fa" text-anchor="middle" font-weight="500">g</text>
+<line x1="158.0" y1="118" x2="80" y2="182" stroke="#1f4e85" stroke-width="3" marker-end="url(#a)"/>
+<rect x="20" y="186" width="120" height="44" rx="4" fill="#e3ecf6" stroke="#1f4e85" stroke-width="1.5" />
+<text x="80" y="214" font-size="18" fill="#16304f" text-anchor="middle" font-weight="400">vocabulário</text>
+<line x1="210.0" y1="118" x2="210" y2="182" stroke="#1f4e85" stroke-width="3" marker-end="url(#a)"/>
+<rect x="150" y="186" width="120" height="44" rx="4" fill="#e3ecf6" stroke="#1f4e85" stroke-width="1.5" />
+<text x="210" y="214" font-size="18" fill="#16304f" text-anchor="middle" font-weight="400">memória</text>
+<line x1="262.0" y1="118" x2="340" y2="182" stroke="#1f4e85" stroke-width="3" marker-end="url(#a)"/>
+<rect x="280" y="186" width="120" height="44" rx="4" fill="#e3ecf6" stroke="#1f4e85" stroke-width="1.5" />
+<text x="340" y="214" font-size="18" fill="#16304f" text-anchor="middle" font-weight="400">raciocínio</text>
+<text x="210" y="276" font-size="18" fill="#52637a" text-anchor="middle" font-weight="400">uma capacidade geral alimenta todas</text>
+<rect x="486" y="184" width="120" height="44" rx="4" fill="#e3ecf6" stroke="#1f4e85" stroke-width="1.5" />
+<text x="546" y="212" font-size="18" fill="#16304f" text-anchor="middle" font-weight="400">vocabulário</text>
+<rect x="596" y="68" width="120" height="44" rx="4" fill="#e3ecf6" stroke="#1f4e85" stroke-width="1.5" />
+<text x="656" y="96" font-size="18" fill="#16304f" text-anchor="middle" font-weight="400">memória</text>
+<rect x="706" y="184" width="120" height="44" rx="4" fill="#e3ecf6" stroke="#1f4e85" stroke-width="1.5" />
+<text x="766" y="212" font-size="18" fill="#16304f" text-anchor="middle" font-weight="400">raciocínio</text>
+<line x1="566" y1="180" x2="634" y2="116" stroke="#1f4e85" stroke-width="3" marker-end="url(#a)" marker-start="url(#a)"/>
+<line x1="746" y1="180" x2="678" y2="116" stroke="#1f4e85" stroke-width="3" marker-end="url(#a)" marker-start="url(#a)"/>
+<line x1="611" y1="206" x2="701" y2="206" stroke="#1f4e85" stroke-width="3" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="656" y="276" font-size="18" fill="#52637a" text-anchor="middle" font-weight="400">uma habilidade ajuda a outra a crescer</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 340" font-family="IBM Plex Sans, Segoe UI, sans-serif">
+<rect x="5" y="8" width="250" height="130" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5" />
+<text x="23" y="46" font-size="26" fill="#52637a" text-anchor="start" font-weight="500">1</text>
+<text x="55" y="46" font-size="24" fill="#16304f" text-anchor="start" font-weight="500">Conferir</text>
+<text x="55" y="78" font-size="20" fill="#16304f" text-anchor="start" font-weight="400">cada item</text>
+<text x="55" y="112" font-size="17" fill="#52637a" text-anchor="start" font-weight="400">2 + 1 + 0 ...</text>
+<path d="M260,73L295,73" stroke="#52637a" stroke-width="2" fill="none" />
+<path d="M292,67L302,73L292,79Z" fill="#52637a"/>
+<rect x="305" y="8" width="250" height="130" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5" />
+<text x="323" y="46" font-size="26" fill="#52637a" text-anchor="start" font-weight="500">2</text>
+<text x="355" y="46" font-size="24" fill="#16304f" text-anchor="start" font-weight="500">Somar</text>
+<text x="355" y="78" font-size="20" fill="#16304f" text-anchor="start" font-weight="400">bruto do subteste</text>
+<text x="355" y="112" font-size="17" fill="#52637a" text-anchor="start" font-weight="400">um por subteste</text>
+<path d="M560,73L595,73" stroke="#52637a" stroke-width="2" fill="none" />
+<path d="M592,67L602,73L592,79Z" fill="#52637a"/>
+<rect x="605" y="8" width="250" height="130" rx="4" fill="#16304f" stroke="none" stroke-width="1.5" />
+<text x="623" y="46" font-size="26" fill="#b4c9e4" text-anchor="start" font-weight="500">3</text>
+<text x="655" y="46" font-size="24" fill="#f1f5fa" text-anchor="start" font-weight="500">Converter</text>
+<text x="655" y="78" font-size="20" fill="#f1f5fa" text-anchor="start" font-weight="400">em ponderado</text>
+<text x="655" y="112" font-size="17" fill="#b4c9e4" text-anchor="start" font-weight="400">tabela da idade</text>
+<rect x="5" y="203" width="250" height="130" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5" />
+<text x="23" y="241" font-size="26" fill="#52637a" text-anchor="start" font-weight="500">4</text>
+<text x="55" y="241" font-size="24" fill="#16304f" text-anchor="start" font-weight="500">Somar</text>
+<text x="55" y="273" font-size="20" fill="#16304f" text-anchor="start" font-weight="400">ponderados</text>
+<text x="55" y="307" font-size="17" fill="#52637a" text-anchor="start" font-weight="400">por escala e índice</text>
+<path d="M260,268L295,268" stroke="#52637a" stroke-width="2" fill="none" />
+<path d="M292,262L302,268L292,274Z" fill="#52637a"/>
+<rect x="305" y="203" width="250" height="130" rx="4" fill="#16304f" stroke="none" stroke-width="1.5" />
+<text x="323" y="241" font-size="26" fill="#b4c9e4" text-anchor="start" font-weight="500">5</text>
+<text x="355" y="241" font-size="24" fill="#f1f5fa" text-anchor="start" font-weight="500">Converter</text>
+<text x="355" y="273" font-size="20" fill="#f1f5fa" text-anchor="start" font-weight="400">em QI e índice</text>
+<text x="355" y="307" font-size="17" fill="#b4c9e4" text-anchor="start" font-weight="400">tabela da soma</text>
+<path d="M560,268L595,268" stroke="#52637a" stroke-width="2" fill="none" />
+<path d="M592,262L602,268L592,274Z" fill="#52637a"/>
+<rect x="605" y="203" width="250" height="130" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5" />
+<text x="623" y="241" font-size="26" fill="#52637a" text-anchor="start" font-weight="500">6</text>
+<text x="655" y="241" font-size="24" fill="#16304f" text-anchor="start" font-weight="500">Situar</text>
+<text x="655" y="273" font-size="20" fill="#16304f" text-anchor="start" font-weight="400">na população</text>
+<text x="655" y="307" font-size="17" fill="#52637a" text-anchor="start" font-weight="400">percentil e intervalo</text>
+<path d="M730,142V170H130V192" fill="none" stroke="#52637a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M124,190L130,200L136,190Z" fill="#52637a"/>
+</svg>
