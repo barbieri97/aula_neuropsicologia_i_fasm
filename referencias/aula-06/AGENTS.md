@@ -17,13 +17,12 @@ Regras gerais do repositório (slides, design system, armadilhas do Slidev, estr
 | Imagens | `aulas/public/aula-06-*.svg`, todas próprias |
 | Artigos | [`artigos.md`](artigos.md) e os PDFs desta pasta |
 | Estudo de caso | `estudo-de-caso.md` → `node scripts/caso-docx.mjs 06` → `estudo-de-caso.docx` |
-| Gabarito | `estudo-de-caso-notas-do-professor.md` (fora do git) |
 
 ## Ordem de leitura
 
 1. [`artigos.md`](artigos.md)
 2. O deck, com as notas do apresentador: cada nota traz a fonte do slide
-3. `estudo-de-caso.md` e as notas do professor
+3. `estudo-de-caso.md`
 
 ## Roteiro da aula
 

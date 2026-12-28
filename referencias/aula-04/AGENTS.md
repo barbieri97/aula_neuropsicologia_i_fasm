@@ -14,7 +14,6 @@ Regras gerais do repositório (slides, design system, armadilhas do Slidev, estr
 | Deck | `aulas/aula-04-percepcao-avaliacao.md` |
 | Fontes | [`artigos.md`](artigos.md) e `docs/referencias-ementa/` |
 | Estudo de caso | `estudo-de-caso.md`, que gera `estudo-de-caso.docx` com `node scripts/caso-docx.mjs 04` |
-| Notas do professor | `estudo-de-caso-notas-do-professor.md` (fora do Git) |
 | Imagens | `aulas/public/aula-04-*.svg`, feitas para a aula |
 
 ## Ordem de leitura
@@ -23,7 +22,7 @@ Regras gerais do repositório (slides, design system, armadilhas do Slidev, estr
 2. *Neuropsicologia clínica* (2017), cap. 1, PDF p. 17-34
 3. *Neuropsicologia: aplicações clínicas* (2016), PDF p. 34-36, 123-124, 165 e 210-214
 4. *Neuropsicologia hoje* (2004), PDF p. 298-300
-5. `estudo-de-caso.md` e as notas do professor
+5. `estudo-de-caso.md`
 
 ## Roteiro da aula
 

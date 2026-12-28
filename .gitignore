@@ -14,6 +14,3 @@ referencias/.vitepress/dist
 .env
 .env.*
 !.env.example
-
-# Estudos de caso: o padrão pretendido fica só na máquina do professor (o repositório é público).
-referencias/aula-*/estudo-de-caso-notas-do-professor.md

@@ -13,12 +13,11 @@ Regras gerais do repositório: [`AGENTS.md`](../../AGENTS.md) da raiz.
 | Deck | `aulas/aula-15-inteligencia-correcao-e-estudo-de-caso.md` |
 | Imagens | `aulas/public/aula-15-*.svg` |
 | Estudo de caso | `estudo-de-caso.md` → `node scripts/caso-docx.mjs 15` → `estudo-de-caso.docx` |
-| Notas do professor | `estudo-de-caso-notas-do-professor.md`, fora do git |
 | Material de apoio | `referencias/aula-15/`: `artigos.md` e os PDFs dos artigos abertos |
 | Aulas vizinhas | a 13 dá as teorias; a 14, a estrutura do WAIS-III e o passo a passo da correção |
 
 A versão do WAIS e os subtestes por índice seguem [`../aula-14/AGENTS.md`](../aula-14/AGENTS.md). Se mudarem
-lá, revise aqui o slide "O que somar na etapa 1", o caso e as notas do professor.
+lá, revise aqui o slide "O que somar na etapa 1" e o caso.
 
 ## Roteiro da aula
 
@@ -40,6 +39,6 @@ lá, revise aqui o slide "O que somar na etapa 1", o caso e as notas do professo
 
 - As regras do BPC mudam: confira a lei compilada antes de cada oferta da disciplina.
 - Nada de item, estímulo, gabarito ou norma real do teste. O que depende do manual fica `[preencher: …]`.
-- A resposta do caso só existe nas notas do professor. Ela não entra no deck nem nas notas dos slides.
+- A resposta do caso não entra no deck nem nas notas dos slides.
 - Os PDFs têm direitos autorais: só entram no GitHub criptografados.
 - Depois de mexer: `node scripts/lint.mjs aulas/aula-15-inteligencia-correcao-e-estudo-de-caso.md`.

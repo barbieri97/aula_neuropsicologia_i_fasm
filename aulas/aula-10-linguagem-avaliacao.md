@@ -1063,8 +1063,6 @@ etapas:
 Distribua o estudo de caso. Sugestão de tempo: 20 minutos para corrigir, 20 para discutir em grupo, 20 para a plenária.
 
 Perguntas para orientar, sem dar a resposta: em que canais ela entende melhor? Por qual meio a resposta dela é confiável? O que os dados da vida prática acrescentam? O que ainda falta saber?
-
-A interpretação está nas notas do professor, fora do material publicado.
 -->
 
 ---

@@ -14,14 +14,13 @@ Regras gerais do repositório (slides, design system, armadilhas do Slidev, estr
 | Deck | `aulas/aula-12-funcoes-executivas-avaliacao.md` |
 | Artigos | [`artigos.md`](artigos.md), com os PDFs abertos na mesma pasta |
 | Estudo de caso | `estudo-de-caso.md` → `node scripts/caso-docx.mjs 12` → `estudo-de-caso.docx` |
-| Gabarito | `estudo-de-caso-notas-do-professor.md`, fora do git |
 
 ## Ordem de leitura
 
 1. [`artigos.md`](artigos.md)
 2. Os capítulos 6, 14 e 17 de *Neuropsicologia: aplicações clínicas*, pelo mapa em
    [`docs/referencias-ementa/`](../../docs/referencias-ementa/index.md)
-3. `estudo-de-caso.md` e as notas do professor
+3. `estudo-de-caso.md`
 
 ## Roteiro da aula
 

@@ -16,7 +16,6 @@ Regras gerais do repositório (slides, design system, armadilhas do Slidev, estr
 | Imagens | `aulas/public/aula-08-*` |
 | Artigos | [`artigos.md`](artigos.md) e os PDFs desta pasta |
 | Estudo de caso | [`estudo-de-caso.md`](estudo-de-caso.md) → `estudo-de-caso.docx` |
-| Notas do professor | `estudo-de-caso-notas-do-professor.md` (só na máquina local, fora do git) |
 
 ## Ordem de leitura
 
