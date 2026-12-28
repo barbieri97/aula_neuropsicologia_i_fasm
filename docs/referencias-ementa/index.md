@@ -14,8 +14,12 @@ ninguém precise ler os livros inteiros de novo: consulte aqui, escolha poucas p
 3. Extraia só essas páginas do PDF. O número é sempre o da **página do PDF**:
 
    ```bash
-   pdftotext -layout -f 140 -l 147 referencias/referencias-ementa/neuropsicologia_hoje_2004.pdf -
+   pdftotext -layout -upw "$(node --env-file=.env -p process.env.SENHA_DOCS)" -f 140 -l 147 \
+     referencias/referencias-ementa/neuropsicologia_hoje_2004.pdf -
    ```
+
+   Os PDFs são protegidos por senha: a variável é `SENHA_DOCS`, no `.env`. Não escreva o valor em lugar
+   nenhum. Se ela estiver vazia, peça ao professor que a preencha.
 
 4. Se a página tiver figura ou tabela, olhe a imagem: o texto extraído de tabela costuma sair embaralhado.
 

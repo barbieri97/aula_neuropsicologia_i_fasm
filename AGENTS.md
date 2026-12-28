@@ -144,8 +144,9 @@ Nova aula: `npm run nova-referencia -- NN` cria a pasta com `AGENTS.md`, `docs/i
 
 ### Livros da ementa
 
-`referencias/referencias-ementa/` guarda os cinco livros da disciplina em PDF. **Não leia os PDFs
-inteiros**: o que há em cada página já está mapeado em
+`referencias/referencias-ementa/` guarda os cinco livros da disciplina em PDF, **protegidos por
+senha** (`SENHA_DOCS`, no `.env`). As cópias sem senha ficam só na máquina do professor, em `privados/`;
+nunca as versione. **Não leia os PDFs inteiros**: o que há em cada página já está mapeado em
 **[`docs/referencias-ementa/index.md`](docs/referencias-ementa/index.md)**.
 
 1. Ache o assunto no índice por tema, ou o teste em
