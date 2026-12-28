@@ -760,12 +760,12 @@ etapas:
   - titulo: Quem pergunta
     texto: A equipe de reabilitação quer planejar as sessões e a volta à cozinha. Com que recursos executivos pode contar?
   - titulo: O que você tem
-    texto: Os tempos e os erros do FDT estão no PDF do caso. O que você responde à equipe?
+    texto: Os tempos e os erros do FDT estão no estudo de caso. O que você responde à equipe?
     discutir: true
 ---
 
 <!--
-Entregue o PDF. Sugestão: 10 minutos de correção individual, 15 minutos em trios, 10 minutos de discussão.
+Entregue o estudo de caso. Sugestão: 10 minutos de correção individual, 15 minutos em trios, 10 minutos de discussão.
 
 Ordem de trabalho: calcular os índices, consultar a tabela da idade, olhar os erros, voltar à história e só então escrever a resposta para a equipe. A pergunta é sobre recursos e barreiras. Diagnóstico não foi pedido.
 -->

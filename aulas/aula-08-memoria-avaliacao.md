@@ -1066,14 +1066,14 @@ etapas:
     discutir: true
 ---
 
-<Nota titulo="Os dados estão no PDF">
+<Nota titulo="Os dados estão no estudo de caso">
 
 Lá estão a história completa e os resultados brutos do RAVLT.
 
 </Nota>
 
 <!--
-Pessoa inventada. Entregue o PDF antes de abrir a discussão.
+Pessoa inventada. Entregue o estudo de caso antes de abrir a discussão.
 Peça a resposta em três partes: o que foi feito, o que os dados mostram e o que eles não permitem afirmar. Tudo em linguagem que um juiz entenda, sem sigla.
 -->
 

@@ -16,7 +16,7 @@ Regras gerais do repositório (slides, design system, armadilhas do Slidev, estr
 | Deck | `aulas/aula-06-atencao-avaliacao.md` |
 | Imagens | `aulas/public/aula-06-*.svg`, todas próprias |
 | Artigos | [`artigos.md`](artigos.md) e os PDFs desta pasta |
-| Estudo de caso | `estudo-de-caso.md` → `node scripts/caso-pdf.mjs 06` → `estudo-de-caso.pdf` |
+| Estudo de caso | `estudo-de-caso.md` → `node scripts/caso-docx.mjs 06` → `estudo-de-caso.docx` |
 | Gabarito | `estudo-de-caso-notas-do-professor.md` (fora do git) |
 
 ## Ordem de leitura

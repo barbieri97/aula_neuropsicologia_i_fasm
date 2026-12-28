@@ -12,7 +12,7 @@ Regras gerais do repositório: [`AGENTS.md`](../../AGENTS.md) da raiz.
 |---|---|
 | Deck | `aulas/aula-15-inteligencia-correcao-e-estudo-de-caso.md` |
 | Imagens | `aulas/public/aula-15-*.svg` |
-| Estudo de caso | `estudo-de-caso.md` → `node scripts/caso-pdf.mjs 15` → `estudo-de-caso.pdf` |
+| Estudo de caso | `estudo-de-caso.md` → `node scripts/caso-docx.mjs 15` → `estudo-de-caso.docx` |
 | Notas do professor | `estudo-de-caso-notas-do-professor.md`, fora do git |
 | Material de apoio | `referencias/aula-15/`: `artigos.md` e os PDFs dos artigos abertos |
 | Aulas vizinhas | a 13 dá as teorias; a 14, a estrutura do WAIS-III e o passo a passo da correção |

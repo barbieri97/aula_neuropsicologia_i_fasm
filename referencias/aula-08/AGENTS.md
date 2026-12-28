@@ -15,7 +15,7 @@ Regras gerais do repositório (slides, design system, armadilhas do Slidev, estr
 | Deck | `aulas/aula-08-memoria-avaliacao.md` |
 | Imagens | `aulas/public/aula-08-*` |
 | Artigos | [`artigos.md`](artigos.md) e os PDFs desta pasta |
-| Estudo de caso | [`estudo-de-caso.md`](estudo-de-caso.md) → `estudo-de-caso.pdf` |
+| Estudo de caso | [`estudo-de-caso.md`](estudo-de-caso.md) → `estudo-de-caso.docx` |
 | Notas do professor | `estudo-de-caso-notas-do-professor.md` (só na máquina local, fora do git) |
 
 ## Ordem de leitura
@@ -40,7 +40,7 @@ Regras gerais do repositório (slides, design system, armadilhas do Slidev, estr
 1. Ler as fontes acima. O que faltar fica como `[preencher: …]`.
 2. Seguir o roteiro, bloco a bloco, no deck.
 3. Não reproduzir listas de palavras, folhas de resposta nem tabelas normativas do teste.
-4. Mudou o caso? `node scripts/caso-pdf.mjs 08` refaz o PDF.
+4. Mudou o caso? `node scripts/caso-docx.mjs 08` refaz o Word.
 5. Rodar `npm run lint` e conferir com `npm run dev -- 08`.
 
 ## Regras de fonte

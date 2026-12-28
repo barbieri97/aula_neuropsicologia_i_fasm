@@ -918,7 +918,7 @@ O livro da ementa recomenda nunca concluir por um resultado isolado (Aplicaçõe
 
 ---
 layout: caso
-kicker: Caso fictício · os dados estão no PDF
+kicker: Caso fictício · os dados estão no estudo de caso
 title: Rosana, 46 anos, modelista
 etapas:
   - { titulo: A história, texto: "Há 15 anos transforma desenhos de roupa em moldes. Nos últimos meses, as peças deixaram de encaixar." }
@@ -927,7 +927,7 @@ etapas:
 ---
 
 <!--
-Entregue o PDF do estudo de caso (referencias/aula-04/estudo-de-caso.pdf) e as tabelas normativas do manual.
+Entregue o estudo de caso (referencias/aula-04/estudo-de-caso.docx) e as tabelas normativas do manual.
 Sugestão: 10 minutos de leitura individual, 25 em grupo, 15 de discussão.
 Peça que cada grupo escreva a resposta em até cinco linhas, como se fosse para a equipe de cirurgia.
 Não comente os resultados antes de os grupos responderem.

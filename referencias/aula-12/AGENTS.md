@@ -13,7 +13,7 @@ Regras gerais do repositório (slides, design system, armadilhas do Slidev, estr
 |---|---|
 | Deck | `aulas/aula-12-funcoes-executivas-avaliacao.md` |
 | Artigos | [`artigos.md`](artigos.md), com os PDFs abertos na mesma pasta |
-| Estudo de caso | `estudo-de-caso.md` → `node scripts/caso-pdf.mjs 12` → `estudo-de-caso.pdf` |
+| Estudo de caso | `estudo-de-caso.md` → `node scripts/caso-docx.mjs 12` → `estudo-de-caso.docx` |
 | Gabarito | `estudo-de-caso-notas-do-professor.md`, fora do git |
 
 ## Ordem de leitura

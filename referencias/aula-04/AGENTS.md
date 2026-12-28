@@ -13,7 +13,7 @@ Regras gerais do repositório (slides, design system, armadilhas do Slidev, estr
 |---|---|
 | Deck | `aulas/aula-04-percepcao-avaliacao.md` |
 | Fontes | [`artigos.md`](artigos.md) e `docs/referencias-ementa/` |
-| Estudo de caso | `estudo-de-caso.md`, que gera `estudo-de-caso.pdf` com `node scripts/caso-pdf.mjs 04` |
+| Estudo de caso | `estudo-de-caso.md`, que gera `estudo-de-caso.docx` com `node scripts/caso-docx.mjs 04` |
 | Notas do professor | `estudo-de-caso-notas-do-professor.md` (fora do Git) |
 | Imagens | `aulas/public/aula-04-*.svg`, feitas para a aula |
 

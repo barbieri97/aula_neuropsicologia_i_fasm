@@ -1057,10 +1057,10 @@ etapas:
   - { titulo: A pergunta, texto: "Há alterações cognitivas que a impeçam de cuidar dos seus bens ou o quadro se limita a uma afasia?", discutir: true }
 ---
 
-<p class="ds-small" style="margin-top: 2rem">A história completa e os <strong>dados brutos</strong> estão no PDF. Corrijam o MTL-Brasil com as tabelas normativas e escrevam a resposta ao juiz.</p>
+<p class="ds-small" style="margin-top: 2rem">A história completa e os <strong>dados brutos</strong> estão no estudo de caso. Corrijam o MTL-Brasil com as tabelas normativas e escrevam a resposta ao juiz.</p>
 
 <!--
-Distribua o PDF. Sugestão de tempo: 20 minutos para corrigir, 20 para discutir em grupo, 20 para a plenária.
+Distribua o estudo de caso. Sugestão de tempo: 20 minutos para corrigir, 20 para discutir em grupo, 20 para a plenária.
 
 Perguntas para orientar, sem dar a resposta: em que canais ela entende melhor? Por qual meio a resposta dela é confiável? O que os dados da vida prática acrescentam? O que ainda falta saber?
 

@@ -1005,10 +1005,10 @@ etapas:
   - { titulo: A pergunta da escola, texto: "Qual é o perfil atencional da Raíssa, e o que podemos mudar no ensino?", discutir: true }
 ---
 
-**Os dados da BPA-2 estão no PDF.** Corrija, consulte a norma e responda à escola.
+**Os dados da BPA-2 estão no estudo de caso.** Corrija, consulte a norma e responda à escola.
 
 <!--
-Entregue o PDF do estudo de caso. A escola pede o perfil, e não um diagnóstico.
+Entregue o estudo de caso. A escola pede o perfil, e não um diagnóstico.
 
 Ordem sugerida para o trabalho:
 1. Calcular os pontos de cada prova e da atenção geral.

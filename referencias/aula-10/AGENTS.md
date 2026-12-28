@@ -16,7 +16,7 @@ Regras gerais do repositório (slides, design system, armadilhas do Slidev, estr
 | Deck | `aulas/aula-10-linguagem-avaliacao.md` |
 | Imagens | `aulas/public/aula-10-*.svg`, próprias; `aula-10-samuel-johnson.jpg`, domínio público |
 | Artigos | [`artigos.md`](artigos.md) e os PDFs desta pasta |
-| Estudo de caso | `estudo-de-caso.md` → `node scripts/caso-pdf.mjs 10` → `estudo-de-caso.pdf` |
+| Estudo de caso | `estudo-de-caso.md` → `node scripts/caso-docx.mjs 10` → `estudo-de-caso.docx` |
 | Gabarito | `estudo-de-caso-notas-do-professor.md` (fora do git) |
 
 ## Ordem de leitura
@@ -41,7 +41,7 @@ Regras gerais do repositório (slides, design system, armadilhas do Slidev, estr
 2. Não mostrar item, estímulo, gabarito nem tabela normativa do MTL-Brasil.
 3. Conferir a legislação no site do Planalto antes de cada oferta. Os livros da ementa trazem a
    redação do Código Civil anterior a 2015.
-4. Mudou o caso? Rodar `node scripts/caso-pdf.mjs 10` e rever as notas do professor.
+4. Mudou o caso? Rodar `node scripts/caso-docx.mjs 10` e rever as notas do professor.
 5. Rodar `npm run lint` e conferir com `npm run dev -- 10`.
 
 ## Regras de fonte

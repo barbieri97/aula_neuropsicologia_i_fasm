@@ -842,7 +842,7 @@ O livro Neuropsicologia forense (2015) ainda cita a Resolução 07/2003, que já
 
 ---
 layout: caso
-kicker: Caso fictício · os dados estão no PDF
+kicker: Caso fictício · os dados estão no estudo de caso
 title: Valdirene, 38 anos
 etapas:
   - titulo: A história
@@ -855,7 +855,7 @@ etapas:
 ---
 
 <!--
-Pessoa inventada. Entregue o PDF antes de abrir este slide.
+Pessoa inventada. Entregue o estudo de caso antes de abrir este slide.
 Leia a história em voz alta com a turma. Peça que sublinhem o que pode influenciar o resultado do teste e o que mostra como ela vive.
 Lembrete para a discussão: a perita não pediu diagnóstico nem opinião sobre o benefício.
 -->
