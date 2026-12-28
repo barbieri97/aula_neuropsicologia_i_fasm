@@ -8,10 +8,9 @@
 // Um `slidev build` por aula, de propósito: o `--base` do CLI vale para a invocação inteira,
 // e cada aula precisa do seu (é o que faz os assets resolverem sob /<repo>/<slug>/).
 import { execFileSync } from 'node:child_process'
-import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs'
-import { basename, join, relative } from 'node:path'
-import { zipSync } from 'fflate'
-import { binOf, deckFiles, readHeadmatter, referenciaDirs, referenciasDir, root, siteConfig, stylesDir } from './lib.mjs'
+import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { basename, join } from 'node:path'
+import { binOf, deckFiles, readHeadmatter, referenciasDir, root, siteConfig, stylesDir } from './lib.mjs'
 
 const distDir = join(root, 'dist')
 
@@ -46,7 +45,6 @@ const decks = deckFiles().map((path) => {
     title: head.title ?? slug,
     info: head.info ?? '',
     num: /^aula-(\d+)-/.exec(slug)?.[1] ?? null,
-    download: null, // preenchido abaixo, se o material de apoio for publicado
   }
 })
 
@@ -94,50 +92,6 @@ if (publicarReferencias) {
   ])
 }
 
-// ---------------------------------------------------------------- material de apoio (opcional)
-
-// Com `publicarExternos: true` em site.config.json (ou PUBLICAR_EXTERNOS=1), cada
-// referencias/aula-NN/externos/ com algum arquivo vira dist/downloads/<slug>-material-de-apoio.zip,
-// e o card da aula na landing ganha o link para baixar. privados/ nunca entra aqui.
-
-/** Todos os arquivos de uma pasta, recursivo, sem os ocultos (.gitkeep, .DS_Store…). */
-function arquivosDe (dir) {
-  return readdirSync(dir, { withFileTypes: true })
-    .filter((e) => !e.name.startsWith('.'))
-    .flatMap((e) => e.isDirectory() ? arquivosDe(join(dir, e.name)) : [join(dir, e.name)])
-}
-
-const kb = (n) => n < 1024 * 1024 ? `${Math.max(1, Math.round(n / 1024))} KB` : `${(n / 1024 / 1024).toFixed(1).replace('.', ',')} MB`
-
-if (site.publicarExternos === true) {
-  console.log('\n── material de apoio (externos/) ──')
-  const downloadsDir = join(distDir, 'downloads')
-  for (const { num, dir } of referenciaDirs()) {
-    const externos = join(dir, 'externos')
-    const arquivos = existsSync(externos) ? arquivosDe(externos) : []
-    if (!arquivos.length) continue
-
-    const deck = decks.find((d) => d.num === num)
-    if (!deck) {
-      console.warn(`   aviso: referencias/aula-${num}/externos/ tem arquivos, mas não há aulas/aula-${num}-*.md — zip não gerado`)
-      continue
-    }
-
-    // Os arquivos ficam dentro de uma pasta com o nome da aula, para não espalhar ao descompactar.
-    const pasta = `${deck.slug}-material-de-apoio`
-    const entradas = Object.fromEntries(arquivos.map((f) => [
-      `${pasta}/${relative(externos, f).split('\\').join('/')}`,
-      [readFileSync(f), { mtime: statSync(f).mtime }],
-    ]))
-    const zip = zipSync(entradas, { level: 6 })
-
-    mkdirSync(downloadsDir, { recursive: true })
-    writeFileSync(join(downloadsDir, `${pasta}.zip`), zip)
-    deck.download = { href: `./downloads/${pasta}.zip`, tamanho: kb(zip.length), n: arquivos.length }
-    console.log(`   ${pasta}.zip · ${arquivos.length} arquivo(s) · ${kb(zip.length)}`)
-  }
-}
-
 // ---------------------------------------------------------------- landing page
 
 const cards = decks.map((deck, i) => `
@@ -148,8 +102,7 @@ const cards = decks.map((deck, i) => `
             <span class="title">${escapeHtml(deck.title)}</span>
             ${deck.info ? `<span class="info">${escapeHtml(deck.info)}</span>` : ''}
           </span>
-        </a>${deck.download ? `
-        <a class="apoio" href="${deck.download.href}" download>Material de apoio (.zip, ${deck.download.n} arquivo${deck.download.n > 1 ? 's' : ''}, ${deck.download.tamanho})</a>` : ''}
+        </a>
       </li>`).join('')
 
 // Landing estática e self-contained, pintada com os tokens do design system (ver tokensCss).
@@ -189,7 +142,6 @@ ${PESOS.map((p) => `@font-face { font-family: "IBM Plex Sans"; font-weight: ${p}
   .title { display: block; color: var(--ds-titulo); font-size: 1.2rem; font-weight: 500; }
   .deck:hover .title { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
   a:focus-visible { outline: 2px solid var(--ds-accent); outline-offset: 4px; border-radius: var(--ds-radius); }
-  .apoio { display: inline-block; margin: -.6rem 0 1.3rem 3rem; color: var(--ds-accent); font-size: .95rem; }
   .refs { margin: 2rem 0 0; }
   .refs a { color: var(--ds-accent); }
 </style>

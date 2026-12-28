@@ -12,8 +12,7 @@ Regras gerais do repositório (slides, design system, armadilhas do Slidev, estr
 |---|---|
 | Deck | `aulas/aula-01-apresentacao-da-disciplina.md` |
 | Conteúdo | `referencias/aula-01/docs/` — ponto de entrada: [`docs/index.md`](docs/index.md) |
-| Apoio citável | `referencias/aula-01/externos/` |
-| Apoio só para consulta | `referencias/aula-01/privados/` (não versionado) |
+| Material de apoio | `referencias/aula-01/`, ao lado de `docs/` |
 
 ## Ordem de leitura
 
@@ -43,12 +42,11 @@ mini-revisão, que ficam com o professor, fora do repositório.
 1. Ler `docs/` na ordem acima. Não inventar conteúdo que não esteja lá — se faltar, apontar o
    que falta em vez de preencher.
 2. Seguir o roteiro, bloco a bloco, no deck `aulas/aula-01-apresentacao-da-disciplina.md`.
-3. Imagens vão em `aulas/public/`; créditos e fontes vêm de `docs/` ou `externos/`.
+3. Imagens vão em `aulas/public/`; créditos e fontes vêm de `docs/` ou do material de apoio.
 4. Rodar `npm run lint` e conferir com `npm run dev -- 01`.
 
 ## Regras de fonte
 
-- `externos/`: pode ser citado e referenciado nos slides e em `docs/`, sempre com a fonte.
-- `privados/`: material com direitos autorais. Serve para consulta e para embasar o texto
-  autoral; **nunca** copiar trechos, imagens ou tabelas para `docs/`, para o deck ou para
-  qualquer arquivo versionado.
+- Todo material de terceiros é citado com a fonte.
+- Material com direitos autorais só vai para o GitHub **criptografado**: as regras estão em
+  [`AGENTS.md`](../../AGENTS.md#material-com-direitos-autorais).

@@ -67,7 +67,7 @@ um componente — a exceção honesta é o desenho que só existe naquele slide.
 | Download | `download: true` no headmatter, em toda aula — deixa o deck disponível para baixar em PDF direto da apresentação publicada |
 | Identidade do curso | `site.config.json` na raiz (`title`, `institution`, `description`, `intro`) — o único lugar com o nome da disciplina |
 | Referências | `referencias/aula-NN/` (só o número) — ver [Referências](#referências) |
-| Flags de publicação | `publicarReferencias` (VitePress) e `publicarExternos` (zips de `externos/`) em `site.config.json`, ambas `false` |
+| Flag de publicação | `publicarReferencias` (VitePress) em `site.config.json`, hoje `false` |
 
 O bloco de abertura de um deck é headmatter **e** frontmatter do primeiro slide ao mesmo
 tempo. O `title:` dele é o título do deck e o que a `capa` mostra — não repita o campo.
@@ -118,11 +118,10 @@ valores.
 referencias/
 ├── .vitepress/            config do VitePress (menu montado sozinho a partir das pastas)
 ├── index.md               visão geral: todas as aulas e todos os artigos
+├── referencias-ementa/    os livros da ementa, em PDF criptografado
 └── aula-NN/               uma pasta por aula, só o número (casa com aulas/aula-NN-*.md)
     ├── AGENTS.md          orquestração da aula — sem conteúdo
-    ├── docs/              o conteúdo, escrito pelo autor
-    ├── externos/          artigos e arquivos de apoio (versionados)
-    └── privados/          material com direitos autorais (NÃO versionado)
+    └── docs/              o conteúdo, escrito pelo autor
 ```
 
 - **`aula-NN/AGENTS.md`** diz *como* a aula é montada: qual deck é o alvo, em que ordem ler
@@ -133,35 +132,41 @@ referencias/
   (`01-contexto.md`) define a ordem no menu; `index.md` é a entrada da aula. O título no menu é
   o `title:` do frontmatter ou, sem ele, o primeiro `# `. Não escreva conteúdo em `docs/` em nome
   do autor sem ele pedir.
-- **`externos/`**: material de terceiros que pode ser citado, sempre com a fonte. É versionado —
-  e, portanto, público.
-- **`privados/`**: material com direitos autorais. Só o `.gitkeep` é versionado
-  (`.gitignore`). Serve para consulta; **nunca** copie trecho, imagem ou tabela de lá para
-  `docs/`, para um deck ou para qualquer arquivo versionado.
+- **Artigos e outros materiais de apoio** ficam na pasta da aula, ao lado de `docs/`.
 
-Nova aula: `npm run nova-referencia -- NN` cria a pasta com `AGENTS.md`, `docs/index.md`,
-`externos/` e `privados/`, já apontando para o deck `aulas/aula-NN-*.md` se ele existir.
+Nova aula: `npm run nova-referencia -- NN` cria a pasta com `AGENTS.md` e `docs/index.md`, já
+apontando para o deck `aulas/aula-NN-*.md` se ele existir.
+
+### Material com direitos autorais
+
+**Só vai para o GitHub criptografado.** O repositório é público, e o que entra num commit continua no
+histórico mesmo depois de apagado.
+
+- Antes do `git add`, proteja o PDF com AES-256 e a senha `SENHA_DOCS`, do `.env`.
+- Confira que ele não abre sem senha: `pdftotext arquivo.pdf -` tem de responder `Incorrect password`.
+- Guarde o original sem senha **fora do repositório**: aqui dentro, nada impede que ele entre num commit.
+- Não copie trecho, imagem ou tabela do material para `docs/`, deck ou outro arquivo versionado. Isso
+  desfaz a proteção. Escreva com suas palavras e cite a fonte.
 
 ### Livros da ementa
 
-`referencias/referencias-ementa/` guarda os cinco livros da disciplina em PDF, **protegidos por
-senha** (`SENHA_DOCS`, no `.env`). As cópias sem senha ficam só na máquina do professor, em `privados/`;
-nunca as versione. **Não leia os PDFs inteiros**: o que há em cada página já está mapeado em
-**[`docs/referencias-ementa/index.md`](docs/referencias-ementa/index.md)**.
+`referencias/referencias-ementa/` guarda os cinco livros da disciplina em PDF, **criptografados**
+com a senha `SENHA_DOCS`, do `.env`. **Não leia os PDFs inteiros**: o que há em cada página já está
+mapeado em **[`docs/referencias-ementa/index.md`](docs/referencias-ementa/index.md)**.
 
 1. Ache o assunto no índice por tema, ou o teste em
    [`indice-instrumentos.md`](docs/referencias-ementa/indice-instrumentos.md).
 2. Confirme no mapa do livro e abra só as páginas indicadas, pelo número da página **do PDF**.
 3. **O mapa não é fonte: leia a página no livro** antes de escrever ou citar qualquer coisa. Ele diz
    onde está o assunto, não o que o autor afirma. Sem acesso ao PDF, deixe `[preencher: …]`.
-4. Os livros têm direitos autorais: valem para eles as mesmas regras de `privados/`.
+4. Vale para os livros a regra de [material com direitos autorais](#material-com-direitos-autorais).
 
 Achou erro no mapa? Corrija a linha, em vez de refazer o mapeamento.
 
 ### VitePress
 
 Um site só para todas as aulas, com raiz em `referencias/`. Entram só `index.md` e os
-`aula-NN/docs/**`; `AGENTS.md`, `externos/` e `privados/` ficam de fora (`srcExclude` em
+`aula-NN/docs/**`; o resto fica de fora (`srcExclude` em
 `referencias/.vitepress/config.mts`). A URL omite o `docs/`: `aula-01/docs/01-x.md` →
 `/aula-01/01-x`. O menu de cada aula usa o `title:` do deck correspondente em `aulas/`.
 
@@ -170,19 +175,6 @@ Um site só para todas as aulas, com raiz em `referencias/`. Entram só `index.m
 `/<repo>/referencias/`) e põe um link na landing. Com `false`, como está hoje, o site não muda. A env
 `PUBLICAR_REFERENCIAS=1|0` sobrescreve o arquivo, para testar local. Lembre que, ligado, todo o
 `docs/` fica público.
-
-### Material de apoio para download
-
-**Também opcional, e independente do VitePress.** `"publicarExternos": true` em
-`site.config.json` faz o `npm run build` compactar cada `referencias/aula-NN/externos/` que tenha
-algum arquivo em `dist/downloads/<slug-da-aula>-material-de-apoio.zip`, e o card da aula na
-landing ganha o link "Material de apoio" (com número de arquivos e tamanho). Arquivos ocultos
-(`.gitkeep`) ficam de fora; `privados/` nunca entra. Pasta `externos/` sem deck correspondente em
-`aulas/` gera só um aviso. A env `PUBLICAR_EXTERNOS=1|0` sobrescreve o arquivo.
-
-Ligado, o material de terceiros fica para download público — confira se a licença de cada
-arquivo permite redistribuição. Limites do GitHub Pages: 100 MB por arquivo no repositório e
-1 GB para o site publicado.
 
 ## Por que `aulas/public/`
 

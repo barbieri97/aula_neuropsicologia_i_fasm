@@ -20,7 +20,7 @@ export const stylesDir = join(aulasDir, 'styles')
 
 /**
  * O material de referência das aulas: uma pasta `aula-NN/` por aula, cada uma com
- * `AGENTS.md`, `docs/`, `externos/` e `privados/`. É também a raiz do VitePress.
+ * `AGENTS.md` e `docs/`. É também a raiz do VitePress.
  */
 export const referenciasDir = join(root, 'referencias')
 
@@ -73,14 +73,12 @@ export function binOf (pkg, bin) {
  *   intro       — o parágrafo abaixo do título; HTML permitido (é você que escreve)
  *   publicarReferencias — true publica o VitePress de referencias/ em /<repo>/referencias/.
  *                 A env PUBLICAR_REFERENCIAS (1/0, true/false) sobrescreve o arquivo.
- *   publicarExternos — true zipa cada referencias/aula-NN/externos/ e põe o link de download
- *                 no card da aula. A env PUBLICAR_EXTERNOS sobrescreve.
  */
 export function siteConfig () {
   const path = join(root, 'site.config.json')
-  const defaults = { title: 'Aulas', institution: '', description: '', intro: '', publicarReferencias: false, publicarExternos: false }
+  const defaults = { title: 'Aulas', institution: '', description: '', intro: '', publicarReferencias: false }
   // Envs que sobrescrevem as flags do arquivo (1/0, true/false, sim/não).
-  const flagsEnv = { publicarReferencias: 'PUBLICAR_REFERENCIAS', publicarExternos: 'PUBLICAR_EXTERNOS' }
+  const flagsEnv = { publicarReferencias: 'PUBLICAR_REFERENCIAS' }
   const override = {}
   for (const [campo, nome] of Object.entries(flagsEnv)) {
     const env = process.env[nome]

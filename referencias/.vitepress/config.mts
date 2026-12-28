@@ -7,7 +7,7 @@
 // Quem builda para o Pages é scripts/build-site.mjs, que passa --base e --outDir.
 //
 // O que entra no site: só os .md de referencias/aula-NN/docs/ (e a visão geral, index.md).
-// AGENTS.md, externos/ e privados/ ficam de fora — ver `srcExclude`.
+// Todo o resto da pasta da aula fica de fora — ver `srcExclude`.
 import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import { basename, join, relative } from 'node:path'
 import { defineConfig, type DefaultTheme } from 'vitepress'
@@ -83,7 +83,7 @@ export default defineConfig({
   appearance: false, // um tema só, claro, como o das aulas
   lastUpdated: false,
 
-  srcExclude: ['**/AGENTS.md', '**/externos/**', '**/privados/**', '**/README.md'],
+  srcExclude: ['**/AGENTS.md', '**/README.md', 'aula-*/*.md', 'aula-*/!(docs)/**', 'referencias-ementa/**', 'materiais-complementares/**'],
   rewrites,
 
   themeConfig: {

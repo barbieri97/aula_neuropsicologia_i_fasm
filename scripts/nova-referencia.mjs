@@ -1,6 +1,5 @@
 #!/usr/bin/env node
-// Cria a pasta de referências de uma aula: referencias/aula-NN/ com AGENTS.md, docs/,
-// externos/ e privados/.
+// Cria a pasta de referências de uma aula: referencias/aula-NN/ com AGENTS.md e docs/.
 //
 //   npm run nova-referencia -- 04
 //
@@ -41,8 +40,7 @@ Regras gerais do repositório (slides, design system, armadilhas do Slidev, estr
 |---|---|
 | Deck | \`${deckRel}\` |
 | Conteúdo | \`referencias/aula-${num}/docs/\` — ponto de entrada: [\`docs/index.md\`](docs/index.md) |
-| Apoio citável | \`referencias/aula-${num}/externos/\` |
-| Apoio só para consulta | \`referencias/aula-${num}/privados/\` (não versionado) |
+| Material de apoio | \`referencias/aula-${num}/\`, ao lado de \`docs/\` |
 
 ## Ordem de leitura
 
@@ -65,15 +63,14 @@ Cada linha é um bloco da aula: de onde vem o conteúdo e como ele vira slide. A
 1. Ler \`docs/\` na ordem acima. Não inventar conteúdo que não esteja lá — se faltar, apontar o
    que falta em vez de preencher.
 2. Seguir o roteiro, bloco a bloco, no deck \`${deckRel}\`.
-3. Imagens vão em \`aulas/public/\`; créditos e fontes vêm de \`docs/\` ou \`externos/\`.
+3. Imagens vão em \`aulas/public/\`; créditos e fontes vêm de \`docs/\` ou do material de apoio.
 4. Rodar \`npm run lint\` e conferir com \`npm run dev -- ${num}\`.
 
 ## Regras de fonte
 
-- \`externos/\`: pode ser citado e referenciado nos slides e em \`docs/\`, sempre com a fonte.
-- \`privados/\`: material com direitos autorais. Serve para consulta e para embasar o texto
-  autoral; **nunca** copiar trechos, imagens ou tabelas para \`docs/\`, para o deck ou para
-  qualquer arquivo versionado.
+- Todo material de terceiros é citado com a fonte.
+- Material com direitos autorais só vai para o GitHub **criptografado**: as regras estão em
+  [\`AGENTS.md\`](../../AGENTS.md#material-com-direitos-autorais).
 `
 
 const indexDoc = `---
@@ -89,11 +86,7 @@ os seus próprios \`.md\`.
 `
 
 mkdirSync(join(dir, 'docs'), { recursive: true })
-mkdirSync(join(dir, 'externos'))
-mkdirSync(join(dir, 'privados'))
 writeFileSync(join(dir, 'AGENTS.md'), agents)
 writeFileSync(join(dir, 'docs', 'index.md'), indexDoc)
-writeFileSync(join(dir, 'externos', '.gitkeep'), '')
-writeFileSync(join(dir, 'privados', '.gitkeep'), '')
 
 console.log(`✓ referencias/aula-${num}/ criada${deck ? ` (deck: ${basename(deck)})` : ''}`)

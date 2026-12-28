@@ -3,6 +3,5 @@
   "institution": "FASM",
   "description": "Aulas da disciplina Neuropsicologia I, FASM.",
   "intro": "Aulas da disciplina. Use as setas para navegar e a tecla O para ver todos os slides de uma vez.",
-  "publicarReferencias": false,
-  "publicarExternos": false
+  "publicarReferencias": false
 }

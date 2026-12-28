@@ -59,6 +59,6 @@ Todo push na `main` publica o site. Antes do primeiro, em **Settings → Pages �
 
 - O nome do repositório faz parte das URLs. Se ele mudar, rode o workflow de novo.
 - O PDF de cada aula é gerado no build e inclui as respostas das perguntas e as etapas dos casos.
-- `publicarReferencias` e `publicarExternos`, em `site.config.json`, estão desligados. Ligados, eles
-  tornam públicos os textos de `docs/` e os arquivos de `externos/` de cada aula.
-- `referencias/aula-NN/privados/` nunca é versionado nem publicado.
+- `publicarReferencias`, em `site.config.json`, está desligado. Ligado, ele torna públicos os textos de
+  `docs/` de cada aula.
+- Material com direitos autorais só vai para o GitHub criptografado. As regras estão no `AGENTS.md`.
