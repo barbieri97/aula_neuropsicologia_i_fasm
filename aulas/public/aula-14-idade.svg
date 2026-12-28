@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 730 192" font-family="IBM Plex Sans, Segoe UI, sans-serif">
+<rect x="2" y="60" width="170" height="70" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5" />
+<text x="87" y="88" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">Bruto</text>
+<text x="87" y="115" font-size="21" fill="#16304f" text-anchor="middle" font-weight="500">12 pontos</text>
+<path d="M172,95L222,42" stroke="#52637a" stroke-width="2" fill="none" />
+<path d="M219,36L229,42L219,48Z" fill="#52637a"/>
+<rect x="232" y="4" width="300" height="76" rx="4" fill="#1f4e85" stroke="#1f4e85" stroke-width="2" />
+<text x="382" y="36" font-size="19" fill="#fff" text-anchor="middle" font-weight="500">Tabela de 45 a 59 anos</text>
+<text x="382" y="62" font-size="16" fill="#fff" text-anchor="middle" font-weight="400">o que vale para 47 anos</text>
+<path d="M532,42L578,42" stroke="#52637a" stroke-width="2" fill="none" />
+<path d="M575,36L585,42L575,48Z" fill="#52637a"/>
+<text x="650" y="38" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">Ponderado</text>
+<text x="650" y="68" font-size="28" fill="#16304f" text-anchor="middle" font-weight="500">9</text>
+<path d="M172,95L222,148" stroke="#52637a" stroke-width="2" fill="none" />
+<path d="M219,142L229,148L219,154Z" fill="#52637a"/>
+<rect x="232" y="110" width="300" height="76" rx="4" fill="#fff" stroke="#52637a" stroke-width="2" />
+<text x="382" y="142" font-size="19" fill="#14243b" text-anchor="middle" font-weight="500">Tabela de 30 a 44 anos</text>
+<text x="382" y="168" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">não vale para 47 anos</text>
+<path d="M532,148L578,148" stroke="#52637a" stroke-width="2" fill="none" />
+<path d="M575,142L585,148L575,154Z" fill="#52637a"/>
+<text x="650" y="144" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">Ponderado</text>
+<text x="650" y="174" font-size="28" fill="#16304f" text-anchor="middle" font-weight="500">8</text>
+</svg>

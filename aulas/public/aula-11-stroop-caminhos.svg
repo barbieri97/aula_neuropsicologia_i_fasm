@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 866 300" width="866" height="300" role="img" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif"><title>No efeito Stroop, a leitura automática compete com a nomeação da cor</title><defs><marker id="s52637a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#52637a"/></marker><marker id="s1f4e85" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f4e85"/></marker><marker id="s16304f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#16304f"/></marker></defs>
+<text x="110" y="150" font-size="44" fill="#6b4aa0" text-anchor="middle" font-weight="700" >VERDE</text>
+<text x="110" y="190" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400" >tinta roxa</text>
+<line x1="205" y1="125" x2="300" y2="70" stroke="#1f4e85" stroke-width="6" marker-end="url(#s1f4e85)" />
+<line x1="205" y1="150" x2="300" y2="235" stroke="#52637a" stroke-width="2" marker-end="url(#s52637a)" />
+<rect x="306" y="34" width="250" height="72" rx="4" fill="#1f4e85" stroke="none" stroke-width="1.5" />
+<text x="431" y="64" font-size="20" fill="#f1f5fa" text-anchor="middle" font-weight="500" >Ler a palavra</text>
+<text x="431" y="90" font-size="17" fill="#d6e3f2" text-anchor="middle" font-weight="400" >automático, treinado há anos</text>
+<rect x="306" y="200" width="250" height="72" rx="4" fill="#f8fafc" stroke="#1f4e85" stroke-width="1.5" />
+<text x="431" y="230" font-size="20" fill="#14243b" text-anchor="middle" font-weight="500" >Dizer a cor da tinta</text>
+<text x="431" y="256" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400" >exige controle</text>
+<line x1="558" y1="70" x2="650" y2="70" stroke="#1f4e85" stroke-width="6" marker-end="url(#s1f4e85)" />
+<line x1="558" y1="236" x2="650" y2="236" stroke="#52637a" stroke-width="2" marker-end="url(#s52637a)" />
+<text x="664" y="78" font-size="24" fill="#14243b" text-anchor="start" font-weight="500" >“verde”</text>
+<text x="664" y="104" font-size="17" fill="#52637a" text-anchor="start" font-weight="400" >chega primeiro: segurar</text>
+<text x="664" y="244" font-size="24" fill="#14243b" text-anchor="start" font-weight="500" >“roxo”</text>
+<text x="664" y="270" font-size="17" fill="#52637a" text-anchor="start" font-weight="400" >a resposta pedida</text>
+<line x1="431" y1="196" x2="431" y2="112" stroke="#16304f" stroke-width="2.5" marker-end="url(#s16304f)" stroke-dasharray="6 5"/>
+<text x="446" y="160" font-size="18" fill="#16304f" text-anchor="start" font-weight="500" >inibir</text>
+</svg>

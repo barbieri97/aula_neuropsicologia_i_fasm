@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" font-family="IBM Plex Sans, Segoe UI, sans-serif">
+<rect x="330" y="2" width="200" height="42" rx="4" fill="#16304f" stroke="none" stroke-width="1.5" />
+<text x="430" y="30" font-size="17" fill="#f1f5fa" text-anchor="middle" font-weight="500">WAIS-III: 14 subtestes</text>
+<path d="M430,44L430,62" stroke="#52637a" stroke-width="2" fill="none" />
+<path d="M103,62L757,62" stroke="#52637a" stroke-width="2" fill="none" />
+<path d="M103,62L103,76" stroke="#52637a" stroke-width="2" fill="none" />
+<rect x="2" y="76" width="202" height="60" rx="4" fill="#1f4e85" stroke="none" stroke-width="1.5" />
+<text x="103" y="102" font-size="20" fill="#fff" text-anchor="middle" font-weight="500">ICV</text>
+<text x="103" y="125" font-size="16" fill="#fff" text-anchor="middle" font-weight="400">Compreensão Verbal</text>
+<rect x="2" y="146" width="202" height="34" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5" />
+<text x="103" y="169" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">Vocabulário</text>
+<rect x="2" y="186" width="202" height="34" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5" />
+<text x="103" y="209" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">Semelhanças</text>
+<rect x="2" y="226" width="202" height="34" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5" />
+<text x="103" y="249" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">Informação</text>
+<path d="M321,62L321,76" stroke="#52637a" stroke-width="2" fill="none" />
+<rect x="220" y="76" width="202" height="60" rx="4" fill="#1f4e85" stroke="none" stroke-width="1.5" />
+<text x="321" y="102" font-size="20" fill="#fff" text-anchor="middle" font-weight="500">IOP</text>
+<text x="321" y="125" font-size="16" fill="#fff" text-anchor="middle" font-weight="400">Organização Perceptual</text>
+<rect x="220" y="146" width="202" height="34" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5" />
+<text x="321" y="169" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">Completar Figuras</text>
+<rect x="220" y="186" width="202" height="34" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5" />
+<text x="321" y="209" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">Cubos</text>
+<rect x="220" y="226" width="202" height="34" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5" />
+<text x="321" y="249" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">Raciocínio Matricial</text>
+<path d="M539,62L539,76" stroke="#52637a" stroke-width="2" fill="none" />
+<rect x="438" y="76" width="202" height="60" rx="4" fill="#1f4e85" stroke="none" stroke-width="1.5" />
+<text x="539" y="102" font-size="20" fill="#fff" text-anchor="middle" font-weight="500">IMO</text>
+<text x="539" y="125" font-size="16" fill="#fff" text-anchor="middle" font-weight="400">Memória Operacional</text>
+<rect x="438" y="146" width="202" height="34" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5" />
+<text x="539" y="169" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">Aritmética</text>
+<rect x="438" y="186" width="202" height="34" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5" />
+<text x="539" y="209" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">Dígitos</text>
+<rect x="438" y="226" width="202" height="34" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5" />
+<text x="539" y="249" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">Seq. Números e Letras</text>
+<path d="M757,62L757,76" stroke="#52637a" stroke-width="2" fill="none" />
+<rect x="656" y="76" width="202" height="60" rx="4" fill="#1f4e85" stroke="none" stroke-width="1.5" />
+<text x="757" y="102" font-size="20" fill="#fff" text-anchor="middle" font-weight="500">IVP</text>
+<text x="757" y="125" font-size="16" fill="#fff" text-anchor="middle" font-weight="400">Velocidade de Proc.</text>
+<rect x="656" y="146" width="202" height="34" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5" />
+<text x="757" y="169" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">Códigos</text>
+<rect x="656" y="186" width="202" height="34" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5" />
+<text x="757" y="209" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">Procurar Símbolos</text>
+<rect x="2" y="278" width="856" height="48" rx="4" fill="none" stroke="#52637a" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="18" y="308" font-size="17" fill="#52637a" text-anchor="start" font-weight="500">Fora dos quatro índices:</text>
+<text x="222" y="308" font-size="17" fill="#14243b" text-anchor="start" font-weight="400">Compreensão  ·  Arranjo de Figuras  ·  Armar Objetos</text>
+</svg>

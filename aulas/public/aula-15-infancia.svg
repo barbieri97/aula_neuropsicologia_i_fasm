@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 250" font-family="IBM Plex Sans, Segoe UI, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10Z" fill="#52637a"/></marker></defs>
+<rect x="0" y="150" width="250" height="72" rx="6" fill="#e3ecf6" stroke="none" stroke-width="2" /><text x="125.0" y="181" font-size="19" fill="#16304f" text-anchor="middle" font-weight="500">Infância</text><text x="125.0" y="206" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">condições de vida da família</text>
+<rect x="305" y="10" width="250" height="72" rx="6" fill="#e3ecf6" stroke="none" stroke-width="2" /><text x="430.0" y="41" font-size="19" fill="#16304f" text-anchor="middle" font-weight="500">Escola</text><text x="430.0" y="66" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">anos de estudo</text>
+<rect x="610" y="150" width="250" height="72" rx="6" fill="#1f4e85" stroke="none" stroke-width="2" /><text x="735.0" y="181" font-size="19" fill="#fff" text-anchor="middle" font-weight="500">Cognição</text><text x="735.0" y="206" font-size="17" fill="#fff" text-anchor="middle" font-weight="400">na vida adulta</text>
+<path d="M130,145L298,62" stroke="#52637a" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M562,62L730,145" stroke="#52637a" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M258,186L602,186" stroke="#1f4e85" stroke-width="4" fill="none" />
+<path d="M596,178L608,186L596,194Z" fill="#1f4e85"/>
+<text x="430" y="174" font-size="18" fill="#1f4e85" text-anchor="middle" font-weight="500">caminho direto</text>
+<text x="170" y="92" font-size="17" fill="#52637a" text-anchor="end" font-weight="400">caminho pela</text>
+<text x="170" y="113" font-size="17" fill="#52637a" text-anchor="end" font-weight="400">escolaridade</text>
+<text x="430" y="214" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">continua, mesmo contando a escola</text>
+</svg>

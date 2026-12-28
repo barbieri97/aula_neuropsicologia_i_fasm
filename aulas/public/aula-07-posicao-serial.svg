@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 350" width="860" height="350" role="img"><title>Curva de posição serial</title><desc>Na evocação imediata lembram-se mais as primeiras e as últimas palavras; depois de um intervalo com distração, a vantagem das últimas some</desc><defs>
+<marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f4e85"/></marker>
+<marker id="m" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#52637a"/></marker>
+<marker id="l" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a8482a"/></marker>
+</defs><g font-family="'IBM Plex Sans','Segoe UI',system-ui,sans-serif">
+<path d="M70 30V290H630" fill="none" stroke="#52637a" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="71" y="30" width="118" height="260" fill="#e3ecf6"/><rect x="480" y="30" width="150" height="260" fill="#e3ecf6"/>
+<path d="M100.0 105.0C117.9 105.0 117.9 135.0 135.7 135.0C153.6 135.0 153.6 160.0 171.4 160.0C189.3 160.0 189.3 175.0 207.1 175.0C225.0 175.0 225.0 185.0 242.9 185.0C260.7 185.0 260.7 190.0 278.6 190.0C296.4 190.0 296.4 192.5 314.3 192.5C332.1 192.5 332.1 192.5 350.0 192.5C367.9 192.5 367.9 192.5 385.7 192.5C403.6 192.5 403.6 192.5 421.4 192.5C439.3 192.5 439.3 192.5 457.1 192.5C475.0 192.5 475.0 192.5 492.9 192.5C510.7 192.5 510.7 195.0 528.6 195.0C546.4 195.0 546.4 195.0 564.3 195.0C582.1 195.0 582.1 195.0 600.0 195.0" fill="none" stroke="#52637a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 7"/>
+<path d="M100.0 95.0C117.9 95.0 117.9 125.0 135.7 125.0C153.6 125.0 153.6 150.0 171.4 150.0C189.3 150.0 189.3 167.5 207.1 167.5C225.0 167.5 225.0 177.5 242.9 177.5C260.7 177.5 260.7 182.5 278.6 182.5C296.4 182.5 296.4 185.0 314.3 185.0C332.1 185.0 332.1 185.0 350.0 185.0C367.9 185.0 367.9 182.5 385.7 182.5C403.6 182.5 403.6 175.0 421.4 175.0C439.3 175.0 439.3 160.0 457.1 160.0C475.0 160.0 475.0 135.0 492.9 135.0C510.7 135.0 510.7 102.5 528.6 102.5C546.4 102.5 546.4 70.0 564.3 70.0C582.1 70.0 582.1 52.5 600.0 52.5" fill="none" stroke="#1f4e85" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="130" y="22" font-size="18" fill="#1f4e85" text-anchor="middle" font-weight="600">primazia</text>
+<text x="555" y="22" font-size="18" fill="#1f4e85" text-anchor="middle" font-weight="600">recência</text>
+<text x="100" y="315" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">1ª</text>
+<text x="350.0" y="315" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">posição da palavra na lista</text>
+<text x="600.0" y="315" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">última</text>
+<text transform="translate(40 165) rotate(-90)" text-anchor="middle" font-size="17" fill="#52637a">palavras lembradas</text>
+<text x="646" y="58.5" font-size="18" fill="#1f4e85" text-anchor="start" font-weight="600">evocação imediata</text>
+<text x="646" y="193.0" font-size="18" fill="#52637a" text-anchor="start" font-weight="400">depois de um</text>
+<text x="646" y="216.0" font-size="18" fill="#52637a" text-anchor="start" font-weight="400">intervalo distraído</text>
+</g></svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 285" font-family="IBM Plex Sans, Segoe UI, sans-serif">
+<path d="M355,170L359.6,75.4L368.8,68.2L378.0,61.1L387.2,54.2L396.4,47.8L405.6,41.8L414.8,36.3L424.0,31.5L433.2,27.5L442.4,24.3L451.6,21.9L460.8,20.5L470.0,20.0L479.2,20.5L488.4,21.9L497.6,24.3L506.8,27.5L516.0,31.5L525.2,36.3L534.4,41.8L543.6,47.8L552.8,54.2L562.0,61.1L571.2,68.2L580.4,75.4L585,170Z" fill="#a9c3e0"/>
+<path d="M102.0,169.1L111.2,168.8L120.4,168.5L129.6,168.1L138.8,167.6L148.0,167.0L157.2,166.3L166.4,165.4L175.6,164.3L184.8,163.1L194.0,161.6L203.2,159.8L212.4,157.8L221.6,155.4L230.8,152.8L240.0,149.7L249.2,146.3L258.4,142.4L267.6,138.1L276.8,133.4L286.0,128.3L295.2,122.8L304.4,116.8L313.6,110.5L322.8,103.9L332.0,97.0L341.2,89.9L350.4,82.7L359.6,75.4L368.8,68.2L378.0,61.1L387.2,54.2L396.4,47.8L405.6,41.8L414.8,36.3L424.0,31.5L433.2,27.5L442.4,24.3L451.6,21.9L460.8,20.5L470.0,20.0L479.2,20.5L488.4,21.9L497.6,24.3L506.8,27.5L516.0,31.5L525.2,36.3L534.4,41.8L543.6,47.8L552.8,54.2L562.0,61.1L571.2,68.2L580.4,75.4L589.6,82.7L598.8,89.9L608.0,97.0L617.2,103.9L626.4,110.5L635.6,116.8L644.8,122.8L654.0,128.3L663.2,133.4L672.4,138.1L681.6,142.4L690.8,146.3L700.0,149.7L709.2,152.8L718.4,155.4L727.6,157.8L736.8,159.8L746.0,161.6L755.2,163.1L764.4,164.3L773.6,165.4L782.8,166.3L792.0,167.0L801.2,167.6L810.4,168.1L819.6,168.5L828.8,168.8L838.0,169.1" fill="none" stroke="#1f4e85" stroke-width="3"/>
+<path d="M95,170L845,170" stroke="#cbd7e5" stroke-width="2" fill="none" />
+<text x="470" y="130" font-size="22" fill="#16304f" text-anchor="middle" font-weight="500">68%</text>
+<text x="2" y="202" font-size="17" fill="#52637a" text-anchor="start" font-weight="500">Ponderado</text>
+<text x="125" y="202" font-size="18" fill="#14243b" text-anchor="middle" font-weight="400">1</text>
+<text x="240" y="202" font-size="18" fill="#14243b" text-anchor="middle" font-weight="400">4</text>
+<text x="355" y="202" font-size="18" fill="#14243b" text-anchor="middle" font-weight="400">7</text>
+<text x="470" y="202" font-size="19" fill="#16304f" text-anchor="middle" font-weight="500">10</text>
+<text x="585" y="202" font-size="18" fill="#14243b" text-anchor="middle" font-weight="400">13</text>
+<text x="700" y="202" font-size="18" fill="#14243b" text-anchor="middle" font-weight="400">16</text>
+<text x="815" y="202" font-size="18" fill="#14243b" text-anchor="middle" font-weight="400">19</text>
+<text x="2" y="238" font-size="17" fill="#52637a" text-anchor="start" font-weight="500">QI ou índice</text>
+<text x="125" y="238" font-size="18" fill="#14243b" text-anchor="middle" font-weight="400">55</text>
+<text x="240" y="238" font-size="18" fill="#14243b" text-anchor="middle" font-weight="400">70</text>
+<text x="355" y="238" font-size="18" fill="#14243b" text-anchor="middle" font-weight="400">85</text>
+<text x="470" y="238" font-size="19" fill="#16304f" text-anchor="middle" font-weight="500">100</text>
+<text x="585" y="238" font-size="18" fill="#14243b" text-anchor="middle" font-weight="400">115</text>
+<text x="700" y="238" font-size="18" fill="#14243b" text-anchor="middle" font-weight="400">130</text>
+<text x="815" y="238" font-size="18" fill="#14243b" text-anchor="middle" font-weight="400">145</text>
+<text x="2" y="274" font-size="17" fill="#52637a" text-anchor="start" font-weight="500">Percentil</text>
+<text x="125" y="274" font-size="18" fill="#14243b" text-anchor="middle" font-weight="400">0,1</text>
+<text x="240" y="274" font-size="18" fill="#14243b" text-anchor="middle" font-weight="400">2</text>
+<text x="355" y="274" font-size="18" fill="#14243b" text-anchor="middle" font-weight="400">16</text>
+<text x="470" y="274" font-size="19" fill="#16304f" text-anchor="middle" font-weight="500">50</text>
+<text x="585" y="274" font-size="18" fill="#14243b" text-anchor="middle" font-weight="400">84</text>
+<text x="700" y="274" font-size="18" fill="#14243b" text-anchor="middle" font-weight="400">98</text>
+<text x="815" y="274" font-size="18" fill="#14243b" text-anchor="middle" font-weight="400">99,9</text>
+</svg>

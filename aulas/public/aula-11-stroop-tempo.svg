@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 866 226" width="866" height="226" role="img" font-family="'IBM Plex Sans','Segoe UI',Arial,sans-serif"><title>Tempo médio no experimento 2 de Stroop, 1935</title><defs><marker id="s52637a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#52637a"/></marker><marker id="s1f4e85" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f4e85"/></marker><marker id="s16304f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#16304f"/></marker></defs>
+<text x="0" y="60" font-size="18" fill="#14243b" text-anchor="start" font-weight="400" >Cor em quadradinhos</text>
+<text x="0" y="150" font-size="18" fill="#14243b" text-anchor="start" font-weight="400" >Cor em palavras</text>
+<text x="0" y="174" font-size="18" fill="#14243b" text-anchor="start" font-weight="400" >que dizem outra cor</text>
+<rect x="210" y="34" width="316.5" height="44" rx="2" fill="#a9c3e0" stroke="none" stroke-width="1.5" />
+<text x="538.5" y="63" font-size="22" fill="#16304f" text-anchor="start" font-weight="500" >63,3 s</text>
+<rect x="210" y="130" width="551.5" height="44" rx="2" fill="#1f4e85" stroke="none" stroke-width="1.5" />
+<text x="773.5" y="159" font-size="22" fill="#16304f" text-anchor="start" font-weight="500" >110,3 s</text>
+<line x1="210" y1="20" x2="210" y2="190" stroke="#52637a" stroke-width="1.5"/>
+<text x="210" y="216" font-size="17" fill="#52637a" text-anchor="start" font-weight="400" >Tempo médio para nomear 100 cores</text>
+</svg>

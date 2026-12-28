@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 436 290" font-family="IBM Plex Sans, Segoe UI, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10Z" fill="#52637a"/></marker></defs>
+<text x="275" y="20" font-size="18" fill="#16304f" text-anchor="middle" font-weight="500">Vida diária</text>
+<text x="195" y="48" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">sem limitação</text>
+<text x="355" y="48" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">com limitação</text>
+<text x="108" y="112" font-size="17" fill="#52637a" text-anchor="end" font-weight="400">QI na média</text>
+<text x="108" y="222" font-size="17" fill="#52637a" text-anchor="end" font-weight="400">QI bem</text>
+<text x="108" y="243" font-size="17" fill="#52637a" text-anchor="end" font-weight="400">abaixo</text>
+<rect x="118" y="60" width="152" height="105" rx="6" fill="#e3ecf6" stroke="none" stroke-width="2" />
+<text x="194" y="118" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">Sem indicação</text>
+<rect x="278" y="60" width="152" height="105" rx="6" fill="#e3ecf6" stroke="none" stroke-width="2" />
+<text x="354" y="106" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">Procurar</text>
+<text x="354" y="130" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">outra causa</text>
+<rect x="118" y="175" width="152" height="105" rx="6" fill="#e3ecf6" stroke="none" stroke-width="2" />
+<text x="194" y="221" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">O QI sozinho</text>
+<text x="194" y="245" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">não basta</text>
+<rect x="278" y="175" width="152" height="105" rx="6" fill="#1f4e85" stroke="none" stroke-width="2" />
+<text x="354" y="221" font-size="17" fill="#fff" text-anchor="middle" font-weight="400">Investigar o</text>
+<text x="354" y="245" font-size="17" fill="#fff" text-anchor="middle" font-weight="400">início na infância</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 290" width="870" height="290" role="img"><title>Duas rotas da palavra escrita à voz: a lexical reconhece a palavra inteira, a fonológica converte letra em som</title><defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f4e85"/></marker><marker id="m" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#52637a"/></marker><marker id="l" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a8482a"/></marker></defs><g font-family="'IBM Plex Sans','Segoe UI',system-ui,sans-serif">
+<rect x="4" y="118" width="150" height="70" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5"/>
+<text x="79" y="148" font-size="20" fill="#1f4e85" text-anchor="middle" font-weight="600">Palavra</text>
+<text x="79" y="172" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">no papel</text>
+<rect x="716" y="118" width="150" height="70" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5"/>
+<text x="791" y="148" font-size="20" fill="#1f4e85" text-anchor="middle" font-weight="600">Leitura</text>
+<text x="791" y="172" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">em voz alta</text>
+<rect x="230" y="30" width="410" height="76" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5"/>
+<text x="435" y="60" font-size="19" fill="#1f4e85" text-anchor="middle" font-weight="600">Rota lexical: reconheço a palavra inteira</text>
+<text x="435" y="88" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">“táxi”, “exame”: o x pede memória</text>
+<rect x="230" y="200" width="410" height="76" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5"/>
+<text x="435" y="230" font-size="19" fill="#1f4e85" text-anchor="middle" font-weight="600">Rota fonológica: converto letra em som</text>
+<text x="435" y="258" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">“mitena”, “tapeva”: nunca vi, mas leio</text>
+<path d="M79 114V68H224" fill="none" stroke="#1f4e85" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)" />
+<path d="M79 192V238H224" fill="none" stroke="#1f4e85" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)" />
+<path d="M644 68H791V112" fill="none" stroke="#1f4e85" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)" />
+<path d="M644 238H791V194" fill="none" stroke="#1f4e85" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)" />
+</g></svg>

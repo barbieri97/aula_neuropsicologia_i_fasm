@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 346" width="870" height="346" role="img"><title>Com o corpo caloso seccionado, a palavra à direita do olhar é dita em voz alta e a da esquerda guia a mão esquerda</title><defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f4e85"/></marker><marker id="m" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#52637a"/></marker><marker id="l" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a8482a"/></marker></defs><g font-family="'IBM Plex Sans','Segoe UI',system-ui,sans-serif">
+<text x="435" y="20" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">olhar fixo no ponto central</text>
+<rect x="150" y="34" width="570" height="70" rx="4" fill="#f8fafc" stroke="#cbd7e5" stroke-width="2"/>
+<circle cx="435" cy="69" r="5" fill="#14243b"/>
+<text x="290" y="78" font-size="24" fill="#14243b" text-anchor="middle" font-weight="600">chave</text>
+<text x="580" y="78" font-size="24" fill="#14243b" text-anchor="middle" font-weight="600">garfo</text>
+<path d="M424 160C330 140 250 180 250 236S330 320 424 304z" fill="#a9c3e0" stroke="#2f4a69" stroke-width="2"/>
+<path d="M446 160C540 140 620 180 620 236S540 320 446 304z" fill="#e3ecf6" stroke="#2f4a69" stroke-width="2"/>
+<path d="M435 150V316" fill="none" stroke="#a8482a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<text x="435" y="338" font-size="17" fill="#a8482a" text-anchor="middle" font-weight="600">corpo caloso seccionado</text>
+<text x="337" y="222" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">Hemisfério</text>
+<text x="337" y="244" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">esquerdo</text>
+<text x="337" y="270" font-size="17" fill="#1f4e85" text-anchor="middle" font-weight="600">viu “garfo”</text>
+<text x="533" y="222" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">Hemisfério</text>
+<text x="533" y="244" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">direito</text>
+<text x="533" y="270" font-size="17" fill="#1f4e85" text-anchor="middle" font-weight="600">viu “chave”</text>
+<path d="M300 108L500 178" fill="none" stroke="#1f4e85" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)" />
+<path d="M570 108L372 178" fill="none" stroke="#1f4e85" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)" />
+<path d="M244 236H206" fill="none" stroke="#1f4e85" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)" />
+<text x="100" y="216" font-size="18" fill="#1f4e85" text-anchor="middle" font-weight="600">A boca diz</text>
+<text x="100" y="242" font-size="22" fill="#14243b" text-anchor="middle" font-weight="600">“garfo”</text>
+<text x="100" y="268" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">“vi só o garfo”</text>
+<path d="M626 236H664" fill="none" stroke="#1f4e85" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)" />
+<text x="768" y="216" font-size="18" fill="#1f4e85" text-anchor="middle" font-weight="600">A mão esquerda</text>
+<text x="768" y="242" font-size="20" fill="#14243b" text-anchor="middle" font-weight="600">pega a chave</text>
+<text x="768" y="268" font-size="16" fill="#52637a" text-anchor="middle" font-weight="400">e a pessoa não explica</text>
+</g></svg>

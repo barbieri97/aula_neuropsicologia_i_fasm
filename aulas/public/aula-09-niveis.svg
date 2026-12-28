@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 308" width="870" height="308" role="img"><title>Cinco níveis da linguagem, da fonologia à pragmática, com a prosódia atravessando todos</title><defs><marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f4e85"/></marker><marker id="m" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#52637a"/></marker><marker id="l" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a8482a"/></marker></defs><g font-family="'IBM Plex Sans','Segoe UI',system-ui,sans-serif">
+<rect x="4" y="4" width="690" height="52" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5"/>
+<text x="20" y="37" font-size="20" fill="#1f4e85" text-anchor="start" font-weight="600">Fonologia</text>
+<text x="150" y="36" font-size="17" fill="#52637a" text-anchor="start" font-weight="400">sons que mudam a palavra</text>
+<text x="400" y="36" font-size="16" fill="#14243b" text-anchor="start" font-weight="400">pato / bato</text>
+<rect x="4" y="66" width="690" height="52" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5"/>
+<text x="20" y="99" font-size="20" fill="#1f4e85" text-anchor="start" font-weight="600">Morfologia</text>
+<text x="150" y="98" font-size="17" fill="#52637a" text-anchor="start" font-weight="400">as partes da palavra</text>
+<text x="400" y="98" font-size="16" fill="#14243b" text-anchor="start" font-weight="400">casa, casinha, casarão</text>
+<rect x="4" y="128" width="690" height="52" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5"/>
+<text x="20" y="161" font-size="20" fill="#1f4e85" text-anchor="start" font-weight="600">Sintaxe</text>
+<text x="150" y="160" font-size="17" fill="#52637a" text-anchor="start" font-weight="400">a ordem e a combinação</text>
+<text x="400" y="160" font-size="16" fill="#14243b" text-anchor="start" font-weight="400">o menino viu o cão / o cão viu o menino</text>
+<rect x="4" y="190" width="690" height="52" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5"/>
+<text x="20" y="223" font-size="20" fill="#1f4e85" text-anchor="start" font-weight="600">Semântica</text>
+<text x="150" y="222" font-size="17" fill="#52637a" text-anchor="start" font-weight="400">o significado</text>
+<text x="400" y="222" font-size="16" fill="#14243b" text-anchor="start" font-weight="400">manga: a fruta ou a da camisa</text>
+<rect x="4" y="252" width="690" height="52" rx="4" fill="#e3ecf6" stroke="none" stroke-width="1.5"/>
+<text x="20" y="285" font-size="20" fill="#1f4e85" text-anchor="start" font-weight="600">Pragmática</text>
+<text x="150" y="284" font-size="17" fill="#52637a" text-anchor="start" font-weight="400">o uso na situação</text>
+<text x="400" y="284" font-size="16" fill="#14243b" text-anchor="start" font-weight="400">“Tá frio aqui.” = feche a janela</text>
+<rect x="716" y="4" width="150" height="300" rx="4" fill="#1f4e85" stroke="none" stroke-width="1.5"/>
+<text x="791" y="130" font-size="20" fill="#f8fafc" text-anchor="middle" font-weight="600">Prosódia</text>
+<text x="791" y="160" font-size="16" fill="#f8fafc" text-anchor="middle" font-weight="400">a melodia da fala</text>
+<text x="791" y="190" font-size="16" fill="#f8fafc" text-anchor="middle" font-weight="400">“Você vem.”</text>
+<text x="791" y="214" font-size="16" fill="#f8fafc" text-anchor="middle" font-weight="400">“Você vem?”</text>
+</g></svg>

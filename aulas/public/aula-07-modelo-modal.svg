@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 320" width="860" height="320" role="img"><title>Modelo modal de memória</title><desc>Memória sensorial, de curto prazo e de longo prazo em sequência, com atenção, repetição e evocação ligando as três</desc><defs>
+<marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f4e85"/></marker>
+<marker id="m" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#52637a"/></marker>
+<marker id="l" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a8482a"/></marker>
+</defs><g font-family="'IBM Plex Sans','Segoe UI',system-ui,sans-serif">
+<rect x="10" y="110" width="220" height="110" rx="4" fill="#e3ecf6" stroke="none" stroke-width="2"/>
+<text x="120" y="143" font-size="21" fill="#1f4e85" text-anchor="middle" font-weight="600">Memória sensorial</text>
+<text x="120" y="173" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">tudo o que chega</text>
+<text x="120" y="199" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">menos de um segundo</text>
+<rect x="320" y="110" width="220" height="110" rx="4" fill="#e3ecf6" stroke="#1f4e85" stroke-width="2"/>
+<text x="430" y="143" font-size="21" fill="#1f4e85" text-anchor="middle" font-weight="600">Curto prazo</text>
+<text x="430" y="173" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">poucos itens</text>
+<text x="430" y="199" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">segundos</text>
+<rect x="630" y="110" width="220" height="110" rx="4" fill="#e3ecf6" stroke="none" stroke-width="2"/>
+<text x="740" y="143" font-size="21" fill="#1f4e85" text-anchor="middle" font-weight="600">Longo prazo</text>
+<text x="740" y="173" font-size="17" fill="#14243b" text-anchor="middle" font-weight="400">sem limite conhecido</text>
+<text x="740" y="199" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">de minutos a décadas</text>
+<path d="M232 165H314" fill="none" stroke="#1f4e85" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a)"/>
+<text x="273" y="150" font-size="17" fill="#16304f" text-anchor="middle" font-weight="400">atenção</text>
+<path d="M542 145H624" fill="none" stroke="#1f4e85" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a)"/>
+<text x="583" y="130" font-size="17" fill="#16304f" text-anchor="middle" font-weight="400">registro</text>
+<path d="M628 195H546" fill="none" stroke="#1f4e85" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a)"/>
+<text x="585" y="246" font-size="17" fill="#16304f" text-anchor="middle" font-weight="400">evocação</text>
+<path d="M380 108C370 45 490 45 482 102" fill="none" stroke="#1f4e85" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#a)"/>
+<text x="430" y="42" font-size="17" fill="#16304f" text-anchor="middle" font-weight="400">repetição</text>
+<path d="M120 222V268" fill="none" stroke="#52637a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#m)" stroke-dasharray="5 5"/>
+<path d="M430 222V268" fill="none" stroke="#52637a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#m)" stroke-dasharray="5 5"/>
+<text x="120" y="295" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">sem atenção, se perde</text>
+<text x="430" y="295" font-size="17" fill="#52637a" text-anchor="middle" font-weight="400">sem repetição, se perde</text>
+</g></svg>
